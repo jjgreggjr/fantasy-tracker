@@ -1,20 +1,20 @@
 # Week 12 digest — 2026
 
-Generated 2026-11-28 03:53 UTC  
+Generated 2026-11-29 19:35 UTC  
 Stats through: **Week 11** · Baselines: **2026 only**
 
 
 ## Data freshness
 
-- depth chart snapshot: 2026-11-27T17:24:38Z
+- depth chart snapshot: 2026-11-29T07:01:16Z
 - 2026 player weeks: weeks [np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9), np.int64(10), np.int64(11), np.int64(12)]
 - 2025 baseline weeks: 18 weeks
 - players in dimension: 963
-- Sleeper players cache: 2026-11-28
-- projections: 877 players (Sleeper, 2026-11-28T03:53:54Z)
-- league rosters: 3 leagues, lineups read 2026-11-28T03:53:49Z
-- ESPN rosters: Average Joes (2026-11-28T03:54:02Z)
-- status rows: 1564 players; 276 with practice reports
+- Sleeper players cache: 2026-11-29
+- projections: 877 players (Sleeper, 2026-11-29T19:35:39Z)
+- league rosters: 3 leagues, lineups read 2026-11-29T19:35:32Z
+- ESPN rosters: Average Joes (2026-11-29T19:35:46Z)
+- status rows: 1570 players; 282 with practice reports
 - gameday inactives: 0 on the week 12 list (games not yet started)
 
 ### Data integrity
@@ -28,16 +28,16 @@ Stats through: **Week 11** · Baselines: **2026 only**
 
 | Player | Pos | Tm | Opp | E_pts | Opps | Share | Depth | DvP | Conf | Note |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Joe Burrow | QB | CIN | NO | 20.8 | 3.5 |  | 1 | 21 | Med |  |
-| Geno Smith | QB | NYJ | MIA | 15.9 | 3.0 |  | 1 | 31 | Low |  |
-| Quinshon Judkins | RB | CLE | LV | 15.0 | 18.2 | 53% | 1 | 5 | High |  |
-| Breece Hall | RB | NYJ | MIA | 13.6 | 16.5 | 50% | 1 | 11 | High |  |
-| Tony Pollard | RB | TEN | JAX | 13.5 | 18.6 | 68% | 1 | 21 | High |  |
+| Joe Burrow | QB | CIN | NO | 20.7 | 3.6 |  | 1 | 20 | Med |  |
+| Geno Smith | QB | NYJ | MIA | 16.0 | 3.0 |  | 1 | 31 | Low |  |
+| Quinshon Judkins | RB | CLE | LV | 15.2 | 18.4 | 53% | 1 | 5 | High |  |
+| Breece Hall | RB | NYJ | MIA | 13.8 | 16.7 | 51% | 1 | 11 | High |  |
+| Tony Pollard | RB | TEN | JAX | 13.6 | 18.8 | 68% | 1 | 20 | High |  |
 
 
 **Needs a decision:** Drake Maye (OUT), TreVeyon Henderson (IR), Brock Bowers (QUESTIONABLE), DeVonta Smith (QUESTIONABLE), Jaylin Noel (IR), Omar Cooper Jr. (OUT), Romeo Doubs (IR), Dontayvion Wicks (IR), Parker Washington (OUT)
 
-**Trending and still free here:** Josh Johnson (QB, 14.9), Mac Jones (QB, 12.1), DJ Uiagalelei (QB, 9.5)
+**Trending and still free here:** DJ Uiagalelei (QB, 10.3), Devin Singletary (RB, 7.7), LeQuint Allen Jr. (RB, 7.2)
 
 
 Full report: `leagues/gooma-s-family-league/report.md`
@@ -49,16 +49,16 @@ Full report: `leagues/gooma-s-family-league/report.md`
 
 | Player | Pos | Tm | Opp | E_pts | Opps | Share | Depth | DvP | Conf | Note |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Bo Nix | QB | DEN | PIT | 15.6 | 4.6 |  | 1 | 8 | High |  |
+| Bo Nix | QB | DEN | PIT | 14.0 | 4.6 |  | 1 | 23 | High |  |
 | Matthew Stafford | QB | LA | GB | 13.3 | 1.3 |  | 1 | 26 | High |  |
-| D'Andre Swift | RB | CHI | DET | 15.6 | 15.6 | 45% | 1 | 7 | High |  |
-| Quinshon Judkins | RB | CLE | LV | 15.0 | 18.2 | 53% | 1 | 5 | High |  |
-| Breece Hall | RB | NYJ | MIA | 13.6 | 16.5 | 50% | 1 | 11 | High |  |
+| D'Andre Swift | RB | CHI | DET | 15.7 | 15.6 | 45% | 1 | 6 | High |  |
+| Quinshon Judkins | RB | CLE | LV | 15.2 | 18.4 | 53% | 1 | 5 | High |  |
+| Breece Hall | RB | NYJ | MIA | 13.8 | 16.7 | 51% | 1 | 11 | High |  |
 
 
 **Needs a decision:** Carson Beck (OUT), Bhayshul Tuten (OUT), TreVeyon Henderson (IR), Denzel Boston (QUESTIONABLE), Jaylin Noel (IR), Ricky Pearsall (IR), Jayden Reed (IR)
 
-**Trending and still free here:** Joe Milton III (QB, 19.2), Josh Johnson (QB, 15.5), Mac Jones (QB, 12.9)
+**Trending and still free here:** Joe Milton III (QB, 19.2), DJ Uiagalelei (QB, 11.3), Devin Singletary (RB, 7.7)
 
 
 Full report: `leagues/we-can-think-of-something-funny/report.md`
@@ -70,16 +70,16 @@ Full report: `leagues/we-can-think-of-something-funny/report.md`
 
 | Player | Pos | Tm | Opp | E_pts | Opps | Share | Depth | DvP | Conf | Note |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Trevor Lawrence | QB | JAX | TEN | 22.0 | 3.5 |  | 1 | 2 | High |  |
-| Dak Prescott | QB | DAL | PHI | 21.2 | 3.0 |  | 1 | 11 | High |  |
-| Bo Nix | QB | DEN | PIT | 15.2 | 4.6 |  | 1 | 8 | High |  |
+| Dak Prescott | QB | DAL | PHI | 21.5 | 3.0 |  | 1 | 9 | High |  |
+| Trevor Lawrence | QB | JAX | TEN | 21.0 | 3.5 |  | 1 | 2 | High |  |
+| Bo Nix | QB | DEN | PIT | 13.6 | 4.6 |  | 1 | 23 | High |  |
 | Emmett Johnson | RB | KC | BUF | 15.1 | 25.0 | 73% | 2 | 28 | High |  |
-| D'Andre Swift | RB | CHI | DET | 14.1 | 15.6 | 45% | 1 | 7 | High |  |
+| D'Andre Swift | RB | CHI | DET | 14.2 | 15.6 | 45% | 1 | 6 | High |  |
 
 
 **Needs a decision:** Brock Purdy (OUT), Jaxson Dart (IR), Kenneth Walker III (OUT), Terry McLaurin (IR), Parker Washington (OUT), Zach Sieler (IR)
 
-**Trending and still free here:** Josh Johnson (QB, 14.9), Mac Jones (QB, 12.1), DJ Uiagalelei (QB, 9.5)
+**Trending and still free here:** DJ Uiagalelei (QB, 10.3), LeQuint Allen Jr. (RB, 6.6), Sam Roush (TE, 2.7)
 
 
 Full report: `leagues/where-you-at/report.md`
@@ -91,16 +91,16 @@ Full report: `leagues/where-you-at/report.md`
 
 | Player | Pos | Tm | Opp | E_pts | Opps | Share | Depth | DvP | Conf | Note |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Bryce Young | QB | CAR | TB | 14.1 | 3.0 |  | 1 | 15 | Med |  |
-| Rhamondre Stevenson | RB | NE | LAC | 15.1 | 18.5 | 49% | 1 | 19 | Low |  |
-| Breece Hall | RB | NYJ | MIA | 13.6 | 16.5 | 50% | 1 | 11 | High |  |
+| Bryce Young | QB | CAR | TB | 14.2 | 3.1 |  | 1 | 14 | Med |  |
+| Rhamondre Stevenson | RB | NE | LAC | 15.4 | 18.4 | 49% | 1 | 18 | Low |  |
+| Breece Hall | RB | NYJ | MIA | 13.8 | 16.7 | 51% | 1 | 11 | High |  |
 | Aaron Jones | RB | MIN | ATL | 12.0 | 14.0 | 42% | 2 | 10 | Med |  |
-| Zach Charbonnet | RB | SEA | SF | 11.1 | 17.4 | 52% | 1 | 30 | High |  |
+| Zach Charbonnet | RB | SEA | SF | 11.0 | 17.3 | 52% | 1 | 30 | High |  |
 
 
 **Needs a decision:** Drake Maye (OUT), Puka Nacua (IR)
 
-**Trending and still free here:** J.J. McCarthy (QB, 19.0), Joe Milton III (QB, 18.7), Geno Smith (QB, 15.9)
+**Trending and still free here:** J.J. McCarthy (QB, 18.8), Joe Milton III (QB, 18.7), Geno Smith (QB, 16.0)
 
 
 Full report: `leagues/james-gregg-espn/report.md`
@@ -122,9 +122,9 @@ Per-game production **allowed**. Rank 1 = softest.
 | 3 | NYJ | 30.3 | 3.3 | 24.3 | 0.67 | 23.0 | 148.3 | 1.00 |
 | 4 | GB | 30.0 | 5.3 | 31.3 | 0.33 | 28.7 | 142.3 | 1.33 |
 | 5 | LV | 28.9 | 3.0 | 15.0 | 0.33 | 29.0 | 131.0 | 1.67 |
-| 6 | PIT | 28.9 | 6.5 | 32.0 | 1.00 | 20.0 | 77.0 | 1.00 |
-| 7 | DET | 28.2 | 7.2 | 72.0 | 0.25 | 19.0 | 74.8 | 1.00 |
-| 8 | CAR | 27.9 | 8.3 | 38.0 | 0.33 | 19.0 | 87.3 | 1.33 |
+| 6 | DET | 28.2 | 7.2 | 72.0 | 0.25 | 19.0 | 74.8 | 1.00 |
+| 7 | CAR | 27.9 | 8.3 | 38.0 | 0.33 | 19.0 | 87.3 | 1.33 |
+| 8 | ARI | 27.1 | 6.3 | 43.0 | 0.00 | 32.7 | 141.7 | 0.67 |
 
 
 ### vs WR — 8 softest
@@ -145,9 +145,9 @@ Per-game production **allowed**. Rank 1 = softest.
 
 | Rank | Def | PPR/g | Tgt | RecYd | RecTD | Car | RushYd | RushTD |
 |---|---|---|---|---|---|---|---|---|
-| 1 | DEN | 24.9 | 11.5 | 78.5 | 1.50 | 0.0 | 0.0 | 0.00 |
-| 2 | ARI | 22.7 | 8.0 | 49.7 | 1.67 | 1.0 | 1.0 | 0.33 |
-| 3 | WAS | 19.7 | 11.7 | 93.3 | 0.33 | 0.0 | 0.0 | 0.00 |
+| 1 | ARI | 22.7 | 8.0 | 49.7 | 1.67 | 1.0 | 1.0 | 0.33 |
+| 2 | WAS | 19.7 | 11.7 | 93.3 | 0.33 | 0.0 | 0.0 | 0.00 |
+| 3 | DEN | 16.9 | 8.0 | 52.7 | 1.00 | 0.0 | 0.0 | 0.00 |
 | 4 | TB | 15.9 | 8.5 | 99.5 | 0.00 | 0.0 | 0.0 | 0.00 |
 | 5 | MIN | 15.8 | 6.3 | 54.3 | 1.00 | 0.0 | 0.0 | 0.00 |
 | 6 | BAL | 15.5 | 6.7 | 75.0 | 0.33 | 0.0 | 0.0 | 0.00 |
@@ -164,6 +164,6 @@ Per-game production **allowed**. Rank 1 = softest.
 | 3 | NE | 28.3 | 0.0 | 0.0 | 0.00 | 2.5 | 7.0 | 0.50 |
 | 4 | DAL | 23.7 | 0.0 | 0.0 | 0.00 | 2.5 | 12.5 | 0.50 |
 | 5 | LAC | 22.2 | 0.0 | 0.0 | 0.00 | 2.3 | 8.0 | 0.00 |
-| 6 | DEN | 21.6 | 0.0 | 0.0 | 0.00 | 2.5 | 17.5 | 0.00 |
-| 7 | CLE | 20.1 | 0.0 | 0.0 | 0.00 | 6.5 | 35.5 | 0.00 |
-| 8 | PIT | 19.8 | 0.0 | 0.0 | 0.00 | 3.0 | 7.5 | 0.00 |
+| 6 | CLE | 20.1 | 0.0 | 0.0 | 0.00 | 6.5 | 35.5 | 0.00 |
+| 7 | NYJ | 19.7 | 0.0 | 0.0 | 0.00 | 6.3 | 14.0 | 1.00 |
+| 8 | ARI | 19.0 | 0.0 | 0.0 | 0.00 | 3.0 | 4.0 | 0.00 |
