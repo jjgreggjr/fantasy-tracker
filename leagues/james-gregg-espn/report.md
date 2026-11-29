@@ -1,7 +1,7 @@
 # Average Joes — 2026 Week 12
 
 redraft · 17 roster slots  
-Generated 2026-11-29 19:35 UTC · baselines: 2026 only · lineup as of 2026-11-29T19:35:46Z
+Generated 2026-11-29 21:29 UTC · baselines: 2026 only · lineup as of 2026-11-29T21:29:22Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 

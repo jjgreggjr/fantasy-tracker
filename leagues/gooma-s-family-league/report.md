@@ -1,7 +1,7 @@
 # Gooma's Family League — 2026 Week 12
 
 redraft · 20 roster slots  
-Generated 2026-11-29 19:35 UTC · baselines: 2026 only · lineup as of 2026-11-29T19:35:32Z
+Generated 2026-11-29 21:29 UTC · baselines: 2026 only · lineup as of 2026-11-29T21:29:05Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -89,7 +89,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Woody Marks | RB | HOU | BAL | 9.5 | 14.0 | 43% | 2 | 12 | High |  |
 | Austin Ekeler | RB | WAS | ARI | 8.2 | 8.2 | 23% | 3 | 8 | Med |  |
 | Devin Singletary | RB | NYG | IND | 7.7 | 8.6 | 23% | 2 | 15 | Low | 🔥 |
-| LeQuint Allen Jr. | RB | JAX | TEN | 7.2 | 7.2 | 18% | 3 | 14 | Low | 🔥 |
+| LeQuint Allen Jr. | RB | JAX | TEN | 7.2 | 7.2 | 18% | 3 | 14 | Low |  |
 | Devin Neal | RB | WAS | ARI | 12.6 | 8.4 |  |  | 8 | Low |  |
 | Phil Mafah | RB | NYG | IND | 11.1 | 7.0 |  |  | 15 | Low |  |
 | Albert Okwuegbunam | TE | LV | CLE | 8.5 | 6.0 |  |  | 18 | Low |  |
@@ -100,7 +100,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Brevyn Spann-Ford | TE | DAL | PHI | 6.0 | 3.5 | 11% | 2 | 17 | Med |  |
 | Josh Cameron | WR | JAX | TEN | 9.1 | 4.3 | 15% | 4 | 1 | Med | 🔥 |
 | Tai Felton | WR | MIN | ATL | 9.1 | 4.9 | 15% | 4 | 3 | Low | 🔥 |
-| Malachi Fields | WR | NYG | IND | 8.8 | 4.7 | 15% | 2 | 8 | High |  |
+| Malachi Fields | WR | NYG | IND | 8.8 | 4.7 | 15% | 2 | 8 | High | 🔥 |
 | Kevin Austin Jr. | WR | NO | CIN | 8.8 | 4.6 |  |  | 28 | Low |  |
 | Tre Harris | WR | LAC | NE | 8.3 | 4.4 | 15% | 3 | 2 | Med |  |
 | Jerry Jeudy | WR | CLE | LV | 8.0 | 4.2 | 17% | 3 | 13 | Med | 🔥 |

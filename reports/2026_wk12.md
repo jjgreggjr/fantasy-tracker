@@ -1,6 +1,6 @@
 # Week 12 digest — 2026
 
-Generated 2026-11-29 19:35 UTC  
+Generated 2026-11-29 21:29 UTC  
 Stats through: **Week 11** · Baselines: **2026 only**
 
 
@@ -11,9 +11,9 @@ Stats through: **Week 11** · Baselines: **2026 only**
 - 2025 baseline weeks: 18 weeks
 - players in dimension: 963
 - Sleeper players cache: 2026-11-29
-- projections: 877 players (Sleeper, 2026-11-29T19:35:39Z)
-- league rosters: 3 leagues, lineups read 2026-11-29T19:35:32Z
-- ESPN rosters: Average Joes (2026-11-29T19:35:46Z)
+- projections: 877 players (Sleeper, 2026-11-29T21:29:13Z)
+- league rosters: 3 leagues, lineups read 2026-11-29T21:29:05Z
+- ESPN rosters: Average Joes (2026-11-29T21:29:22Z)
 - status rows: 1570 players; 282 with practice reports
 - gameday inactives: 0 on the week 12 list (games not yet started)
 
@@ -37,7 +37,7 @@ Stats through: **Week 11** · Baselines: **2026 only**
 
 **Needs a decision:** Drake Maye (OUT), TreVeyon Henderson (IR), Brock Bowers (QUESTIONABLE), DeVonta Smith (QUESTIONABLE), Jaylin Noel (IR), Omar Cooper Jr. (OUT), Romeo Doubs (IR), Dontayvion Wicks (IR), Parker Washington (OUT)
 
-**Trending and still free here:** DJ Uiagalelei (QB, 10.3), Devin Singletary (RB, 7.7), LeQuint Allen Jr. (RB, 7.2)
+**Trending and still free here:** DJ Uiagalelei (QB, 10.3), Devin Singletary (RB, 7.7), Michael Mayer (TE, 8.5)
 
 
 Full report: `leagues/gooma-s-family-league/report.md`
@@ -79,7 +79,7 @@ Full report: `leagues/we-can-think-of-something-funny/report.md`
 
 **Needs a decision:** Brock Purdy (OUT), Jaxson Dart (IR), Kenneth Walker III (OUT), Terry McLaurin (IR), Parker Washington (OUT), Zach Sieler (IR)
 
-**Trending and still free here:** DJ Uiagalelei (QB, 10.3), LeQuint Allen Jr. (RB, 6.6), Sam Roush (TE, 2.7)
+**Trending and still free here:** DJ Uiagalelei (QB, 10.3), Sam Roush (TE, 2.7), Tre Tucker (WR, 7.7)
 
 
 Full report: `leagues/where-you-at/report.md`

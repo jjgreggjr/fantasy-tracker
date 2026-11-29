@@ -1,7 +1,7 @@
 # Where You At? — 2026 Week 12
 
 dynasty · 34 roster slots · IDP  
-Generated 2026-11-29 19:35 UTC · baselines: 2026 only · lineup as of 2026-11-29T19:35:33Z
+Generated 2026-11-29 21:29 UTC · baselines: 2026 only · lineup as of 2026-11-29T21:29:06Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -125,7 +125,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Mac Jones | QB | SF | SEA | 13.5 | 4.0 |  | 2 | 28 | Med |  |
 | Bam Knight | RB | ARI | WAS | 8.8 | 11.3 | 38% | 2 | 17 | Med |  |
 | Kendre Miller | RB | DAL | PHI | 6.9 | 7.4 |  |  | 22 | Low |  |
-| LeQuint Allen Jr. | RB | JAX | TEN | 6.6 | 7.2 | 18% | 3 | 14 | Low | 🔥 |
+| LeQuint Allen Jr. | RB | JAX | TEN | 6.6 | 7.2 | 18% | 3 | 14 | Low |  |
 | Ameer Abdullah | RB | JAX | TEN | 6.4 | 7.2 | 20% | 4 | 14 | Low |  |
 | Devin Neal | RB | WAS | ARI | 11.7 | 8.4 |  |  | 8 | Low |  |
 | Phil Mafah | RB | NYG | IND | 10.0 | 7.0 |  |  | 15 | Low |  |
