@@ -1,9 +1,9 @@
-# Brief: the `/checkin` skill (new chat)
+# Brief: the `/fantasy-checkin` skill (new chat; was `/checkin`)
 
 Written 2026-11-13 at the end of the status-cap chat (PR #27). Start a new chat with "read plans/brief-checkin-skill.md and build it".
 
-**Built 2026-11-13.** `skills/checkin/SKILL.md`, `python -m ff.checkin` (report / misses / gate / record) and
-`skills/checkin/miss_research.workflow.js`. Open questions settled: the weekly marker is a `## 2026 week N` section in
+**Built 2026-11-13.** `skills/fantasy-checkin/SKILL.md`, `python -m ff.checkin` (report / misses / gate / record) and
+`skills/fantasy-checkin/miss_research.workflow.js`. Open questions settled: the weekly marker is a `## 2026 week N` section in
 `model/reports/miss_research.md`; the routines stay manual (no Thursday schedule).
 
 ## What James wants
@@ -40,7 +40,7 @@ time, fresh injuries every time, and it must be cheap to re-run. It is the Thurs
 
 ## Shape
 
-- New `skills/checkin/SKILL.md` (and whatever helper script makes the deterministic parts one command, e.g. `python -m ff.checkin`
+- New `skills/fantasy-checkin/SKILL.md` (and whatever helper script makes the deterministic parts one command, e.g. `python -m ff.checkin`
   that prints the health + scoreboard + efficiency block from the committed files; read-only, never runs the pipeline).
 - Steps 1-5 are reads of committed files plus the fantasy skill: fast, deterministic, re-runnable.
 - Step 6 is the only slow step and the only one that writes (candidates.md rows). Gate it on "not yet done for that week".
@@ -57,4 +57,4 @@ time, fresh injuries every time, and it must be cheap to re-run. It is the Thurs
 ## Open questions for the new chat to settle with James
 
 - Where should the weekly "misses researched" marker live (a column in `data/model_misses.csv`, or `model/reports/miss_research.md`)?
-- Should the scheduled routines he already has call `/checkin` on Thursday automatically, or stay manual?
+- Should the scheduled routines he already has call `/fantasy-checkin` on Thursday automatically, or stay manual?

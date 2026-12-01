@@ -1,6 +1,6 @@
 # Miss research
 
-Written by `python -m ff.checkin record` after the /checkin skill researches the previous week's big misses (`data/model_misses.csv`). One section per week; the `## 2026 week N` headings are the /checkin skip gate (a week with a section here is not researched again). Candidates raised go to `model/candidates.md` as `open` rows.
+Written by `python -m ff.checkin record` after the /fantasy-checkin skill researches the previous week's big misses (`data/model_misses.csv`). One section per week; the `## 2026 week N` headings are the /fantasy-checkin skip gate (a week with a section here is not researched again). Candidates raised go to `model/candidates.md` as `open` rows.
 
 ## 2026 week 9
 

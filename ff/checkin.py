@@ -1,4 +1,4 @@
-"""Check-in helper: the deterministic, read-only parts of the /checkin skill.
+"""Check-in helper: the deterministic, read-only parts of the /fantasy-checkin skill.
 
     python -m ff.checkin [report]                 # health, last week, season efficiency, serve, miss gate
     python -m ff.checkin misses [--week W] [--json]   # the miss-research queue, one entry per player
@@ -476,8 +476,8 @@ def miss_block(root: Path = ROOT) -> list[str]:
 # ---------------------------------------------------------------- record (the only writer)
 
 HEADER = ("# Miss research\n\n"
-          "Written by `python -m ff.checkin record` after the /checkin skill researches the previous week's big misses "
-          "(`data/model_misses.csv`). One section per week; the `## 2026 week N` headings are the /checkin skip gate "
+          "Written by `python -m ff.checkin record` after the /fantasy-checkin skill researches the previous week's big misses "
+          "(`data/model_misses.csv`). One section per week; the `## 2026 week N` headings are the /fantasy-checkin skip gate "
           "(a week with a section here is not researched again). Candidates raised go to `model/candidates.md` as `open` rows.\n")
 CAND_HEAD = ["| date raised | candidate | evidence that raised it | status |", "|---|---|---|---|"]
 
