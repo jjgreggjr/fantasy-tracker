@@ -2,19 +2,19 @@
 
 What each comparator got most wrong in every completed week, and why, judged on the scoreboard's identical rows (`python -m model.retrospective`, run after `model.scoreboard`). It explains misses; it is not the adoption gate.
 
-Weeks post-mortemed: 2026 wk4, 2026 wk5, 2026 wk6, 2026 wk7, 2026 wk8, 2026 wk9, 2026 wk10, 2026 wk11. A big miss is |predicted - actual| >= 12 points in the league's scoring, one row per player-week per comparator (the `gooma-s-family-league` row where he is rostered there, else the first other league alphabetically). Comparators: `model_components` (E_pts_model), `sleeper`, `e_pts`.
+Weeks post-mortemed: 2026 wk4, 2026 wk5, 2026 wk6, 2026 wk7, 2026 wk8, 2026 wk9, 2026 wk10, 2026 wk11, 2026 wk12. A big miss is |predicted - actual| >= 12 points in the league's scoring, one row per player-week per comparator (the `gooma-s-family-league` row where he is rostered there, else the first other league alphabetically). Comparators: `model_components` (E_pts_model), `sleeper`, `e_pts`.
 
 ## Drift: pick accuracy by week
 
 From `data/model_eval.csv`, pooled over leagues (the scoreboard's number). Cumulative mean and the week-to-week standard deviation of the weekly values.
 
-| comparator | 2026 wk04 | 2026 wk05 | 2026 wk06 | 2026 wk07 | 2026 wk08 | 2026 wk09 | 2026 wk10 | 2026 wk11 | mean | week sd |
-|---|---|---|---|---|---|---|---|---|---|---|
-| `model_components` | 0.679 | 0.675 | 0.645 | 0.672 | 0.666 | 0.683 | 0.664 | 0.658 | 0.668 | 0.012 |
-| `model_flat` | 0.670 | 0.670 | 0.638 | 0.673 | 0.667 | 0.689 | 0.658 | 0.661 | 0.666 | 0.014 |
-| `model_blend` | 0.678 | 0.674 | 0.643 | 0.676 | 0.668 | 0.687 | 0.659 | 0.658 | 0.668 | 0.014 |
-| `sleeper` | 0.644 | 0.700 | 0.635 | 0.673 | 0.666 | 0.682 | 0.657 | 0.664 | 0.665 | 0.021 |
-| `e_pts` | 0.647 | 0.668 | 0.636 | 0.673 | 0.666 | 0.674 | 0.657 | 0.654 | 0.659 | 0.013 |
+| comparator | 2026 wk04 | 2026 wk05 | 2026 wk06 | 2026 wk07 | 2026 wk08 | 2026 wk09 | 2026 wk10 | 2026 wk11 | 2026 wk12 | mean | week sd |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| `model_components` | 0.679 | 0.675 | 0.645 | 0.672 | 0.666 | 0.683 | 0.664 | 0.658 | 0.694 | 0.671 | 0.015 |
+| `model_flat` | 0.670 | 0.670 | 0.638 | 0.673 | 0.667 | 0.689 | 0.658 | 0.661 | 0.686 | 0.668 | 0.015 |
+| `model_blend` | 0.678 | 0.674 | 0.643 | 0.676 | 0.668 | 0.687 | 0.659 | 0.658 | 0.691 | 0.670 | 0.015 |
+| `sleeper` | 0.644 | 0.700 | 0.635 | 0.673 | 0.666 | 0.682 | 0.657 | 0.664 | 0.698 | 0.669 | 0.022 |
+| `e_pts` | 0.647 | 0.668 | 0.636 | 0.673 | 0.666 | 0.674 | 0.657 | 0.654 | 0.693 | 0.663 | 0.017 |
 
 No comparator is trending: every span move is inside twice its week-to-week standard deviation.
 
@@ -24,9 +24,9 @@ Share of each comparator's big misses by reason, all weeks pooled. `inactive_mis
 
 | comparator | big misses | `left_early` | `teammate_out` | `blowout_script` | `volume_up` | `volume_down` | `td_variance` | `unexplained` | learnable | noise | `inactive_missed` (apart) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| `model_components` | 122 | 5 (4%) | 6 (5%) | 2 (2%) | 40 (33%) | 8 (7%) | 29 (24%) | 32 (26%) | 46% | 54% | 53 |
-| `sleeper` | 117 | 7 (6%) | 7 (6%) | 3 (3%) | 37 (32%) | 11 (9%) | 27 (23%) | 25 (21%) | 50% | 50% | 35 |
-| `e_pts` | 133 | 4 (3%) | 8 (6%) | 3 (2%) | 41 (31%) | 15 (11%) | 28 (21%) | 34 (26%) | 50% | 50% | 41 |
+| `model_components` | 141 | 7 (5%) | 6 (4%) | 2 (1%) | 46 (33%) | 9 (6%) | 34 (24%) | 37 (26%) | 45% | 55% | 61 |
+| `sleeper` | 135 | 9 (7%) | 7 (5%) | 3 (2%) | 43 (32%) | 12 (9%) | 33 (24%) | 28 (21%) | 48% | 52% | 40 |
+| `e_pts` | 151 | 6 (4%) | 8 (5%) | 3 (2%) | 47 (31%) | 16 (11%) | 34 (23%) | 37 (25%) | 49% | 51% | 53 |
 
 Per week, the 95th percentile of |error| on the scored rows (the `top 5%` rule would have cut here instead of at 12):
 
@@ -40,6 +40,7 @@ Per week, the 95th percentile of |error| on the scored rows (the `top 5%` rule w
 | 2026 wk09 | 14.3 | 14.0 | 14.7 |
 | 2026 wk10 | 15.4 | 15.0 | 15.4 |
 | 2026 wk11 | 11.6 | 11.6 | 11.9 |
+| 2026 wk12 | 16.8 | 16.1 | 16.1 |
 
 ## Band coverage: actuals against the frozen p10 / p90
 
@@ -47,69 +48,92 @@ Share of played rows (PPR, `data/player_weeks.csv` against `data/model_pts.csv`)
 
 | position | n | inside [p10, p90] | above p90 | below p10 |
 |---|---|---|---|---|
-| QB | 269 | 83.6% | 9.7% | 6.7% |
-| RB | 572 | 80.1% | 11.7% | 8.2% |
-| WR | 985 | 78.9% | 12.5% | 8.6% |
-| TE | 576 | 80.9% | 11.5% | 7.6% |
-| ALL | 2402 | 80.2% | 11.7% | 8.1% |
+| QB | 307 | 82.4% | 9.4% | 8.1% |
+| RB | 653 | 80.4% | 11.6% | 8.0% |
+| WR | 1121 | 79.1% | 12.4% | 8.5% |
+| TE | 649 | 80.6% | 11.6% | 7.9% |
+| ALL | 2730 | 80.1% | 11.7% | 8.2% |
 
 Targets: 80% inside, 10% above, 10% below. A tail over 10% is short (stretch it), one under 10% is slack (shrink only on a say-so).
 
-## Top 15 misses, 2026 week 11
+## Top 15 misses, 2026 week 12
 
 Each comparator's largest played misses that week with the evidence behind the reason (expected = trailing mean over his earlier played weeks this season; volume = pass attempts + carries for a QB, carries + targets otherwise; margin = his team's final margin).
 
-**`model_components`** (6 shown)
+**`model_components`** (15 shown)
 
 | player | pos | team | league | predicted | actual | error | reason | secondary | vol exp/act | TD exp/act | snap% trail/act | margin | teammate out |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Jonah Coleman | RB | DEN | gooma-s-family-league | 14.9 | 34.9 | -20.0 | `volume_up` | `td_variance` | 16.0/29 | 0.7/3 | 0.64/0.85 | 14 |  |
-| Ted Hurst III | WR | TB | gooma-s-family-league | 2.9 | 22.6 | -19.7 | `volume_up` | `td_variance` | 1.0/7 | 0.0/2 | 0.33/0.64 | -10 |  |
-| Dak Prescott | QB | DAL | gooma-s-family-league | 20.3 | 35.9 | -15.6 | `td_variance` |  | 42.3/37 | 3.0/5 | 1.00/1.00 | 21 |  |
-| Ashton Jeanty | RB | LV | gooma-s-family-league | 13.2 | 27.9 | -14.7 | `volume_up` |  | 10.7/19 | 0.0/1 | 0.58/0.84 | -14 |  |
-| Jack Bech | WR | LV | where-you-at | 4.2 | 18.8 | -14.6 | `volume_up` |  | 3.7/9 | 0.0/1 | 0.48/0.79 | -14 |  |
-| Ja'Marr Chase | WR | CIN | gooma-s-family-league | 20.6 | 8.1 | 12.5 | `volume_down` |  | 14.0/9 | 0.7/0 | 0.90/0.97 | -2 |  |
+| DeVonta Smith | WR | PHI | gooma-s-family-league | 13.7 | 43.0 | -29.3 | `td_variance` |  | 11.3/14 | 0.3/2 | 0.82/0.73 | 1 |  |
+| Chuba Hubbard | RB | CAR | gooma-s-family-league | 15.0 | 44.0 | -29.0 | `td_variance` |  | 26.7/30 | 1.3/3 | 0.85/0.90 | 18 |  |
+| Rhamondre Stevenson | RB | NE | gooma-s-family-league | 13.9 | 42.0 | -28.1 | `volume_up` | `td_variance` | 13.0/23 | 0.3/4 | 0.60/0.74 | 25 |  |
+| Jahmyr Gibbs | RB | DET | gooma-s-family-league | 23.6 | 48.2 | -24.6 | `unexplained` |  | 26.3/26 | 1.7/3 | 0.70/0.75 | -4 |  |
+| Malachi Fields | WR | NYG | we-can-think-of-something-funny | 7.0 | 26.0 | -19.0 | `volume_up` |  | 4.7/8 | 0.0/1 | 0.87/0.88 | 4 |  |
+| Jalen Coker | WR | CAR | gooma-s-family-league | 9.6 | 28.2 | -18.6 | `unexplained` |  | 6.0/7 | 0.0/1 | 0.82/0.74 | 18 |  |
+| Jonathan Taylor | RB | IND | gooma-s-family-league | 14.8 | 32.9 | -18.1 | `volume_up` | `td_variance` | 18.0/25 | 0.0/2 | 0.68/0.89 | -4 |  |
+| Blake Corum | RB | LA | gooma-s-family-league | 10.8 | 28.5 | -17.7 | `volume_up` |  | 15.3/35 | 1.0/1 | 0.39/0.74 | 13 |  |
+| Javonte Williams | RB | DAL | gooma-s-family-league | 15.7 | 33.3 | -17.6 | `volume_up` | `td_variance` | 21.0/32 | 1.0/3 | 0.69/0.84 | -1 |  |
+| Joe Milton III | QB | PHI | gooma-s-family-league | 13.7 | 30.7 | -17.1 | `td_variance` |  | 34.5/34 | 0.0/4 | 1.00/1.00 | 1 |  |
+| Ja'Marr Chase | WR | CIN | gooma-s-family-league | 19.3 | 2.5 | 16.8 | `volume_down` |  | 11.7/5 | 0.3/0 | 0.90/0.81 | 10 |  |
+| Josh Allen | QB | BUF | gooma-s-family-league | 18.4 | 3.5 | 14.8 | `td_variance` |  | 36.0/28 | 1.7/0 | 0.97/1.00 | 3 |  |
+| D'Andre Swift | RB | CHI | gooma-s-family-league | 14.6 | 29.2 | -14.6 | `unexplained` |  | 19.3/17 | 1.3/1 | 0.65/0.49 | 4 |  |
+| Rome Odunze | WR | CHI | gooma-s-family-league | 13.1 | 26.7 | -13.6 | `volume_up` | `td_variance` | 5.7/9 | 0.3/2 | 0.89/0.99 | 4 |  |
+| Bo Nix | QB | DEN | gooma-s-family-league | 14.8 | 1.5 | 13.3 | `td_variance` |  | 39.3/41 | 1.7/0 | 1.00/1.00 | -22 |  |
 
-**`sleeper`** (8 shown)
-
-| player | pos | team | league | predicted | actual | error | reason | secondary | vol exp/act | TD exp/act | snap% trail/act | margin | teammate out |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Ted Hurst III | WR | TB | gooma-s-family-league | 1.8 | 22.6 | -20.9 | `volume_up` | `td_variance` | 1.0/7 | 0.0/2 | 0.33/0.64 | -10 |  |
-| Jonah Coleman | RB | DEN | gooma-s-family-league | 17.4 | 34.9 | -17.5 | `volume_up` | `td_variance` | 16.0/29 | 0.7/3 | 0.64/0.85 | 14 |  |
-| Ashton Jeanty | RB | LV | gooma-s-family-league | 12.9 | 27.9 | -15.0 | `volume_up` |  | 10.7/19 | 0.0/1 | 0.58/0.84 | -14 |  |
-| Dak Prescott | QB | DAL | gooma-s-family-league | 21.1 | 35.9 | -14.8 | `td_variance` |  | 42.3/37 | 3.0/5 | 1.00/1.00 | 21 |  |
-| Jack Bech | WR | LV | where-you-at | 4.4 | 18.8 | -14.4 | `volume_up` |  | 3.7/9 | 0.0/1 | 0.48/0.79 | -14 |  |
-| Ja'Marr Chase | WR | CIN | gooma-s-family-league | 21.9 | 8.1 | 13.8 | `volume_down` |  | 14.0/9 | 0.7/0 | 0.90/0.97 | -2 |  |
-| Antonio Williams | WR | WAS | gooma-s-family-league | 8.2 | 21.2 | -13.0 | `volume_up` |  | 5.0/11 | 0.3/0 | 0.84/0.84 | 2 |  |
-| Luther Burden III | WR | CHI | gooma-s-family-league | 15.3 | 3.3 | 12.0 | `volume_down` |  | 8.0/4 | 1.0/0 | 0.58/0.59 | 8 |  |
-
-**`e_pts`** (9 shown)
+**`sleeper`** (15 shown)
 
 | player | pos | team | league | predicted | actual | error | reason | secondary | vol exp/act | TD exp/act | snap% trail/act | margin | teammate out |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Ted Hurst III | WR | TB | gooma-s-family-league | 1.6 | 22.6 | -21.0 | `volume_up` | `td_variance` | 1.0/7 | 0.0/2 | 0.33/0.64 | -10 |  |
-| Jonah Coleman | RB | DEN | gooma-s-family-league | 17.4 | 34.9 | -17.5 | `volume_up` | `td_variance` | 16.0/29 | 0.7/3 | 0.64/0.85 | 14 |  |
-| Jack Bech | WR | LV | where-you-at | 4.0 | 18.8 | -14.8 | `volume_up` |  | 3.7/9 | 0.0/1 | 0.48/0.79 | -14 |  |
-| Ashton Jeanty | RB | LV | gooma-s-family-league | 14.1 | 27.9 | -13.8 | `volume_up` |  | 10.7/19 | 0.0/1 | 0.58/0.84 | -14 |  |
-| Antonio Williams | WR | WAS | gooma-s-family-league | 7.8 | 21.2 | -13.4 | `volume_up` |  | 5.0/11 | 0.3/0 | 0.84/0.84 | 2 |  |
-| Dak Prescott | QB | DAL | gooma-s-family-league | 23.3 | 35.9 | -12.6 | `td_variance` |  | 42.3/37 | 3.0/5 | 1.00/1.00 | 21 |  |
-| Emmett Johnson | RB | KC | gooma-s-family-league | 11.8 | 24.3 | -12.5 | `teammate_out` | `volume_up` | 13.7/27 | 1.3/1 | 0.46/0.82 | 27 | Kenneth Walker III |
-| Ja'Marr Chase | WR | CIN | gooma-s-family-league | 20.5 | 8.1 | 12.4 | `volume_down` |  | 14.0/9 | 0.7/0 | 0.90/0.97 | -2 |  |
-| Michael Mayer | TE | LV | gooma-s-family-league | 13.5 | 1.4 | 12.1 | `unexplained` |  | 4.3/4 | 0.0/0 | 0.79/0.67 | -14 | Brock Bowers |
+| DeVonta Smith | WR | PHI | gooma-s-family-league | 13.9 | 43.0 | -29.1 | `td_variance` |  | 11.3/14 | 0.3/2 | 0.82/0.73 | 1 |  |
+| Chuba Hubbard | RB | CAR | gooma-s-family-league | 15.6 | 44.0 | -28.4 | `td_variance` |  | 26.7/30 | 1.3/3 | 0.85/0.90 | 18 |  |
+| Rhamondre Stevenson | RB | NE | gooma-s-family-league | 15.4 | 42.0 | -26.6 | `volume_up` | `td_variance` | 13.0/23 | 0.3/4 | 0.60/0.74 | 25 |  |
+| Jahmyr Gibbs | RB | DET | gooma-s-family-league | 25.7 | 48.2 | -22.5 | `unexplained` |  | 26.3/26 | 1.7/3 | 0.70/0.75 | -4 |  |
+| Malachi Fields | WR | NYG | we-can-think-of-something-funny | 6.3 | 26.0 | -19.7 | `volume_up` |  | 4.7/8 | 0.0/1 | 0.87/0.88 | 4 |  |
+| Jonathan Taylor | RB | IND | gooma-s-family-league | 15.7 | 32.9 | -17.2 | `volume_up` | `td_variance` | 18.0/25 | 0.0/2 | 0.68/0.89 | -4 |  |
+| Jalen Coker | WR | CAR | gooma-s-family-league | 11.2 | 28.2 | -17.0 | `unexplained` |  | 6.0/7 | 0.0/1 | 0.82/0.74 | 18 |  |
+| Blake Corum | RB | LA | gooma-s-family-league | 11.6 | 28.5 | -16.9 | `volume_up` |  | 15.3/35 | 1.0/1 | 0.39/0.74 | 13 |  |
+| Joe Milton III | QB | PHI | gooma-s-family-league | 14.0 | 30.7 | -16.7 | `td_variance` |  | 34.5/34 | 0.0/4 | 1.00/1.00 | 1 |  |
+| Ja'Marr Chase | WR | CIN | gooma-s-family-league | 18.9 | 2.5 | 16.4 | `volume_down` |  | 11.7/5 | 0.3/0 | 0.90/0.81 | 10 |  |
+| Josh Allen | QB | BUF | gooma-s-family-league | 19.6 | 3.5 | 16.1 | `td_variance` |  | 36.0/28 | 1.7/0 | 0.97/1.00 | 3 |  |
+| Javonte Williams | RB | DAL | gooma-s-family-league | 18.2 | 33.3 | -15.1 | `volume_up` | `td_variance` | 21.0/32 | 1.0/3 | 0.69/0.84 | -1 |  |
+| Saquon Barkley | RB | PHI | gooma-s-family-league | 15.4 | 0.7 | 14.7 | `left_early` | `volume_down` | 15.0/5 | 1.0/0 | 0.52/0.17 | 1 |  |
+| Jayden Daniels | QB | WAS | gooma-s-family-league | 21.5 | 7.1 | 14.4 | `td_variance` |  | 41.3/35 | 1.3/0 | 1.00/0.95 | 10 |  |
+| D'Andre Swift | RB | CHI | gooma-s-family-league | 15.2 | 29.2 | -14.0 | `unexplained` |  | 19.3/17 | 1.3/1 | 0.65/0.49 | 4 |  |
 
-**Did not play, predicted > 5 (`model_components`, 7 players; status layer, not scored)**
+**`e_pts`** (15 shown)
 
-Gameday inactive list (nflverse weekly_rosters, posted ~90 min before kickoff; the pre-lock run and serve act on it): 4 of 7 on the gameday inactive list. The rest dressed and did not play, or were never listed.
+| player | pos | team | league | predicted | actual | error | reason | secondary | vol exp/act | TD exp/act | snap% trail/act | margin | teammate out |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Chuba Hubbard | RB | CAR | gooma-s-family-league | 14.0 | 44.0 | -30.0 | `td_variance` |  | 26.7/30 | 1.3/3 | 0.85/0.90 | 18 |  |
+| DeVonta Smith | WR | PHI | gooma-s-family-league | 15.4 | 43.0 | -27.6 | `td_variance` |  | 11.3/14 | 0.3/2 | 0.82/0.73 | 1 |  |
+| Rhamondre Stevenson | RB | NE | gooma-s-family-league | 15.4 | 42.0 | -26.6 | `volume_up` | `td_variance` | 13.0/23 | 0.3/4 | 0.60/0.74 | 25 |  |
+| Jahmyr Gibbs | RB | DET | gooma-s-family-league | 25.9 | 48.2 | -22.3 | `unexplained` |  | 26.3/26 | 1.7/3 | 0.70/0.75 | -4 |  |
+| Malachi Fields | WR | NYG | we-can-think-of-something-funny | 7.0 | 26.0 | -19.0 | `volume_up` |  | 4.7/8 | 0.0/1 | 0.87/0.88 | 4 |  |
+| Jonathan Taylor | RB | IND | gooma-s-family-league | 14.2 | 32.9 | -18.7 | `volume_up` | `td_variance` | 18.0/25 | 0.0/2 | 0.68/0.89 | -4 |  |
+| Javonte Williams | RB | DAL | gooma-s-family-league | 15.8 | 33.3 | -17.5 | `volume_up` | `td_variance` | 21.0/32 | 1.0/3 | 0.69/0.84 | -1 |  |
+| Blake Corum | RB | LA | gooma-s-family-league | 11.5 | 28.5 | -17.0 | `volume_up` |  | 15.3/35 | 1.0/1 | 0.39/0.74 | 13 |  |
+| Jalen Coker | WR | CAR | gooma-s-family-league | 11.9 | 28.2 | -16.3 | `unexplained` |  | 6.0/7 | 0.0/1 | 0.82/0.74 | 18 |  |
+| Saquon Barkley | RB | PHI | gooma-s-family-league | 16.9 | 0.7 | 16.2 | `left_early` | `volume_down` | 15.0/5 | 1.0/0 | 0.52/0.17 | 1 |  |
+| Jayden Daniels | QB | WAS | gooma-s-family-league | 23.2 | 7.1 | 16.1 | `td_variance` |  | 41.3/35 | 1.3/0 | 1.00/0.95 | 10 |  |
+| D'Andre Swift | RB | CHI | gooma-s-family-league | 13.8 | 29.2 | -15.4 | `unexplained` |  | 19.3/17 | 1.3/1 | 0.65/0.49 | 4 |  |
+| Ja'Marr Chase | WR | CIN | gooma-s-family-league | 17.3 | 2.5 | 14.8 | `volume_down` |  | 11.7/5 | 0.3/0 | 0.90/0.81 | 10 |  |
+| Josh Allen | QB | BUF | gooma-s-family-league | 18.3 | 3.5 | 14.8 | `td_variance` |  | 36.0/28 | 1.7/0 | 0.97/1.00 | 3 |  |
+| Rome Odunze | WR | CHI | gooma-s-family-league | 12.5 | 26.7 | -14.2 | `volume_up` | `td_variance` | 5.7/9 | 0.3/2 | 0.89/0.99 | 4 |  |
+
+**Did not play, predicted > 5 (`model_components`, 8 players; status layer, not scored)**
+
+Gameday inactive list (nflverse weekly_rosters, posted ~90 min before kickoff; the pre-lock run and serve act on it): 3 of 8 on the gameday inactive list. The rest dressed and did not play, or were never listed.
 
 | player | pos | team | league | predicted | on inactive list |
 |---|---|---|---|---|---|
-| Carson Beck | QB | ARI | we-can-think-of-something-funny | 10.4 | yes |
-| Dalton Kincaid | TE | BUF | gooma-s-family-league | 8.8 | yes |
-| Ja'Kobi Lane | WR | BAL | gooma-s-family-league | 7.5 | no |
-| Tyjae Spears | RB | TEN | gooma-s-family-league | 6.8 | no |
-| Oronde Gadsden II | TE | LAC | we-can-think-of-something-funny | 5.9 | no |
-| Brock Bowers | TE | LV | gooma-s-family-league | 5.3 | yes |
-| Audric Estime | RB | NO | james-gregg-espn | 5.1 | yes |
+| Tee Higgins | WR | CIN | gooma-s-family-league | 15.0 | yes |
+| Aaron Rodgers | QB | PIT | where-you-at | 13.3 | no |
+| Tanner McKee | QB | PHI | gooma-s-family-league | 10.5 | no |
+| Ryan Flournoy | WR | DAL | gooma-s-family-league | 6.9 | no |
+| Brock Bowers | TE | LV | gooma-s-family-league | 6.3 | yes |
+| Ja'Kobi Lane | WR | BAL | gooma-s-family-league | 6.1 | no |
+| Kyler Murray | QB | MIN | gooma-s-family-league | 6.0 | no |
+| Denzel Boston | WR | CLE | gooma-s-family-league | 5.2 | yes |
 
 ## Candidate signals (derived)
 
@@ -117,13 +141,13 @@ For each reason class, the share of the model's played big misses it explains, t
 
 | reason | share of model big misses | features that carry the signal | status in `serving_config.json` inputs |
 |---|---|---|---|
-| `volume_up` | 33% (40) | `opps_l1`, `opps_l2`, `opps_l3`, `target_share_l1`, `carry_share_l1`, `role_score`, `role_rank_pos`, `opps_trend` | served: `opps_l1`, `opps_l2`, `opps_l3`, `target_share_l1`, `carry_share_l1`, `role_score`, `role_rank_pos` ; not built: `opps_trend` |
-| `volume_down` | 7% (8) | `opps_l1`, `opps_l2`, `opps_l3`, `target_share_l1`, `carry_share_l1`, `role_score`, `role_rank_pos`, `opps_trend` | served: `opps_l1`, `opps_l2`, `opps_l3`, `target_share_l1`, `carry_share_l1`, `role_score`, `role_rank_pos` ; not built: `opps_trend` |
-| `teammate_out` | 5% (6) | `tm_out_above_n`, `tm_out_group_opps`, `tm_out_targets_all`, `tm_out_carries_all`, `tm_group_size` | served: `tm_out_above_n`, `tm_out_group_opps`, `tm_out_targets_all`, `tm_out_carries_all`, `tm_group_size` |
-| `blowout_script` | 2% (2) | `team_spread`, `implied_team_total`, `total_line` | served: `team_spread`, `implied_team_total`, `total_line` |
-| `left_early` | 4% (5) | `snap_pct_l1`, `inj_weeks_since_report`, `inj_report_status`, `inj_practice_status` | served: `snap_pct_l1`, `inj_weeks_since_report` ; pruned: `inj_report_status`, `inj_practice_status` |
-| `td_variance` | 24% (29) | `td_luck_rush_std`, `td_luck_rec_std`, `td_luck_pass_std`, `td_luck_total_std`, `td_luck_total_prev` | served: `td_luck_rush_std`, `td_luck_rec_std`, `td_luck_pass_std`, `td_luck_total_std`, `td_luck_total_prev` |
-| `inactive_missed` | 53 rows, counted apart (28 of 53 on the gameday inactive list) | status layer (`ff.status`, Sleeper `injury_status`, the nflverse report, the gameday inactive list), not a feature | n/a |
+| `volume_up` | 33% (46) | `opps_l1`, `opps_l2`, `opps_l3`, `target_share_l1`, `carry_share_l1`, `role_score`, `role_rank_pos`, `opps_trend` | served: `opps_l1`, `opps_l2`, `opps_l3`, `target_share_l1`, `carry_share_l1`, `role_score`, `role_rank_pos` ; not built: `opps_trend` |
+| `volume_down` | 6% (9) | `opps_l1`, `opps_l2`, `opps_l3`, `target_share_l1`, `carry_share_l1`, `role_score`, `role_rank_pos`, `opps_trend` | served: `opps_l1`, `opps_l2`, `opps_l3`, `target_share_l1`, `carry_share_l1`, `role_score`, `role_rank_pos` ; not built: `opps_trend` |
+| `teammate_out` | 4% (6) | `tm_out_above_n`, `tm_out_group_opps`, `tm_out_targets_all`, `tm_out_carries_all`, `tm_group_size` | served: `tm_out_above_n`, `tm_out_group_opps`, `tm_out_targets_all`, `tm_out_carries_all`, `tm_group_size` |
+| `blowout_script` | 1% (2) | `team_spread`, `implied_team_total`, `total_line` | served: `team_spread`, `implied_team_total`, `total_line` |
+| `left_early` | 5% (7) | `snap_pct_l1`, `inj_weeks_since_report`, `inj_report_status`, `inj_practice_status` | served: `snap_pct_l1`, `inj_weeks_since_report` ; pruned: `inj_report_status`, `inj_practice_status` |
+| `td_variance` | 24% (34) | `td_luck_rush_std`, `td_luck_rec_std`, `td_luck_pass_std`, `td_luck_total_std`, `td_luck_total_prev` | served: `td_luck_rush_std`, `td_luck_rec_std`, `td_luck_pass_std`, `td_luck_total_std`, `td_luck_total_prev` |
+| `inactive_missed` | 61 rows, counted apart (31 of 61 on the gameday inactive list) | status layer (`ff.status`, Sleeper `injury_status`, the nflverse report, the gameday inactive list), not a feature | n/a |
 
 ## Limits
 
