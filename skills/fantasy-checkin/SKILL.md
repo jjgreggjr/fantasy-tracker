@@ -1,9 +1,9 @@
 ---
-name: checkin
-description: "James's lineup check-in for the fantasy tracker (jjgreggjr/fantasy-tracker): pipeline health, last week's results, season lineup efficiency, whether the model served, the E_pts / model / call lineup for all four leagues, and a once-a-week research pass on the model's big misses that raises candidates. Use whenever he says /checkin, 'check-in', 'Thursday check', or asks to check his lineups across leagues."
+name: fantasy-checkin
+description: "James's lineup check-in for the fantasy tracker (jjgreggjr/fantasy-tracker): pipeline health, last week's results, season lineup efficiency, whether the model served, the E_pts / model / call lineup for all four leagues, and a once-a-week research pass on the model's big misses that raises candidates. Use whenever he says /fantasy-checkin, 'check-in', 'Thursday check', or asks to check his lineups across leagues."
 ---
 
-# /checkin
+# /fantasy-checkin
 
 The Thursday routine, written down. Same shape every run, fresh injuries every run,
 cheap to re-run. Steps 1-5 only read committed files (plus the live Sleeper read).
@@ -97,7 +97,7 @@ tests a candidate; it only raises it.
    clock):
    ```
    Workflow({
-     scriptPath: "skills/checkin/miss_research.workflow.js",
+     scriptPath: "skills/fantasy-checkin/miss_research.workflow.js",
      args: { season: 2026, week: <W>, researched_at: "<YYYY-MM-DD>", misses_path: "<scratch>/misses.json" }
    })
    ```

@@ -1,7 +1,7 @@
-// Miss research swarm for the /checkin skill (skills/checkin/SKILL.md, step 6).
+// Miss research swarm for the /fantasy-checkin skill (skills/fantasy-checkin/SKILL.md, step 6).
 //
 // Run with the Workflow tool:
-//   Workflow({ scriptPath: "skills/checkin/miss_research.workflow.js",
+//   Workflow({ scriptPath: "skills/fantasy-checkin/miss_research.workflow.js",
 //              args: { season, week, researched_at, misses_path } })
 // where `misses_path` is the absolute path of the file written by
 // `python -m ff.checkin misses --json > <scratch>/misses.json` and
