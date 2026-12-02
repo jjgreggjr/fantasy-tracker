@@ -285,6 +285,16 @@ season,week,type,action,sleeper_id,name,rosters
 2026,11,free_agent,drop,7600,Pat Freiermuth,2
 2026,11,free_agent,add,12499,Elic Ayomanor,2
 2026,11,free_agent,drop,12634,Jordan Watkins,2
+2026,12,waiver,add,13968,,4
+2026,12,waiver,drop,6650,,4
+2026,12,waiver,add,DEN,,4
+2026,12,waiver,drop,WAS,,4
+2026,12,waiver,add,11577,Will Shipley,2
+2026,12,waiver,drop,12483,Jack Bech,2
+2026,12,waiver,add,6803,Brandon Aiyuk,3
+2026,12,waiver,drop,13411,Zavion Thomas,3
+2026,12,waiver,add,11557,Joe Milton III,2
+2026,12,waiver,drop,4017,Deshaun Watson,2
 2026,12,free_agent,add,13394,Josh Cameron,8
 2026,12,free_agent,drop,12185,,8
 2026,12,free_agent,add,TB,,2

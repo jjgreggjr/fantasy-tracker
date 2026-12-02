@@ -161,10 +161,10 @@ Non-blank frozen values per league-week in `data/model_pts.csv` (the actual-poin
 | 2026 | 12 | james-gregg-espn | 492 | 140 | 492 | 492 | 492 | 397 | 466 |
 | 2026 | 12 | we-can-think-of-something-funny | 492 | 244 | 492 | 492 | 492 | 397 | 466 |
 | 2026 | 12 | where-you-at | 492 | 253 | 492 | 492 | 492 | 397 | 466 |
-| 2026 | 13 | gooma-s-family-league | 386 | 0 | 386 | 386 | 386 | 329 | 375 |
-| 2026 | 13 | james-gregg-espn | 386 | 0 | 386 | 386 | 386 | 329 | 375 |
-| 2026 | 13 | we-can-think-of-something-funny | 386 | 0 | 386 | 386 | 386 | 329 | 375 |
-| 2026 | 13 | where-you-at | 386 | 0 | 386 | 386 | 386 | 329 | 375 |
+| 2026 | 13 | gooma-s-family-league | 445 | 0 | 445 | 445 | 445 | 364 | 421 |
+| 2026 | 13 | james-gregg-espn | 445 | 0 | 445 | 445 | 445 | 364 | 421 |
+| 2026 | 13 | we-can-think-of-something-funny | 445 | 0 | 445 | 445 | 445 | 364 | 421 |
+| 2026 | 13 | where-you-at | 445 | 0 | 445 | 445 | 445 | 364 | 421 |
 
 ## Lineups: which number should pick my lineup
 
