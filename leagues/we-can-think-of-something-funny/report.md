@@ -1,7 +1,7 @@
 # We can think of something funny — 2026 Week 13
 
 dynasty · 31 roster slots  
-Generated 2026-12-02 15:16 UTC · baselines: 2026 only · lineup as of 2026-12-02T15:16:54Z
+Generated 2026-12-02 15:46 UTC · baselines: 2026 only · lineup as of 2026-12-02T15:46:11Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -131,10 +131,10 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | LeQuint Allen Jr. | RB | JAX | 22.3 | 1 | 3 (was 3) | 18% | RB3 on depth chart; age 22 |
 | Isaiah Davis | RB | NYJ | 24.8 | 2 | 3 (was 3) | 1% | RB3 on depth chart; age 25 |
 | Oscar Delp | TE | NO | 23.3 | 0 | 3 (was 3) | 30% | TE3 on depth chart; team passes #1; age 23 |
-| Ke'Shawn Williams | WR | ARI | 24.9 | 1 | 4 (was 5) | 4% | WR4 on depth chart; up from 5; team passes #7; age 25 |
 | Roschon Johnson | RB | CHI | 25.8 | 3 | 3 (was 3) | 1% | RB3 on depth chart; age 26 |
 | Sione Vaki | RB | DET | 25.3 | 2 | 2 (was 2) | 24% | RB2 on depth chart; age 25 |
 | Ben Sinnott | TE | WAS | 24.5 | 2 | 2 (was 2) | 35% | TE2 on depth chart; team passes #15; age 24 |
+| Evan Hull | RB | ARI | 26.1 | 3 | 3 (was 3) | 5% | RB3 on depth chart; age 26 |
 
 
 ## Ask me

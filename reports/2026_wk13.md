@@ -1,6 +1,6 @@
 # Week 13 digest — 2026
 
-Generated 2026-12-02 15:16 UTC  
+Generated 2026-12-02 15:46 UTC  
 Stats through: **Week 12** · Baselines: **2026 only**
 
 
@@ -11,9 +11,9 @@ Stats through: **Week 12** · Baselines: **2026 only**
 - 2025 baseline weeks: 18 weeks
 - players in dimension: 964
 - Sleeper players cache: 2026-12-02
-- projections: 879 players (Sleeper, 2026-12-02T15:17:01Z)
-- league rosters: 3 leagues, lineups read 2026-12-02T15:16:53Z
-- ESPN rosters: Average Joes (2026-12-02T15:17:13Z)
+- projections: 879 players (Sleeper, 2026-12-02T15:46:17Z)
+- league rosters: 3 leagues, lineups read 2026-12-02T15:46:11Z
+- ESPN rosters: Average Joes (2026-12-02T15:46:25Z)
 - status rows: 1577 players; 17 with practice reports
 - gameday inactives: 0 on the week 13 list (games not yet started)
 
@@ -100,7 +100,7 @@ Full report: `leagues/where-you-at/report.md`
 
 **Needs a decision:** Drake Maye (OUT), Breece Hall (BYE), Puka Nacua (IR)
 
-**Trending and still free here:** Sam Darnold (QB, 21.4), Joe Milton III (QB, 15.8), Spencer Rattler (QB, 14.2)
+**Trending and still free here:** Joe Milton III (QB, 15.8), Spencer Rattler (QB, 14.2), Shedeur Sanders (QB, 11.7)
 
 
 Full report: `leagues/james-gregg-espn/report.md`

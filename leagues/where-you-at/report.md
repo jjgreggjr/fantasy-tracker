@@ -1,7 +1,7 @@
 # Where You At? — 2026 Week 13
 
 dynasty · 34 roster slots · IDP  
-Generated 2026-12-02 15:16 UTC · baselines: 2026 only · lineup as of 2026-12-02T15:16:54Z
+Generated 2026-12-02 15:46 UTC · baselines: 2026 only · lineup as of 2026-12-02T15:46:12Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -92,8 +92,8 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Byron Murphy | DB | MIN | CAR | 6.8 | 3.7 |  |  |  | High |  |
 | Keisean Nixon | DB | GB | NO | 6.7 | 6.0 |  |  |  | High |  |
 | Xavier Watts | DB | ATL | DET | 6.7 | 4.7 |  |  |  | High |  |
-| D.J. Reed | DB | DET | ATL | 6.6 | 5.0 |  |  |  | High |  |
 | Chuck Clark | DB | DET | ATL | 6.6 | 4.0 |  |  |  | Med |  |
+| D.J. Reed | DB | DET | ATL | 6.6 | 5.0 |  |  |  | High |  |
 | Byron Murphy II | DL | SEA | DAL | 7.5 | 5.0 |  |  |  | High |  |
 | Zach Allen | DL | DEN | MIA | 7.4 | 4.0 |  |  |  | High |  |
 | Austin Booker | DL | CHI | JAX | 7.2 | 3.0 |  |  |  | High |  |
@@ -112,8 +112,8 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Payton Wilson | LB | PIT | HOU | 7.9 | 10.0 |  |  |  | High |  |
 | Nate Landman | LB | LA | KC | 7.9 | 4.3 |  |  |  | High |  |
 | Barrett Carter | LB | CIN | CLE | 7.9 | 7.0 |  |  |  | High |  |
-| Kyle McCord | QB | MIA | DEN | 9.5 | 2.2 |  | 1 | 10 | High |  |
 | Mitchell Trubisky | QB | TEN | WAS | 9.5 | 2.2 |  | 2 | 24 | Med |  |
+| Kyle McCord | QB | MIA | DEN | 9.5 | 2.2 |  | 1 | 10 | High |  |
 | Carson Beck | QB | ARI | PHI | 16.0 | 3.2 |  | 1 | 6 | Low |  |
 | Spencer Rattler | QB | NO | GB | 14.2 | 3.7 |  | 1 | 26 | Low | 🔥 |
 | Tanner McKee | QB | PHI | ARI | 12.4 | 2.0 |  | 2 | 18 | Med |  |
@@ -155,8 +155,8 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Isaiah Davis | RB | NYJ | 24.8 | 2 | 3 (was 3) | 1% | RB3 on depth chart; age 25 |
 | Xavier Hutchinson | WR | HOU | 26.5 | 3 | 2 (was 2) | 79% | WR2 on depth chart; team passes #8; age 26 |
 | Oscar Delp | TE | NO | 23.3 | 0 | 3 (was 3) | 30% | TE3 on depth chart; team passes #1; age 23 |
-| Ke'Shawn Williams | WR | ARI | 24.9 | 1 | 4 (was 5) | 4% | WR4 on depth chart; up from 5; team passes #7; age 25 |
 | Sione Vaki | RB | DET | 25.3 | 2 | 2 (was 2) | 24% | RB2 on depth chart; age 25 |
+| Ben Sinnott | TE | WAS | 24.5 | 2 | 2 (was 2) | 35% | TE2 on depth chart; team passes #15; age 24 |
 
 
 ## Ask me

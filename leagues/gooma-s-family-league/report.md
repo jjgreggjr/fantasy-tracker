@@ -1,7 +1,7 @@
 # Gooma's Family League — 2026 Week 13
 
 redraft · 20 roster slots  
-Generated 2026-12-02 15:16 UTC · baselines: 2026 only · lineup as of 2026-12-02T15:16:53Z
+Generated 2026-12-02 15:46 UTC · baselines: 2026 only · lineup as of 2026-12-02T15:46:11Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -98,8 +98,8 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Elijah Higgins | TE | ARI | PHI | 6.7 | 3.4 | 12% | 2 | 18 | Med |  |
 | Evan Engram | TE | DEN | MIA | 5.6 | 3.1 | 11% | 1 | 29 | Med |  |
 | Oronde Gadsden II | TE | LAC | TB | 5.4 | 2.8 | 10% | 3 | 4 | Low |  |
-| David Njoku | TE | LAC | TB | 5.1 | 2.5 | 8% | 2 | 4 | Med |  |
 | Colby Parkinson | TE | LA | KC | 5.1 | 3.2 | 12% | 2 | 20 | Med |  |
+| David Njoku | TE | LAC | TB | 5.1 | 2.5 | 8% | 2 | 4 | Med |  |
 | Kevin Austin Jr. | WR | NO | GB | 9.7 | 4.6 |  |  | 13 | Low |  |
 | Treylon Burks | WR | WAS | TEN | 9.4 | 4.8 | 16% | 3 | 1 | Low | 🔥 |
 | Malachi Fields | WR | NYG | SF | 8.7 | 4.8 | 16% | 2 | 5 | Med | 🔥 |
@@ -125,8 +125,8 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | LeQuint Allen Jr. | RB | JAX | 22.3 | 1 | 3 (was 3) | 18% | RB3 on depth chart; age 22 |
 | Isaiah Davis | RB | NYJ | 24.8 | 2 | 3 (was 3) | 1% | RB3 on depth chart; age 25 |
 | Oscar Delp | TE | NO | 23.3 | 0 | 3 (was 3) | 30% | TE3 on depth chart; team passes #1; age 23 |
-| Ke'Shawn Williams | WR | ARI | 24.9 | 1 | 4 (was 5) | 4% | WR4 on depth chart; up from 5; team passes #7; age 25 |
 | Roschon Johnson | RB | CHI | 25.8 | 3 | 3 (was 3) | 1% | RB3 on depth chart; age 26 |
+| Sione Vaki | RB | DET | 25.3 | 2 | 2 (was 2) | 24% | RB2 on depth chart; age 25 |
 
 
 ## Ask me

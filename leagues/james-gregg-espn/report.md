@@ -1,7 +1,7 @@
 # Average Joes — 2026 Week 13
 
 redraft · 17 roster slots  
-Generated 2026-12-02 15:16 UTC · baselines: 2026 only · lineup as of 2026-12-02T15:17:13Z
+Generated 2026-12-02 15:46 UTC · baselines: 2026 only · lineup as of 2026-12-02T15:46:25Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -58,29 +58,29 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 
 | Player | Pos | Tm | Opp | E_pts | Opps | Share | Depth | DvP | Conf | Trending |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Sam Darnold | QB | SEA | DAL | 21.4 | 2.7 |  | 1 | 3 | High | 🔥 |
 | Baker Mayfield | QB | TB | LAC | 18.2 | 5.3 |  | 1 | 4 | High |  |
 | Michael Penix Jr. | QB | ATL | DET | 16.6 | 2.7 |  | 1 | 20 | Med |  |
 | J.J. McCarthy | QB | NYG | SF | 16.1 | 3.6 |  | 1 | 9 | Med |  |
 | Carson Beck | QB | ARI | PHI | 16.0 | 3.2 |  | 1 | 6 | Low |  |
 | Joe Milton III | QB | PHI | ARI | 15.8 | 2.7 |  | 1 | 18 | Med | 🔥 |
+| Spencer Rattler | QB | NO | GB | 14.2 | 3.7 |  | 1 | 26 | Low | 🔥 |
 | Phil Mafah | RB | NYG | SF | 9.8 | 7.0 |  |  | 31 | Low |  |
 | Dylan Sampson | RB | CLE | CIN | 9.5 | 10.0 | 28% | 2 | 17 | High | 🔥 |
 | Jordan Mason | RB | MIN | CAR | 12.9 | 13.7 | 46% | 1 | 3 | High | 🔥 |
-| Emanuel Wilson | RB | SEA | DAL | 12.6 | 8.4 |  | 3 | 14 | Low |  |
 | Devin Neal | RB | WAS | TEN | 12.6 | 8.4 |  |  | 8 | Low |  |
+| Emanuel Wilson | RB | SEA | DAL | 12.6 | 8.4 |  | 3 | 14 | Low |  |
 | Tyler Allgeier | RB | ARI | PHI | 10.9 | 15.5 | 50% | 1 | 25 | High | 🔥 |
 | Dalton Kincaid | TE | BUF | NE | 8.7 | 4.5 | 16% | 1 | 32 | Med |  |
 | Sam Roush | TE | CHI | JAX | 7.9 | 4.1 | 13% | 2 | 26 | Med | 🔥 |
 | Cade Otton | TE | TB | LAC | 7.9 | 4.3 | 17% | 1 | 6 | High |  |
-| AJ Barner | TE | SEA | DAL | 7.8 | 5.2 | 15% | 1 | 30 | High | 🔥 |
 | Dalton Schultz | TE | HOU | PIT | 7.6 | 4.6 | 15% | 1 | 28 | Med |  |
 | Darren Waller | TE | CAR | MIN | 7.5 | 4.1 | 12% | 2 | 8 | Med |  |
+| Tyler Higbee | TE | LA | KC | 7.3 | 4.4 | 16% | 1 | 20 | Med |  |
 | Kevin Austin Jr. | WR | NO | GB | 9.7 | 4.6 |  |  | 13 | Low |  |
 | Antonio Williams | WR | WAS | TEN | 15.4 | 5.7 |  | 2 | 1 | Low |  |
 | Kayshon Boutte | WR | HOU | PIT | 13.7 | 1.5 |  | 3 | 12 | Low |  |
-| Khalil Shakir | WR | BUF | NE | 10.8 | 5.0 | 18% | 2 | 3 | Med |  |
 | Chimere Dike | WR | TEN | WAS | 10.8 | 6.1 | 19% | 2 | 26 | High | 🔥 |
+| Khalil Shakir | WR | BUF | NE | 10.8 | 5.0 | 18% | 2 | 3 | Med |  |
 | Mack Hollins | WR | NE | BUF | 10.2 | 4.5 |  | 1 | 31 | Med |  |
 
 
