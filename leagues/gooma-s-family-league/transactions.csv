@@ -193,9 +193,20 @@ season,week,type,action,sleeper_id,name,rosters
 2026,11,free_agent,add,12492,Pat Bryant,2
 2026,11,free_agent,drop,13274,Germie Bernard,2
 2026,11,free_agent,add,CHI,,1
+2026,12,waiver,add,6783,Jerry Jeudy,11
+2026,12,waiver,add,12474,Woody Marks,12
+2026,12,waiver,drop,8122,Bam Knight,12
+2026,12,waiver,add,GB,,11
+2026,12,waiver,drop,CLE,,11
+2026,12,waiver,add,9482,Michael Mayer,12
+2026,12,waiver,drop,7002,Juwan Johnson,12
+2026,12,waiver,add,12524,Shedeur Sanders,12
+2026,12,waiver,drop,4017,Deshaun Watson,12
 2026,12,free_agent,add,9229,Anthony Richardson,12
 2026,12,free_agent,drop,5870,Daniel Jones,12
 2026,12,free_agent,add,CLE,,11
 2026,12,free_agent,drop,9482,Michael Mayer,11
 2026,12,free_agent,add,4972,Mason Rudolph,11
 2026,12,free_agent,drop,96,Aaron Rodgers,11
+2026,13,free_agent,add,13322,Sam Roush,12
+2026,13,free_agent,drop,LAC,,12

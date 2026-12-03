@@ -305,3 +305,5 @@ season,week,type,action,sleeper_id,name,rosters
 2026,12,free_agent,drop,NYJ,,5
 2026,12,free_agent,add,13670,Harrison Wallace III,2
 2026,12,free_agent,drop,5012,Mark Andrews,2
+2026,13,free_agent,add,8135,Treylon Burks,2
+2026,13,free_agent,drop,13670,Harrison Wallace III,2
