@@ -208,5 +208,11 @@ season,week,type,action,sleeper_id,name,rosters
 2026,12,free_agent,drop,9482,Michael Mayer,11
 2026,12,free_agent,add,4972,Mason Rudolph,11
 2026,12,free_agent,drop,96,Aaron Rodgers,11
+2026,13,free_agent,drop,8136,Rachaad White,11
+2026,13,free_agent,add,6130,Devin Singletary,12
+2026,13,free_agent,drop,5022,Dallas Goedert,12
+2026,13,free_agent,add,13285,Malachi Fields,7
+2026,13,free_agent,add,13394,Josh Cameron,6
+2026,13,free_agent,drop,5189,,6
 2026,13,free_agent,add,13322,Sam Roush,12
 2026,13,free_agent,drop,LAC,,12
