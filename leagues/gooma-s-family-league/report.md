@@ -1,7 +1,7 @@
 # Gooma's Family League — 2026 Week 13
 
 redraft · 20 roster slots  
-Generated 2026-12-06 19:32 UTC · baselines: 2026 only · lineup as of 2026-12-06T19:32:14Z
+Generated 2026-12-06 21:31 UTC · baselines: 2026 only · lineup as of 2026-12-06T21:32:00Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -99,8 +99,8 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Zach Ertz | TE | PHI | ARI | 6.7 | 3.3 | 12% | 3 | 2 | Low | 🔥 |
 | Elijah Higgins | TE | ARI | PHI | 6.4 | 3.4 | 12% | 2 | 23 | Med |  |
 | Evan Engram | TE | DEN | MIA | 5.8 | 3.1 | 11% | 1 | 27 | Med |  |
-| Oronde Gadsden II | TE | LAC | TB | 5.5 | 2.8 | 10% | 3 | 4 | Low |  |
 | Colby Parkinson | TE | LA | KC | 5.5 | 3.2 | 12% | 2 | 10 | High |  |
+| Oronde Gadsden II | TE | LAC | TB | 5.5 | 2.8 | 10% | 3 | 4 | Low |  |
 | Kevin Austin Jr. | WR | NO | GB | 9.2 | 4.6 |  |  | 22 | Low |  |
 | Tre Harris | WR | LAC | TB | 8.8 | 4.8 | 16% | 2 | 6 | High |  |
 | Rashid Shaheed | WR | SEA | DAL | 7.7 | 4.4 | 13% | 2 | 1 | Low |  |
@@ -118,7 +118,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Jack Endries | TE | CIN | 22.7 | 0 | 3 (was 3) | 34% | TE3 on depth chart; snap share trending +15%/wk; team passes #4; age 23 |
 | Dylan Laube | RB | LV | 27.0 | 2 | 3 (was 3) | 6% | RB3 on depth chart; snap share trending +11%/wk; age 27 |
 | Elijah Higgins | TE | ARI | 26.1 | 3 | 2 (was 2) | 61% | TE2 on depth chart; snap share trending +8%/wk; team passes #6; age 26 |
-| Josh Williams | RB | TB | 26.5 | 1 | 3 (was 4) | 6% | RB3 on depth chart; up from 4; snap share trending +7%/wk; age 26 |
+| Josh Williams | RB | TB | 26.5 | 1 | 3 (was 3) | 6% | RB3 on depth chart; snap share trending +7%/wk; age 26 |
 | Brevyn Spann-Ford | TE | DAL | 26.9 | 2 | 2 (was 2) | 71% | TE2 on depth chart; snap share trending +6%/wk; team passes #2; age 27 |
 | Ben Sinnott | TE | WAS | 24.5 | 2 | 2 (was 2) | 42% | TE2 on depth chart; snap share trending +6%/wk; team passes #15; age 24 |
 | Isaiah Davis | RB | NYJ | 24.8 | 2 | 3 (was 3) | 2% | RB3 on depth chart; age 25 |

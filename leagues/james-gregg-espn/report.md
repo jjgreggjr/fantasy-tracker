@@ -1,7 +1,7 @@
 # Average Joes — 2026 Week 13
 
 redraft · 17 roster slots  
-Generated 2026-12-06 19:32 UTC · baselines: 2026 only · lineup as of 2026-12-06T19:32:41Z
+Generated 2026-12-06 21:31 UTC · baselines: 2026 only · lineup as of 2026-12-06T21:32:18Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -96,7 +96,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Dylan Laube | RB | LV | 27.0 | 2 | 3 (was 3) | 6% | RB3 on depth chart; snap share trending +11%/wk; age 27 |
 | Michael Mayer | TE | LV | 25.4 | 3 | 2 (was 2) | 72% | TE2 on depth chart; snap share trending +9%/wk; team passes #12; age 25 |
 | Elijah Higgins | TE | ARI | 26.1 | 3 | 2 (was 2) | 61% | TE2 on depth chart; snap share trending +8%/wk; team passes #6; age 26 |
-| Josh Williams | RB | TB | 26.5 | 1 | 3 (was 4) | 6% | RB3 on depth chart; up from 4; snap share trending +7%/wk; age 26 |
+| Josh Williams | RB | TB | 26.5 | 1 | 3 (was 3) | 6% | RB3 on depth chart; snap share trending +7%/wk; age 26 |
 | Brevyn Spann-Ford | TE | DAL | 26.9 | 2 | 2 (was 2) | 71% | TE2 on depth chart; snap share trending +6%/wk; team passes #2; age 27 |
 | Ben Sinnott | TE | WAS | 24.5 | 2 | 2 (was 2) | 42% | TE2 on depth chart; snap share trending +6%/wk; team passes #15; age 24 |
 | Pat Bryant | WR | DEN | 24.0 | 1 | 3 (was 3) | 57% | WR3 on depth chart; team passes #15; age 24 |

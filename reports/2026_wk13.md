@@ -1,6 +1,6 @@
 # Week 13 digest — 2026
 
-Generated 2026-12-06 19:32 UTC  
+Generated 2026-12-06 21:31 UTC  
 Stats through: **Week 12** · Baselines: **2026 only**
 
 
@@ -11,9 +11,9 @@ Stats through: **Week 12** · Baselines: **2026 only**
 - 2025 baseline weeks: 18 weeks
 - players in dimension: 964
 - Sleeper players cache: 2026-12-06
-- projections: 880 players (Sleeper, 2026-12-06T19:32:26Z)
-- league rosters: 3 leagues, lineups read 2026-12-06T19:32:14Z
-- ESPN rosters: Average Joes (2026-12-06T19:32:41Z)
+- projections: 880 players (Sleeper, 2026-12-06T21:32:07Z)
+- league rosters: 3 leagues, lineups read 2026-12-06T21:32:00Z
+- ESPN rosters: Average Joes (2026-12-06T21:32:18Z)
 - status rows: 1597 players; 281 with practice reports
 - gameday inactives: 0 on the week 13 list (games not yet started)
 

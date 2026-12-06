@@ -384,7 +384,7 @@ season,week,team,opponent,home,gameday,spread_line,total_line,roof
 2026,12,TEN,JAX,0,2026-11-29,13.5,47.5,outdoors
 2026,12,WAS,ARI,0,2026-11-29,-6.0,41.5,open
 2026,13,ARI,PHI,1,2026-12-06,3.5,38.5,
-2026,13,ATL,DET,1,2026-12-06,6.5,54.5,
+2026,13,ATL,DET,1,2026-12-06,6.5,54.5,closed
 2026,13,BAL,BYE,0,,,,
 2026,13,BUF,NE,0,2026-12-06,-8.5,44.5,outdoors
 2026,13,CAR,MIN,0,2026-12-06,6.5,44.5,dome
@@ -392,8 +392,8 @@ season,week,team,opponent,home,gameday,spread_line,total_line,roof
 2026,13,CIN,CLE,0,2026-12-06,-7.0,39.5,outdoors
 2026,13,CLE,CIN,1,2026-12-06,7.0,39.5,outdoors
 2026,13,DAL,SEA,0,2026-12-07,7.0,51.5,outdoors
-2026,13,DEN,MIA,1,2026-12-06,-16.5,36.5,outdoors
-2026,13,DET,ATL,0,2026-12-06,-6.5,54.5,
+2026,13,DEN,MIA,1,2026-12-06,-16.5,37.5,outdoors
+2026,13,DET,ATL,0,2026-12-06,-6.5,54.5,closed
 2026,13,GB,NO,0,2026-12-06,-6.5,44.5,dome
 2026,13,HOU,PIT,0,2026-12-06,-2.5,36.5,outdoors
 2026,13,IND,BYE,0,,,,
@@ -402,7 +402,7 @@ season,week,team,opponent,home,gameday,spread_line,total_line,roof
 2026,13,LA,KC,1,2026-12-03,-1.5,43.5,dome
 2026,13,LAC,TB,0,2026-12-06,6.0,41.5,outdoors
 2026,13,LV,BYE,0,,,,
-2026,13,MIA,DEN,0,2026-12-06,16.5,36.5,outdoors
+2026,13,MIA,DEN,0,2026-12-06,16.5,37.5,outdoors
 2026,13,MIN,CAR,1,2026-12-06,-6.5,44.5,dome
 2026,13,NE,BUF,1,2026-12-06,8.5,44.5,outdoors
 2026,13,NO,GB,1,2026-12-06,6.5,44.5,dome

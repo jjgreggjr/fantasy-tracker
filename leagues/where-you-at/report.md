@@ -1,7 +1,7 @@
 # Where You At? — 2026 Week 13
 
 dynasty · 34 roster slots · IDP  
-Generated 2026-12-06 19:32 UTC · baselines: 2026 only · lineup as of 2026-12-06T19:32:15Z
+Generated 2026-12-06 21:31 UTC · baselines: 2026 only · lineup as of 2026-12-06T21:32:00Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -94,17 +94,17 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Player | Pos | Tm | Opp | E_pts | Opps | Share | Depth | DvP | Conf | Trending |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Brandon Jones | DB | DEN | MIA | 7.5 | 4.0 |  |  |  | High |  |
-| Byron Murphy | DB | MIN | CAR | 6.8 | 3.7 |  |  |  | High |  |
 | Keisean Nixon | DB | GB | NO | 6.8 | 6.0 |  |  |  | High |  |
+| Byron Murphy | DB | MIN | CAR | 6.8 | 3.7 |  |  |  | High |  |
 | Xavier Watts | DB | ATL | DET | 6.7 | 4.7 |  |  |  | High |  |
 | Chuck Clark | DB | DET | ATL | 6.6 | 4.0 |  |  |  | High |  |
 | D.J. Reed | DB | DET | ATL | 6.6 | 5.0 |  |  |  | High |  |
-| Zach Allen | DL | DEN | MIA | 7.5 | 4.0 |  |  |  | High |  |
 | Byron Murphy II | DL | SEA | DAL | 7.5 | 5.0 |  |  |  | High |  |
+| Zach Allen | DL | DEN | MIA | 7.5 | 4.0 |  |  |  | High |  |
 | Austin Booker | DL | CHI | JAX | 6.9 | 3.0 |  |  |  | High |  |
 | Leonard Williams | DL | SEA | DAL | 6.7 | 2.0 |  |  |  | High |  |
 | Alim McNeill | DL | DET | ATL | 5.5 | 1.0 |  |  |  | High |  |
-| Malcolm Roach | DL | DEN | MIA | 5.1 | 2.3 |  |  |  | High |  |
+| Mason Graham | DL | CLE | CIN | 5.1 | 2.7 |  |  |  | High |  |
 | Trey Smack | K | GB | NO | 7.7 | 4.3 |  |  |  | High | 🔥 |
 | Dominic Zvada | K | NYG | SF | 7.6 | 5.3 |  |  |  | High |  |
 | Justin Tucker | K | KC | LA | 7.6 | 4.5 |  |  |  | High |  |
@@ -114,8 +114,8 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Ernest Jones | LB | SEA | DAL | 9.9 | 9.0 |  |  |  | High |  |
 | Princely Umanmielen | LB | CAR | MIN | 8.7 | 2.0 |  |  |  | Med |  |
 | Drue Tranquill | LB | KC | LA | 8.4 | 8.3 |  |  |  | High |  |
-| Nate Landman | LB | LA | KC | 7.9 | 4.3 |  |  |  | High |  |
 | Drake Thomas | LB | SEA | DAL | 7.9 | 5.0 |  |  |  | High |  |
+| Nate Landman | LB | LA | KC | 7.9 | 4.3 |  |  |  | High |  |
 | Payton Wilson | LB | PIT | HOU | 7.8 | 10.0 |  |  |  | High |  |
 | Tommy DeVito | QB | NE | BUF | 9.8 | 3.8 |  | 1 | 32 | Med |  |
 | Mason Rudolph | QB | PIT | HOU | 9.8 | 1.4 |  | 1 | 24 | Low |  |
@@ -137,8 +137,8 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | David Njoku | TE | LAC | TB | 4.3 | 2.5 | 9% | 2 | 4 | Med |  |
 | Kevin Austin Jr. | WR | NO | GB | 7.7 | 4.6 |  |  | 22 | Low |  |
 | Cooper Kupp | WR | SEA | DAL | 6.9 | 4.0 | 14% | 3 | 1 | Med | 🔥 |
-| Josh Cameron | WR | JAX | CHI | 6.5 | 4.8 | 16% | 4 | 9 | Med |  |
 | Treylon Burks | WR | WAS | TEN | 6.5 | 4.1 | 14% | 3 | 3 | Low | 🔥 |
+| Josh Cameron | WR | JAX | CHI | 6.5 | 4.8 | 16% | 4 | 9 | Med |  |
 | Andrei Iosivas | WR | CIN | CLE | 6.5 | 4.6 | 14% | 3 | 25 | Low | 🔥 |
 | Simi Fehoko | WR | ARI | PHI | 6.1 | 4.7 | 16% | 1 | 5 | Med | 🔥 |
 
@@ -153,7 +153,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Jack Endries | TE | CIN | 22.7 | 0 | 3 (was 3) | 34% | TE3 on depth chart; snap share trending +15%/wk; team passes #4; age 23 |
 | Dylan Laube | RB | LV | 27.0 | 2 | 3 (was 3) | 6% | RB3 on depth chart; snap share trending +11%/wk; age 27 |
 | Elijah Higgins | TE | ARI | 26.1 | 3 | 2 (was 2) | 61% | TE2 on depth chart; snap share trending +8%/wk; team passes #6; age 26 |
-| Josh Williams | RB | TB | 26.5 | 1 | 3 (was 4) | 6% | RB3 on depth chart; up from 4; snap share trending +7%/wk; age 26 |
+| Josh Williams | RB | TB | 26.5 | 1 | 3 (was 3) | 6% | RB3 on depth chart; snap share trending +7%/wk; age 26 |
 | Brevyn Spann-Ford | TE | DAL | 26.9 | 2 | 2 (was 2) | 71% | TE2 on depth chart; snap share trending +6%/wk; team passes #2; age 27 |
 | Ben Sinnott | TE | WAS | 24.5 | 2 | 2 (was 2) | 42% | TE2 on depth chart; snap share trending +6%/wk; team passes #15; age 24 |
 | Isaiah Davis | RB | NYJ | 24.8 | 2 | 3 (was 3) | 2% | RB3 on depth chart; age 25 |
