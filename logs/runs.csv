@@ -129,3 +129,5 @@ ran_at,season,week,status,fails,warns,detail,note
 2026-12-06T19:32:48Z,2026,13,WARN,0,1,player_weeks.volume: suspiciously few rows in week(s) [13],
 2026-12-06T21:32:25Z,2026,13,WARN,0,1,player_weeks.volume: suspiciously few rows in week(s) [13],
 2026-12-06T23:26:43Z,2026,13,WARN,0,2,player_weeks.volume: suspiciously few rows in week(s) [13]; player_weeks.snaps: 88% of week 13 missing snap counts,
+2026-12-09T03:54:43Z,2026,14,OK,0,0,,
+2026-12-09T03:58:18Z,2026,14,WARN,0,1,"model.serve: ecr: no rows for 2026 week 14 yet (DynastyProcess scrapes FantasyPros Fridays 00:03 UTC, so a Tuesday/Wednesday serve has no scrape for its week yet), so the ecr columns would be empty for every row of this serve: serving the frozen fallback WITHOUT market, ecr (71 inputs, its own frozen tree counts) instead of the 90-input spec",model
