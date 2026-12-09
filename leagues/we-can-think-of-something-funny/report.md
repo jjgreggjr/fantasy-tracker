@@ -1,7 +1,7 @@
 # We can think of something funny — 2026 Week 14
 
 dynasty · 31 roster slots  
-Generated 2026-12-09 03:54 UTC · baselines: 2026 only · lineup as of 2026-12-09T03:54:18Z
+Generated 2026-12-09 04:18 UTC · baselines: 2026 only · lineup as of 2026-12-09T04:18:27Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -93,8 +93,8 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 |---|---|---|---|---|---|---|---|---|---|---|
 | Mason Rudolph | QB | PIT | JAX | 14.1 | 1.4 |  | 1 | 3 | Med |  |
 | Tanner McKee | QB | PHI | IND | 13.7 | 2.0 |  | 2 | 10 | Med |  |
-| Kyle McCord | QB | MIA | CHI | 11.7 | 3.0 |  | 1 | 24 | Med |  |
 | Andy Dalton | QB | ATL | CLE | 11.7 | 2.5 |  | 2 | 22 | Med | 🔥 |
+| Kyle McCord | QB | MIA | CHI | 11.7 | 3.0 |  | 1 | 24 | Med |  |
 | Tommy DeVito | QB | NE | MIN | 11.2 | 4.0 |  | 1 | 20 | High |  |
 | Mitchell Trubisky | QB | TEN | DET | 10.2 | 2.2 |  | 2 | 15 | Med |  |
 | Phil Mafah | RB | NYG | SEA | 6.9 | 6.0 |  |  | 31 | Low |  |
@@ -107,8 +107,8 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Colby Parkinson | TE | LA | SF | 9.0 | 4.2 | 15% | 2 | 18 | Med |  |
 | Albert Okwuegbunam | TE | LV | LAC | 12.3 | 6.0 |  |  | 3 | Low |  |
 | Mark Andrews | TE | BAL | TB | 10.4 | 4.9 | 16% | 1 | 6 | Med | 🔥 |
-| Cade Otton | TE | TB | BAL | 10.0 | 4.6 | 16% | 1 | 5 | High | 🔥 |
 | David Njoku | TE | LAC | LV | 10.0 | 4.0 | 14% | 1 | 11 | High |  |
+| Cade Otton | TE | TB | BAL | 10.0 | 4.6 | 16% | 1 | 5 | High | 🔥 |
 | Anthony Gould | WR | IND | PHI | 8.7 | 4.0 | 16% | 2 | 3 | Med |  |
 | Xavier Restrepo | WR | TEN | DET | 8.4 | 4.4 | 14% | 3 | 21 | Med | 🔥 |
 | Mack Hollins | WR | NE | MIN | 8.4 | 5.4 | 18% | 2 | 20 | Med |  |
@@ -123,10 +123,10 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 |---|---|---|---|---|---|---|---|
 | Sam Roush | TE | CHI | 23.3 | 0 | 2 (was 2) | 72% | TE2 on depth chart; snap share trending +16%/wk; team passes #9; age 23 |
 | Kaytron Allen | RB | MIA | 23.9 | 0 | 3 (was 3) | 9% | RB3 on depth chart; snap share trending +14%/wk; age 24 |
-| Marlin Klein | TE | HOU | 24.2 | 0 | 2 (was 4) | 30% | TE2 on depth chart; up from 4; snap share trending +13%/wk; team passes #5; age 24 |
+| Marlin Klein | TE | HOU | 24.2 | 0 | 2 (was 2) | 30% | TE2 on depth chart; snap share trending +13%/wk; team passes #5; age 24 |
 | Evan Hull | RB | ARI | 26.1 | 3 | 3 (was 3) | 11% | RB3 on depth chart; snap share trending +11%/wk; age 26 |
 | Dylan Laube | RB | LV | 27.0 | 2 | 3 (was 3) | 6% | RB3 on depth chart; snap share trending +11%/wk; age 27 |
-| Audric Estime | RB | NO | 23.3 | 2 | 2 (was 3) | 45% | RB2 on depth chart; up from 3; snap share trending +8%/wk; age 23 |
+| Audric Estime | RB | NO | 23.3 | 2 | 2 (was 2) | 45% | RB2 on depth chart; snap share trending +8%/wk; age 23 |
 | Sione Vaki | RB | DET | 25.4 | 2 | 2 (was 2) | 28% | RB2 on depth chart; snap share trending +8%/wk; age 25 |
 | Jaylen Wright | RB | MIA | 23.7 | 2 | 2 (was 2) | 20% | RB2 on depth chart; snap share trending +8%/wk; age 24 |
 | Darnell Washington | TE | PIT | 25.3 | 3 | 2 (was 2) | 62% | TE2 on depth chart; snap share trending +8%/wk; team passes #11; age 25 |
@@ -134,8 +134,8 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Will Shipley | RB | PHI | 24.3 | 2 | 2 (was 2) | 56% | RB2 on depth chart; snap share trending +6%/wk; age 24 |
 | Jack Endries | TE | CIN | 22.7 | 0 | 3 (was 3) | 35% | TE3 on depth chart; snap share trending +6%/wk; team passes #2; age 23 |
 | Lew Nichols III | RB | PIT | 25.3 | 3 | 3 (was 3) | 4% | RB3 on depth chart; snap share trending +6%/wk; age 25 |
-| Xavier Gipson | WR | NYG | 25.8 | 3 | 4 (was 5) | 5% | WR4 on depth chart; up from 5; snap share trending +6%/wk; team passes #13; age 26 |
-| Harrison Wallace III | WR | ARI | 23.6 | 0 | 1 (was 2) | 57% | WR1 on depth chart; up from 2; team passes #7; age 24 |
+| Brevyn Spann-Ford | TE | DAL | 27.0 | 2 | 2 (was 2) | 73% | TE2 on depth chart; team passes #4; age 27 |
+| Tahj Brooks | RB | CIN | 24.6 | 1 | 3 (was 3) | 3% | RB3 on depth chart; age 25 |
 
 
 ## Ask me

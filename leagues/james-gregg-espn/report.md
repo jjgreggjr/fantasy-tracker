@@ -1,7 +1,7 @@
 # Average Joes — 2026 Week 14
 
 redraft · 17 roster slots  
-Generated 2026-12-09 03:54 UTC · baselines: 2026 only · lineup as of 2026-12-09T03:54:35Z
+Generated 2026-12-09 04:18 UTC · baselines: 2026 only · lineup as of 2026-12-09T04:18:51Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -79,7 +79,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Caleb Douglas | WR | MIA | CHI | 9.9 | 6.8 | 24% | 1 | 19 | High | 🔥 |
 | Anthony Gould | WR | IND | PHI | 8.7 | 4.0 | 16% | 2 | 3 | Med |  |
 | Tre Harris | WR | LAC | LV | 8.5 | 4.5 | 15% | 3 | 12 | Med |  |
-| Xavier Restrepo | WR | TEN | DET | 8.4 | 4.4 | 14% | 3 | 21 | Med | 🔥 |
+| Mack Hollins | WR | NE | MIN | 8.4 | 5.4 | 18% | 2 | 20 | Med |  |
 | Konata Mumpfield | WR | LA | SF | 10.8 | 5.9 | 21% | 1 | 1 | High | 🔥 |
 | Kevin Austin Jr. | WR | NO | CAR | 10.2 | 4.6 |  |  | 6 | Low |  |
 
@@ -92,12 +92,12 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Sam Roush | TE | CHI | 23.3 | 0 | 2 (was 2) | 72% | TE2 on depth chart; snap share trending +16%/wk; team passes #9; age 23 |
 | Isaac TeSlaa | WR | DET | 24.8 | 1 | 3 (was 3) | 56% | WR3 on depth chart; snap share trending +15%/wk; team passes #14; age 25 |
 | Kaytron Allen | RB | MIA | 23.9 | 0 | 3 (was 3) | 9% | RB3 on depth chart; snap share trending +14%/wk; age 24 |
-| Marlin Klein | TE | HOU | 24.2 | 0 | 2 (was 4) | 30% | TE2 on depth chart; up from 4; snap share trending +13%/wk; team passes #5; age 24 |
+| Marlin Klein | TE | HOU | 24.2 | 0 | 2 (was 2) | 30% | TE2 on depth chart; snap share trending +13%/wk; team passes #5; age 24 |
 | Mike Washington Jr. | RB | LV | 23.4 | 0 | 2 (was 2) | 27% | RB2 on depth chart; snap share trending +12%/wk; age 23 |
 | Evan Hull | RB | ARI | 26.1 | 3 | 3 (was 3) | 11% | RB3 on depth chart; snap share trending +11%/wk; age 26 |
 | Dylan Laube | RB | LV | 27.0 | 2 | 3 (was 3) | 6% | RB3 on depth chart; snap share trending +11%/wk; age 27 |
 | Michael Mayer | TE | LV | 25.4 | 3 | 2 (was 2) | 72% | TE2 on depth chart; snap share trending +9%/wk; team passes #12; age 25 |
-| Audric Estime | RB | NO | 23.3 | 2 | 2 (was 3) | 45% | RB2 on depth chart; up from 3; snap share trending +8%/wk; age 23 |
+| Audric Estime | RB | NO | 23.3 | 2 | 2 (was 2) | 45% | RB2 on depth chart; snap share trending +8%/wk; age 23 |
 | Sione Vaki | RB | DET | 25.4 | 2 | 2 (was 2) | 28% | RB2 on depth chart; snap share trending +8%/wk; age 25 |
 | Jaylen Wright | RB | MIA | 23.7 | 2 | 2 (was 2) | 20% | RB2 on depth chart; snap share trending +8%/wk; age 24 |
 | Darnell Washington | TE | PIT | 25.3 | 3 | 2 (was 2) | 62% | TE2 on depth chart; snap share trending +8%/wk; team passes #11; age 25 |

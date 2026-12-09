@@ -1,7 +1,7 @@
 # Gooma's Family League — 2026 Week 14
 
 redraft · 20 roster slots  
-Generated 2026-12-09 03:54 UTC · baselines: 2026 only · lineup as of 2026-12-09T03:54:18Z
+Generated 2026-12-09 04:18 UTC · baselines: 2026 only · lineup as of 2026-12-09T04:18:27Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -116,19 +116,19 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 |---|---|---|---|---|---|---|---|
 | Isaac TeSlaa | WR | DET | 24.8 | 1 | 3 (was 3) | 56% | WR3 on depth chart; snap share trending +15%/wk; team passes #14; age 25 |
 | Kaytron Allen | RB | MIA | 23.9 | 0 | 3 (was 3) | 9% | RB3 on depth chart; snap share trending +14%/wk; age 24 |
-| Marlin Klein | TE | HOU | 24.2 | 0 | 2 (was 4) | 30% | TE2 on depth chart; up from 4; snap share trending +13%/wk; team passes #5; age 24 |
+| Marlin Klein | TE | HOU | 24.2 | 0 | 2 (was 2) | 30% | TE2 on depth chart; snap share trending +13%/wk; team passes #5; age 24 |
 | Evan Hull | RB | ARI | 26.1 | 3 | 3 (was 3) | 11% | RB3 on depth chart; snap share trending +11%/wk; age 26 |
 | Dylan Laube | RB | LV | 27.0 | 2 | 3 (was 3) | 6% | RB3 on depth chart; snap share trending +11%/wk; age 27 |
-| Audric Estime | RB | NO | 23.3 | 2 | 2 (was 3) | 45% | RB2 on depth chart; up from 3; snap share trending +8%/wk; age 23 |
+| Audric Estime | RB | NO | 23.3 | 2 | 2 (was 2) | 45% | RB2 on depth chart; snap share trending +8%/wk; age 23 |
 | Sione Vaki | RB | DET | 25.4 | 2 | 2 (was 2) | 28% | RB2 on depth chart; snap share trending +8%/wk; age 25 |
 | Darnell Washington | TE | PIT | 25.3 | 3 | 2 (was 2) | 62% | TE2 on depth chart; snap share trending +8%/wk; team passes #11; age 25 |
 | Raheim Sanders | RB | CLE | 24.5 | 1 | 3 (was 3) | 4% | RB3 on depth chart; snap share trending +7%/wk; age 24 |
 | Jack Endries | TE | CIN | 22.7 | 0 | 3 (was 3) | 35% | TE3 on depth chart; snap share trending +6%/wk; team passes #2; age 23 |
 | Lew Nichols III | RB | PIT | 25.3 | 3 | 3 (was 3) | 4% | RB3 on depth chart; snap share trending +6%/wk; age 25 |
-| Xavier Gipson | WR | NYG | 25.8 | 3 | 4 (was 5) | 5% | WR4 on depth chart; up from 5; snap share trending +6%/wk; team passes #13; age 26 |
-| Harrison Wallace III | WR | ARI | 23.6 | 0 | 1 (was 2) | 57% | WR1 on depth chart; up from 2; team passes #7; age 24 |
 | Brevyn Spann-Ford | TE | DAL | 27.0 | 2 | 2 (was 2) | 73% | TE2 on depth chart; team passes #4; age 27 |
 | Tahj Brooks | RB | CIN | 24.6 | 1 | 3 (was 3) | 3% | RB3 on depth chart; age 25 |
+| Isaiah Davis | RB | NYJ | 24.8 | 2 | 3 (was 3) | 2% | RB3 on depth chart; age 25 |
+| Nicholas Singleton | RB | TEN | 22.9 | 0 | 2 (was 2) | 5% | RB2 on depth chart; age 23 |
 
 
 ## Ask me
