@@ -1,7 +1,7 @@
 # Average Joes — 2026 Week 14
 
 redraft · 17 roster slots  
-Generated 2026-12-09 04:18 UTC · baselines: 2026 only · lineup as of 2026-12-09T04:18:51Z
+Generated 2026-12-10 04:59 UTC · baselines: 2026 only · lineup as of 2026-12-10T04:59:51Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -20,19 +20,19 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 
 | Player | Pos | Tm | Opp | E_pts | Opps | Share | Depth | DvP | Conf | Note |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Bryce Young | QB | CAR | NO | 18.2 | 3.3 |  | 1 | 13 | Low |  |
+| Bryce Young | QB | CAR | NO | 18.3 | 3.3 |  | 1 | 13 | Low |  |
 | Drake Maye | QB | NE | MIN |  |  |  | 3 | 20 | Low | OUT |
-| Zach Charbonnet | RB | SEA | NYG | 16.2 | 20.1 | 54% | 1 | 15 | High |  |
-| Rhamondre Stevenson | RB | NE | MIN | 14.4 | 20.4 | 60% | 1 | 22 | High |  |
+| Zach Charbonnet | RB | SEA | NYG | 16.3 | 20.2 | 54% | 1 | 15 | High |  |
+| Rhamondre Stevenson | RB | NE | MIN | 14.4 | 20.3 | 60% | 1 | 22 | High |  |
 | Aaron Jones | RB | MIN | NE | 11.9 | 13.3 | 40% | 2 | 2 | High |  |
 | Breece Hall | RB | NYJ | DEN | 11.5 | 16.2 | 50% | 1 | 23 | High |  |
-| Kyle Monangai | RB | CHI | MIA | 11.0 | 11.4 | 29% | 2 | 11 | High |  |
-| Sam LaPorta | TE | DET | TEN | 12.5 | 5.9 | 19% | 1 | 13 | High |  |
-| Pat Freiermuth | TE | PIT | JAX | 6.6 | 3.6 | 13% | 1 | 26 | High |  |
-| Drake London | WR | ATL | CLE | 14.4 | 8.8 | 32% | 1 | 18 | Med | QUESTIONABLE |
-| Nico Collins | WR | HOU | WAS | 14.2 | 7.3 | 22% | 1 | 22 | High |  |
-| Jalen Coker | WR | CAR | NO | 11.9 | 6.9 | 22% | 2 | 24 | High |  |
-| Devaughn Vele | WR | NO | CAR | 8.3 | 5.2 | 16% | 3 | 6 | Med |  |
+| Kyle Monangai | RB | CHI | MIA | 10.4 | 11.6 | 30% | 2 | 11 | High |  |
+| Sam LaPorta | TE | DET | TEN | 12.6 | 5.9 | 19% | 1 | 13 | High |  |
+| Pat Freiermuth | TE | PIT | JAX | 6.4 | 3.6 | 13% | 1 | 26 | High |  |
+| Drake London | WR | ATL | CLE | 14.9 | 9.0 | 32% | 1 | 18 | High |  |
+| Nico Collins | WR | HOU | WAS | 14.0 | 7.1 | 23% | 1 | 22 | High |  |
+| Jalen Coker | WR | CAR | NO | 12.0 | 7.0 | 22% | 2 | 24 | High |  |
+| Devaughn Vele | WR | NO | CAR | 7.9 | 5.0 | 16% | 3 | 6 | Med |  |
 | Puka Nacua | WR | LA | SF |  |  |  | 8 | 1 | Low | IR |
 
 
@@ -40,17 +40,17 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 
 - **Bryce Young** — 3.3 exp opps (proj 3, recent 1) · QB1 · vs NO (DvP 13, +3%) · TD regress -0.2 (season 5.1%/opp -> 4.9%) · Low confidence
 - **Drake Maye** — QB3 · vs MIN (DvP 20, -2%) · TD regress -0.8 (season 6.5%/opp -> 5.8%) · Low confidence · OUT
-- **Zach Charbonnet** — 20.1 exp opps (proj 20, recent 22) · RB1 · 54% of team carries · vs NYG (DvP 15, +1%) · TD regress +0.5 (season 2.2%/opp -> 2.6%) · High confidence
-- **Rhamondre Stevenson** — 20.4 exp opps (proj 20, recent 22) · RB1 · 60% of team carries · vs MIN (DvP 22, -4%) · TD regress -0.3 (season 4.3%/opp -> 4.0%) · High confidence
+- **Zach Charbonnet** — 20.2 exp opps (proj 20, recent 22) · RB1 · 54% of team carries · vs NYG (DvP 15, +1%) · TD regress +0.5 (season 2.2%/opp -> 2.6%) · High confidence
+- **Rhamondre Stevenson** — 20.3 exp opps (proj 20, recent 22) · RB1 · 60% of team carries · vs MIN (DvP 22, -4%) · TD regress -0.3 (season 4.3%/opp -> 4.0%) · High confidence
 - **Aaron Jones** — 13.3 exp opps (proj 13, recent 12) · RB2 · 40% of team carries · vs NE (DvP 2, +11%) · High confidence
 - **Breece Hall** — 16.2 exp opps (proj 16, recent 18) · RB1 · 50% of team carries · vs DEN (DvP 23, -5%) · TD regress +0.5 (season 1.5%/opp -> 2.1%) · High confidence
-- **Kyle Monangai** — 11.4 exp opps (proj 11, recent 11) · RB2 · 29% of team carries · vs MIA (DvP 11, +4%) · TD regress -0.5 (season 5.1%/opp -> 4.4%) · High confidence
+- **Kyle Monangai** — 11.6 exp opps (proj 12, recent 11) · RB2 · 30% of team carries · vs MIA (DvP 11, +4%) · TD regress -0.5 (season 5.1%/opp -> 4.4%) · High confidence
 - **Sam LaPorta** — 5.9 exp opps (proj 6, recent 6) · TE1 · 19% of team targets · vs TEN (DvP 13, +3%) · TD regress +0.1 (season 5.6%/opp -> 5.9%) · High confidence
 - **Pat Freiermuth** — 3.6 exp opps (proj 4, recent 4) · TE1 · 13% of team targets · vs JAX (DvP 26, -7%) · TD regress -0.7 (season 12.7%/opp -> 9.3%) · High confidence
-- **Drake London** — 8.8 exp opps (proj 9, recent 10) · WR1 · 32% of team targets · vs CLE (DvP 18, -1%) · TD regress +0.6 (season 2.0%/opp -> 3.0%) · Med confidence · QUESTIONABLE
-- **Nico Collins** — 7.3 exp opps (proj 7, recent 7) · WR1 · 22% of team targets · vs WAS (DvP 22, -4%) · TD regress -0.6 (season 7.8%/opp -> 6.5%) · High confidence
-- **Jalen Coker** — 6.9 exp opps (proj 7, recent 6) · WR2 · 22% of team targets · vs NO (DvP 24, -5%) · TD regress -0.1 (season 5.4%/opp -> 5.1%) · High confidence
-- **Devaughn Vele** — 5.2 exp opps (proj 5, recent 7) · WR3 · 16% of team targets · vs CAR (DvP 6, +8%) · TD regress -0.3 (season 6.8%/opp -> 5.9%) · Med confidence
+- **Drake London** — 9.0 exp opps (proj 9, recent 10) · WR1 · 32% of team targets · vs CLE (DvP 18, -1%) · TD regress +0.6 (season 2.0%/opp -> 3.0%) · High confidence
+- **Nico Collins** — 7.1 exp opps (proj 7, recent 7) · WR1 · 23% of team targets · vs WAS (DvP 22, -4%) · TD regress -0.6 (season 7.8%/opp -> 6.5%) · High confidence
+- **Jalen Coker** — 7.0 exp opps (proj 7, recent 6) · WR2 · 22% of team targets · vs NO (DvP 24, -5%) · TD regress -0.1 (season 5.4%/opp -> 5.1%) · High confidence
+- **Devaughn Vele** — 5.0 exp opps (proj 5, recent 7) · WR3 · 16% of team targets · vs CAR (DvP 6, +8%) · TD regress -0.3 (season 6.8%/opp -> 5.9%) · Med confidence
 - **Puka Nacua** — WR8 · vs SF (DvP 1, +12%) · TD regress -0.1 (season 5.0%/opp -> 4.9%) · Low confidence · IR
 
 
@@ -58,28 +58,28 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 
 | Player | Pos | Tm | Opp | E_pts | Opps | Share | Depth | DvP | Conf | Trending |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Anthony Richardson | QB | IND | PHI | 18.0 | 5.9 |  | 1 | 4 | High |  |
-| Baker Mayfield | QB | TB | BAL | 17.0 | 4.8 |  | 1 | 8 | High |  |
-| Kirk Cousins | QB | MIN | NE | 16.6 | 2.5 |  | 1 | 16 | Med | 🔥 |
-| Justin Herbert | QB | LAC | LV | 15.9 | 4.5 |  | 1 | 21 | High |  |
+| Anthony Richardson | QB | IND | PHI | 18.3 | 6.5 |  | 1 | 4 | High |  |
+| Joe Milton III | QB | PHI | IND | 16.2 | 4.9 |  | 1 | 10 | High |  |
+| Baker Mayfield | QB | TB | BAL | 16.2 | 3.6 |  | 1 | 8 | High |  |
 | Geno Smith | QB | NYJ | DEN | 15.8 | 3.0 |  | 1 | 23 | Med |  |
-| Joe Milton III | QB | PHI | IND | 14.6 | 2.9 |  | 1 | 10 | Med |  |
-| Dylan Sampson | RB | CLE | ATL | 9.8 | 10.2 | 26% | 2 | 3 | Med | 🔥 |
-| David Montgomery | RB | HOU | WAS | 9.3 | 13.8 | 43% | 1 | 19 | High |  |
+| Justin Herbert | QB | LAC | LV | 15.7 | 3.9 |  | 1 | 21 | High |  |
+| Sam Darnold | QB | SEA | NYG | 15.5 | 3.7 |  | 1 | 5 | Med |  |
+| Dylan Sampson | RB | CLE | ATL | 9.7 | 10.0 | 26% | 2 | 3 | Med | 🔥 |
+| Keaton Mitchell | RB | LAC | LV | 7.4 | 7.8 | 22% | 2 | 14 | Med | 🔥 |
 | Jordan Mason | RB | MIN | NE | 11.1 | 13.5 | 46% | 1 | 2 | High |  |
 | Devin Neal | RB | WAS | HOU | 11.1 | 8.4 |  |  | 25 | Low |  |
 | Dameon Pierce | RB | CHI | MIA | 10.4 | 3.0 |  |  | 11 | Low |  |
-| Audric Estime | RB | NO | CAR | 10.1 | 10.5 | 32% | 2 | 1 | Med | 🔥 |
+| Audric Estime | RB | NO | CAR | 10.1 | 10.4 | 31% | 2 | 1 | Med | 🔥 |
 | Albert Okwuegbunam | TE | LV | LAC | 9.5 | 6.0 |  |  | 3 | Low |  |
-| Dalton Kincaid | TE | BUF | GB | 9.4 | 4.7 | 16% | 1 | 15 | High | 🔥 |
-| Dalton Schultz | TE | HOU | WAS | 9.2 | 4.4 | 14% | 1 | 1 | Med |  |
-| Mark Andrews | TE | BAL | TB | 8.6 | 4.9 | 16% | 1 | 6 | Med | 🔥 |
-| David Njoku | TE | LAC | LV | 8.5 | 4.0 | 14% | 1 | 11 | High |  |
+| Dalton Kincaid | TE | BUF | GB | 9.4 | 4.7 | 16% | 1 | 15 | High |  |
+| Dalton Schultz | TE | HOU | WAS | 9.0 | 4.2 | 14% | 1 | 1 | Med |  |
+| Mark Andrews | TE | BAL | TB | 8.6 | 4.9 | 16% | 1 | 6 | Med |  |
+| David Njoku | TE | LAC | LV | 8.6 | 4.1 | 14% | 1 | 11 | Med |  |
 | Hunter Henry | TE | NE | MIN | 8.3 | 4.4 | 15% | 1 | 7 | High |  |
-| Caleb Douglas | WR | MIA | CHI | 9.9 | 6.8 | 24% | 1 | 19 | High | 🔥 |
-| Anthony Gould | WR | IND | PHI | 8.7 | 4.0 | 16% | 2 | 3 | Med |  |
-| Tre Harris | WR | LAC | LV | 8.5 | 4.5 | 15% | 3 | 12 | Med |  |
-| Mack Hollins | WR | NE | MIN | 8.4 | 5.4 | 18% | 2 | 20 | Med |  |
+| Caleb Douglas | WR | MIA | CHI | 9.1 | 6.7 | 24% | 1 | 19 | High | 🔥 |
+| Anthony Gould | WR | IND | PHI | 8.7 | 4.0 | 15% | 2 | 3 | Med | 🔥 |
+| Tre Harris | WR | LAC | LV | 8.6 | 4.5 | 15% | 3 | 12 | Med |  |
+| Xavier Restrepo | WR | TEN | DET | 8.4 | 4.4 | 14% | 3 | 21 | Med | 🔥 |
 | Konata Mumpfield | WR | LA | SF | 10.8 | 5.9 | 21% | 1 | 1 | High | 🔥 |
 | Kevin Austin Jr. | WR | NO | CAR | 10.2 | 4.6 |  |  | 6 | Low |  |
 

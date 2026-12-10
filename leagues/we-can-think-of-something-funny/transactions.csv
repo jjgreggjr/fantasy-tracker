@@ -305,6 +305,14 @@ season,week,type,action,sleeper_id,name,rosters
 2026,12,free_agent,drop,NYJ,,5
 2026,12,free_agent,add,13670,Harrison Wallace III,2
 2026,12,free_agent,drop,5012,Mark Andrews,2
+2026,13,waiver,add,11539,,2
+2026,13,waiver,drop,TB,,2
+2026,13,waiver,add,CHI,,6
+2026,13,waiver,drop,GB,,6
+2026,13,waiver,add,13411,Zavion Thomas,3
+2026,13,waiver,drop,11581,MarShawn Lloyd,3
+2026,13,waiver,add,11729,Sione Vaki,2
+2026,13,waiver,drop,6130,Devin Singletary,2
 2026,13,free_agent,add,11435,Emanuel Wilson,7
 2026,13,free_agent,drop,8122,Bam Knight,7
 2026,13,free_agent,add,6130,Devin Singletary,2
@@ -313,3 +321,7 @@ season,week,type,action,sleeper_id,name,rosters
 2026,13,free_agent,drop,HOU,,6
 2026,13,free_agent,add,8135,Treylon Burks,2
 2026,13,free_agent,drop,13670,Harrison Wallace III,2
+2026,14,free_agent,add,11579,Audric Estime,8
+2026,14,free_agent,drop,9506,Sean Tucker,8
+2026,14,free_agent,add,SEA,,2
+2026,14,free_agent,drop,JAX,,2
