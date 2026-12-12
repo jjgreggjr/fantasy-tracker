@@ -94,12 +94,12 @@ season,week,type,action,sleeper_id,name,rosters
 2026,4,waiver,add,11630,Roman Wilson,4
 2026,4,waiver,drop,13274,Germie Bernard,4
 2026,4,waiver,add,13264,Dohnte Meyers,2
-2026,4,waiver,drop,4018,,2
+2026,4,waiver,drop,4018,Joe Mixon,2
 2026,4,waiver,add,11577,Will Shipley,8
 2026,4,waiver,drop,11618,Jalen McMillan,8
 2026,4,waiver,add,2306,Jameis Winston,6
 2026,4,waiver,drop,2307,Marcus Mariota,6
-2026,4,free_agent,add,4018,,2
+2026,4,free_agent,add,4018,Joe Mixon,2
 2026,4,free_agent,drop,12718,Konata Mumpfield,2
 2026,4,free_agent,add,LV,,7
 2026,4,free_agent,drop,PHI,,7
@@ -321,6 +321,10 @@ season,week,type,action,sleeper_id,name,rosters
 2026,13,free_agent,drop,HOU,,6
 2026,13,free_agent,add,8135,Treylon Burks,2
 2026,13,free_agent,drop,13670,Harrison Wallace III,2
+2026,14,free_agent,add,8205,Isiah Pacheco,1
+2026,14,free_agent,drop,12491,Corey Kiner,1
+2026,14,free_agent,add,13670,Harrison Wallace III,4
+2026,14,free_agent,drop,7002,Juwan Johnson,4
 2026,14,free_agent,add,11579,Audric Estime,8
 2026,14,free_agent,drop,9506,Sean Tucker,8
 2026,14,free_agent,add,SEA,,2

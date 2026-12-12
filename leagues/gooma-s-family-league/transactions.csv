@@ -208,6 +208,10 @@ season,week,type,action,sleeper_id,name,rosters
 2026,12,free_agent,drop,9482,Michael Mayer,11
 2026,12,free_agent,add,4972,Mason Rudolph,11
 2026,12,free_agent,drop,96,Aaron Rodgers,11
+2026,13,waiver,add,6083,,3
+2026,13,waiver,drop,9230,Tanner McKee,3
+2026,13,waiver,add,12520,Xavier Restrepo,3
+2026,13,waiver,drop,12547,Kyle Williams,3
 2026,13,free_agent,drop,11647,Kimani Vidal,4
 2026,13,free_agent,add,8135,Treylon Burks,12
 2026,13,free_agent,drop,12540,Chimere Dike,12
@@ -219,3 +223,10 @@ season,week,type,action,sleeper_id,name,rosters
 2026,13,free_agent,drop,5189,,6
 2026,13,free_agent,add,13322,Sam Roush,12
 2026,13,free_agent,drop,LAC,,12
+2026,14,free_agent,drop,9504,Kayshon Boutte,4
+2026,14,free_agent,add,CAR,,11
+2026,14,free_agent,drop,GB,,11
+2026,14,free_agent,add,CLE,,6
+2026,14,free_agent,drop,WAS,,6
+2026,14,free_agent,add,DET,,2
+2026,14,free_agent,drop,CIN,,2
