@@ -10396,6 +10396,7 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0033555,Mack Hollins,WR,3.4
 2026,14,00-0033576,Eric Saubert,TE,2.0
 2026,14,00-0033699,Austin Ekeler,RB,9.8
+2026,14,00-0033858,Jonnu Smith,TE,0.0
 2026,14,00-0033873,Patrick Mahomes,QB,13.92
 2026,14,00-0033881,Evan Engram,TE,3.7
 2026,14,00-0033885,David Njoku,TE,4.4
@@ -10405,10 +10406,12 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0034365,Ian Thomas,TE,3.3
 2026,14,00-0034383,Dalton Schultz,TE,6.1
 2026,14,00-0034753,Mark Andrews,TE,1.9
+2026,14,00-0034827,DJ Moore,WR,20.0
 2026,14,00-0034829,Mike Gesicki,TE,5.9
 2026,14,00-0034837,Calvin Ridley,WR,0.0
 2026,14,00-0034844,Saquon Barkley,RB,6.1
 2026,14,00-0034855,Baker Mayfield,QB,28.24
+2026,14,00-0034857,Josh Allen,QB,35.14
 2026,14,00-0034869,Sam Darnold,QB,29.36
 2026,14,00-0034975,Justice Hill,RB,12.9
 2026,14,00-0035021,Ashton Dulin,WR,3.8
@@ -10416,7 +10419,11 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0035229,T.J. Hockenson,TE,9.8
 2026,14,00-0035250,Devin Singletary,RB,1.3
 2026,14,00-0035261,Tony Pollard,RB,24.8
+2026,14,00-0035500,Greg Dortch,WR,0.0
+2026,14,00-0035537,Ty Johnson,RB,1.1
 2026,14,00-0035644,Noah Fant,TE,0.0
+2026,14,00-0035689,Dawson Knox,TE,2.6
+2026,14,00-0035700,Josh Jacobs,RB,18.1
 2026,14,00-0035719,Deebo Samuel Sr.,WR,14.2
 2026,14,00-0035891,Cody White,WR,0.0
 2026,14,00-0036020,Salvon Ahmed,RB,3.0
@@ -10424,6 +10431,7 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0036187,Reggie Gilliam,RB,0.0
 2026,14,00-0036223,Jonathan Taylor,RB,23.5
 2026,14,00-0036244,Colby Parkinson,TE,8.3
+2026,14,00-0036264,Jordan Love,QB,29.28
 2026,14,00-0036271,Quez Watkins,WR,11.1
 2026,14,00-0036309,Darnell Mooney,WR,0.0
 2026,14,00-0036322,Justin Jefferson,WR,15.3
@@ -10459,6 +10467,7 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0037005,Tommy Tremble,TE,25.7
 2026,14,00-0037085,Tyler Badie,RB,0.0
 2026,14,00-0037086,Grant Calcaterra,TE,1.6
+2026,14,00-0037091,Bo Melton,WR,2.5
 2026,14,00-0037093,Dareke Young,WR,0.0
 2026,14,00-0037132,Britain Covey,WR,3.2
 2026,14,00-0037156,Irvin Charles,WR,0.0
@@ -10466,8 +10475,10 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0037238,Drake London,WR,26.6
 2026,14,00-0037239,Chris Olave,WR,27.6
 2026,14,00-0037240,Jameson Williams,WR,31.5
+2026,14,00-0037248,James Cook,RB,26.7
 2026,14,00-0037252,Greg Dulcich,TE,7.4
 2026,14,00-0037256,Rachaad White,RB,3.5
+2026,14,00-0037261,Khalil Shakir,WR,21.3
 2026,14,00-0037291,Jalen Nailor,WR,1.7
 2026,14,00-0037292,Andrew Ogletree,TE,0.0
 2026,14,00-0037340,Zaire Mitchell-Paden,TE,0.0
@@ -10491,6 +10502,7 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0038046,Charlie Kolar,TE,1.8
 2026,14,00-0038115,Daniel Bellinger,TE,1.3
 2026,14,00-0038120,Breece Hall,RB,8.6
+2026,14,00-0038124,Christian Watson,WR,16.8
 2026,14,00-0038129,Cade Otton,TE,21.5
 2026,14,00-0038134,Kenneth Walker III,RB,10.5
 2026,14,00-0038359,Xavier Smith,WR,3.2
@@ -10513,6 +10525,8 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0038618,Xavier Hutchinson,WR,16.7
 2026,14,00-0038621,DeMario Douglas,WR,8.1
 2026,14,00-0038643,Brayden Willis,TE,0.0
+2026,14,00-0038679,Tyrell Shavers,WR,8.0
+2026,14,00-0038685,Chris Brooks,RB,4.8
 2026,14,00-0038710,Blake Whiteheart,TE,0.0
 2026,14,00-0038740,Jalen Cropper,WR,0.0
 2026,14,00-0038783,Nate Adkins,TE,1.4
@@ -10520,10 +10534,12 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0038840,Brycen Tremayne,WR,0.0
 2026,14,00-0038896,Jacob Saylors,RB,1.5
 2026,14,00-0038930,Carlos Washington,RB,1.7
+2026,14,00-0038933,Dalton Kincaid,TE,7.8
 2026,14,00-0038951,Sean Tucker,RB,2.4
 2026,14,00-0038976,Marvin Mims Jr.,WR,0.0
 2026,14,00-0038977,Tank Dell,WR,6.0
 2026,14,00-0038994,Jordan Addison,WR,10.0
+2026,14,00-0038996,Tucker Kraft,TE,8.7
 2026,14,00-0038997,Josh Downs,WR,3.7
 2026,14,00-0039050,Payne Durham,TE,1.6
 2026,14,00-0039064,Zay Flowers,WR,18.8
@@ -10566,14 +10582,17 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0039855,Jalen McMillan,WR,11.2
 2026,14,00-0039868,Troy Franklin,WR,4.7
 2026,14,00-0039874,Jaylen Wright,RB,14.7
+2026,14,00-0039875,Ray Davis,RB,0.6
 2026,14,00-0039890,Adonai Mitchell,WR,7.1
 2026,14,00-0039894,Xavier Worthy,WR,0.0
+2026,14,00-0039901,Keon Coleman,WR,2.5
 2026,14,00-0039910,Jayden Daniels,QB,14.66
 2026,14,00-0039915,Ladd McConkey,WR,18.0
 2026,14,00-0039918,Caleb Williams,QB,16.88
 2026,14,00-0039919,Rome Odunze,WR,10.3
 2026,14,00-0039920,Malachi Corley,WR,1.5
 2026,14,00-0039923,J.J. McCarthy,QB,12.14
+2026,14,00-0040009,Savion Williams,WR,9.2
 2026,14,00-0040014,Kyle McCord,QB,18.1
 2026,14,00-0040024,Darius Cooper,WR,2.2
 2026,14,00-0040039,Amar Johnson,RB,0.0
@@ -10601,6 +10620,8 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0040242,Jacory Croskey-Merritt,RB,14.4
 2026,14,00-0040259,Gage Larvadain,WR,0.0
 2026,14,00-0040298,Andrew Armstrong,WR,2.3
+2026,14,00-0040352,Coleman Owen,WR,3.3
+2026,14,00-0040363,Keleki Latu,TE,0.0
 2026,14,00-0040394,Anthony Tyus III,RB,0.0
 2026,14,00-0040429,Josh Williams,RB,7.7
 2026,14,00-0040466,Raheim Sanders,RB,22.7
@@ -10612,10 +10633,12 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0040583,Woody Marks,RB,8.5
 2026,14,00-0040584,Gunnar Helm,TE,14.3
 2026,14,00-0040590,Konata Mumpfield,WR,9.7
+2026,14,00-0040598,Mark Redman,TE,2.2
 2026,14,00-0040644,Trevor Etienne,RB,0.0
 2026,14,00-0040648,Tory Horton,WR,0.0
 2026,14,00-0040663,Harold Fannin Jr.,TE,16.5
 2026,14,00-0040666,Omarion Hampton,RB,12.9
+2026,14,00-0040667,Matthew Golden,WR,25.4
 2026,14,00-0040668,Shedeur Sanders,QB,15.7
 2026,14,00-0040669,Isaac TeSlaa,WR,1.2
 2026,14,00-0040673,Jalen Milroe,QB,0.0
@@ -10634,6 +10657,7 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0040886,Nicholas Singleton,RB,1.5
 2026,14,00-0040887,Josh Cuevas,TE,18.5
 2026,14,00-0040890,Cyrus Allen,WR,10.8
+2026,14,00-0040948,J. Michael Sturdivant,WR,0.0
 2026,14,00-0040959,Jaydn Ott,RB,0.0
 2026,14,00-0041013,Emmett Johnson,RB,0.4
 2026,14,00-0041029,Jordyn Tyson,WR,11.6

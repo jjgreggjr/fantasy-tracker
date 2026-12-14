@@ -1,7 +1,7 @@
 # Where You At? — 2026 Week 14
 
 dynasty · 34 roster slots · IDP  
-Generated 2026-12-14 04:40 UTC · baselines: 2026 only · lineup as of 2026-12-14T04:40:04Z
+Generated 2026-12-14 07:04 UTC · baselines: 2026 only · lineup as of 2026-12-14T07:04:46Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -34,10 +34,10 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 
 | Player | Pos | Tm | Opp | E_pts | Opps | Share | Depth | DvP | Conf | Note |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Brock Purdy | QB | SF | LA | 16.8 | 4.2 |  | 1 | 21 | Med |  |
-| Bo Nix | QB | DEN | NYJ | 15.9 | 4.8 |  | 1 | 14 | Med |  |
+| Brock Purdy | QB | SF | LA | 16.5 | 4.2 |  | 1 | 23 | Med |  |
+| Bo Nix | QB | DEN | NYJ | 15.7 | 4.8 |  | 1 | 15 | Med |  |
 | Trevor Lawrence | QB | JAX | PIT | 14.9 | 4.1 |  | 1 | 32 | High |  |
-| Jaxson Dart | QB | NYG | SEA |  |  |  | 3 | 26 | Low | IR |
+| Jaxson Dart | QB | NYG | SEA |  |  |  | 3 | 28 | Low | IR |
 | Dak Prescott | QB | DAL | BYE |  |  |  | 1 |  | Med | BYE |
 | Kenneth Walker III | RB | KC | CIN | 19.8 | 21.8 | 68% | 1 | 24 | High |  |
 | Aaron Jones | RB | MIN | NE | 9.7 | 13.3 | 40% | 2 | 15 | High |  |
@@ -53,10 +53,10 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Jaxon Smith-Njigba | WR | SEA | NYG | 19.1 | 10.0 | 35% | 1 | 8 | Med |  |
 | Deebo Samuel Sr. | WR | SF | LA | 6.6 | 5.4 | 14% | 2 | 19 | Low |  |
 | Germie Bernard | WR | PIT | JAX | 6.5 | 4.9 | 18% | 2 | 6 | Med |  |
-| Terry McLaurin | WR | WAS | HOU |  |  |  | 8 | 29 | Low | IR |
+| Terry McLaurin | WR | WAS | HOU |  |  |  | 8 | 31 | Low | IR |
 | Rashod Bateman | WR | BAL | TB |  |  |  | 2 | 14 | Low | OUT |
 | Chris Godwin Jr. | WR | TB | BAL |  |  |  | 2 | 4 | Low | OUT |
-| Parker Washington | WR | JAX | PIT |  |  |  | 1 | 28 | Low | OUT |
+| Parker Washington | WR | JAX | PIT |  |  |  | 1 | 30 | Low | OUT |
 | Kamari Lassiter | DB | HOU | WAS | 7.7 | 4.7 |  |  |  | High |  |
 | Budda Baker | DB | ARI | BYE |  |  |  |  |  | Med | BYE |
 | Dexter Lawrence | DL | CIN | KC | 6.9 | 1.7 |  |  |  | High |  |
@@ -73,10 +73,10 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 
 ### Why each call
 
-- **Brock Purdy** — 4.2 exp opps (proj 4, recent 6) · QB1 · vs LA (DvP 21, -3%) · TD regress -1.5 (season 8.3%/opp -> 7.1%) · Med confidence
-- **Bo Nix** — 4.8 exp opps (proj 5, recent 3) · QB1 · vs NYJ (DvP 14, +2%) · TD regress +0.3 (season 3.9%/opp -> 4.0%) · Med confidence
+- **Brock Purdy** — 4.2 exp opps (proj 4, recent 6) · QB1 · vs LA (DvP 23, -5%) · TD regress -1.5 (season 8.3%/opp -> 7.1%) · Med confidence
+- **Bo Nix** — 4.8 exp opps (proj 5, recent 3) · QB1 · vs NYJ (DvP 15, +1%) · TD regress +0.3 (season 3.9%/opp -> 4.0%) · Med confidence
 - **Trevor Lawrence** — 4.1 exp opps (proj 4, recent 4) · QB1 · vs PIT (DvP 32, -11%) · TD regress -0.4 (season 5.9%/opp -> 5.5%) · High confidence
-- **Jaxson Dart** — QB3 · vs SEA (DvP 26, -7%) · TD regress -2.4 (season 8.8%/opp -> 5.3%) · Low confidence · IR
+- **Jaxson Dart** — QB3 · vs SEA (DvP 28, -8%) · TD regress -2.4 (season 8.8%/opp -> 5.3%) · Low confidence · IR
 - **Dak Prescott** — QB1 · TD regress -0.5 (season 5.9%/opp -> 5.6%) · Med confidence · BYE
 - **Kenneth Walker III** — 21.8 exp opps (proj 22, recent 23) · RB1 · 68% of team carries · vs CIN (DvP 24, -5%) · TD regress -0.7 (season 5.5%/opp -> 5.0%) · High confidence
 - **Aaron Jones** — 13.3 exp opps (proj 13, recent 13) · RB2 · 40% of team carries · vs NE (DvP 15, +1%) · High confidence
@@ -84,7 +84,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 - **Emanuel Wilson** — 7.8 exp opps (proj 8, recent 13) · RB2 · 21% of team carries · vs NYG (DvP 8, +7%) · Med confidence
 - **David Montgomery** — RB5 · vs WAS (DvP 22, -4%) · TD regress +0.2 (season 2.6%/opp -> 2.8%) · Low confidence · IR
 - **D'Andre Swift** — RB1 · vs MIA (DvP 12, +4%) · TD regress -0.4 (season 5.2%/opp -> 4.8%) · Low confidence · OUT
-- **Dalton Kincaid** — 4.8 exp opps (proj 5, recent 4) · TE1 · 16% of team targets · vs GB (DvP 23, -5%) · High confidence
+- **Dalton Kincaid** — 4.8 exp opps (proj 5, recent 5) · TE1 · 16% of team targets · vs GB (DvP 23, -5%) · High confidence
 - **Brenton Strange** — 4.8 exp opps (proj 5, recent 5) · TE1 · 17% of team targets · vs PIT (DvP 31, -10%) · TD regress +0.3 (season 4.2%/opp -> 5.3%) · High confidence
 - **Dalton Schultz** — 4.2 exp opps (proj 4, recent 5) · TE1 · 14% of team targets · vs WAS (DvP 12, +4%) · TD regress +0.3 (season 3.5%/opp -> 4.9%) · High confidence
 - **Gunnar Helm** — 4.8 exp opps (proj 5, recent 5) · TE1 · 15% of team targets · vs DET (DvP 25, -6%) · TD regress +1.1 (season 0.0%/opp -> 3.8%) · High confidence
@@ -92,7 +92,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 - **Jaxon Smith-Njigba** — 10.0 exp opps (proj 10, recent 7) · WR1 · 35% of team targets · vs NYG (DvP 8, +7%) · TD regress -0.8 (season 8.9%/opp -> 7.6%) · Med confidence
 - **Deebo Samuel Sr.** — 5.4 exp opps (proj 5, recent 11) · WR2 · 14% of team targets · vs LA (DvP 19, -2%) · TD regress -0.8 (season 9.3%/opp -> 6.9%) · Low confidence
 - **Germie Bernard** — 4.9 exp opps (proj 5, recent 2) · WR2 · 18% of team targets · vs JAX (DvP 6, +8%) · TD regress +0.5 (season 1.6%/opp -> 3.2%) · Med confidence
-- **Terry McLaurin** — WR8 · vs HOU (DvP 29, -9%) · TD regress +0.3 (season 3.7%/opp -> 4.5%) · Low confidence · IR
+- **Terry McLaurin** — WR8 · vs HOU (DvP 31, -10%) · TD regress +0.3 (season 3.7%/opp -> 4.5%) · Low confidence · IR
 
 
 ## Waiver wire — best available
@@ -110,25 +110,25 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Zach Allen | DL | DEN | NYJ | 7.0 | 4.3 |  |  |  | High |  |
 | Leonard Williams | DL | SEA | NYG | 6.3 | 2.0 |  |  |  | High |  |
 | Alim McNeill | DL | DET | TEN | 5.6 | 1.3 |  |  |  | High |  |
-| Mason Graham | DL | CLE | ATL | 5.6 | 3.0 |  |  |  | High |  |
+| Laiatu Latu | DL | IND | PHI | 5.6 | 2.3 |  |  |  | High |  |
 | Matt Gay | K | LV | LAC | 8.9 | 3.7 |  |  |  | High | 🔥 |
 | Justin Tucker | K | KC | CIN | 8.0 | 4.0 |  |  |  | High | 🔥 |
 | Drew Stevens | K | WAS | HOU | 7.8 | 5.3 |  |  |  | High |  |
 | Trey Smack | K | GB | BUF | 7.4 | 4.3 |  |  |  | High |  |
-| Ryan Fitzgerald | K | CAR | NO | 7.4 | 4.0 |  |  |  | High |  |
 | Eddy Pineiro | K | SF | LA | 7.4 | 5.3 |  |  |  | High |  |
+| Ryan Fitzgerald | K | CAR | NO | 7.4 | 4.0 |  |  |  | High |  |
 | Ernest Jones | LB | SEA | NYG | 9.2 | 9.0 |  |  |  | High |  |
 | Drue Tranquill | LB | KC | CIN | 9.0 | 9.0 |  |  |  | High |  |
 | Princely Umanmielen | LB | CAR | NO | 8.3 | 2.0 |  |  |  | Med |  |
 | Devin Bush | LB | CHI | MIA | 8.2 | 5.0 |  |  |  | Med |  |
 | Eric Wilson | LB | MIN | NE | 8.0 | 4.7 |  |  |  | High |  |
 | Nate Landman | LB | LA | SF | 7.9 | 3.7 |  |  |  | High |  |
-| Tanner McKee | QB | PHI | IND | 12.4 | 0.0 |  | 2 | 18 | Med |  |
+| Tanner McKee | QB | PHI | IND | 12.2 | 0.0 |  | 2 | 20 | Med |  |
 | Mason Rudolph | QB | PIT | JAX | 12.1 | 1.4 |  | 1 | 5 | Med |  |
-| Andy Dalton | QB | ATL | CLE | 11.2 | 2.5 |  | 1 | 22 | Med |  |
+| Andy Dalton | QB | ATL | CLE | 11.1 | 2.5 |  | 1 | 24 | Med |  |
 | Mitchell Trubisky | QB | TEN | DET | 10.6 | 2.2 |  | 2 | 10 | Med |  |
-| Kyle McCord | QB | MIA | CHI | 10.4 | 3.4 |  | 1 | 17 | Med |  |
-| Tommy DeVito | QB | NE | MIN | 10.0 | 4.0 |  | 1 | 24 | Med |  |
+| Kyle McCord | QB | MIA | CHI | 10.2 | 3.4 |  | 1 | 19 | Med |  |
+| Spencer Rattler | QB | NO | CAR | 10.0 | 3.9 |  | 2 | 8 | Med | 🔥 |
 | Dameon Pierce | RB | CHI | MIA | 9.1 | 3.0 |  |  | 12 | Low |  |
 | Audric Estime | RB | NO | CAR | 8.9 | 10.4 | 31% | 2 | 4 | High | 🔥 |
 | Salvon Ahmed | RB | CHI | MIA | 8.5 | 10.0 | 25% | 3 | 12 | Low | 🔥 |
@@ -136,17 +136,17 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Raheim Sanders | RB | CLE | ATL | 11.0 | 12.2 | 36% | 3 | 2 | Med | 🔥 |
 | Devin Neal | RB | WAS | HOU | 10.8 | 8.4 |  |  | 20 | Low |  |
 | David Njoku | TE | LAC | LV | 7.4 | 4.0 | 16% | 1 | 3 | High |  |
-| Albert Okwuegbunam | TE | LV | LAC | 6.6 | 6.0 |  |  | 7 | Low |  |
-| Mitchell Evans | TE | CAR | NO | 5.1 | 3.1 | 10% | 3 | 8 | Med |  |
+| Albert Okwuegbunam | TE | LV | LAC | 6.6 | 6.0 |  |  | 6 | Low |  |
+| Mitchell Evans | TE | CAR | NO | 5.1 | 3.1 | 10% | 3 | 7 | Med |  |
 | Zach Ertz | TE | PHI | IND | 4.7 | 3.0 | 12% | 5 | 18 | Med |  |
 | Sam Roush | TE | CHI | MIA | 4.3 | 2.5 | 10% | 2 | 28 | High |  |
 | Eli Raridon | TE | NE | MIN | 4.3 | 3.1 | 10% | 2 | 5 | High |  |
 | Kevin Austin Jr. | WR | NO | CAR | 8.8 | 4.6 |  |  | 1 | Low |  |
-| Tre Tucker | WR | LV | LAC | 7.9 | 5.6 | 18% | 1 | 27 | High | 🔥 |
-| Xavier Restrepo | WR | TEN | DET | 7.6 | 4.6 | 14% | 3 | 10 | Med | 🔥 |
+| Tre Tucker | WR | LV | LAC | 7.7 | 5.6 | 18% | 1 | 29 | High | 🔥 |
+| Xavier Restrepo | WR | TEN | DET | 7.6 | 4.6 | 14% | 3 | 10 | Med |  |
 | Anthony Gould | WR | IND | PHI | 7.3 | 4.0 | 15% | 2 | 5 | High | 🔥 |
-| Josh Cameron | WR | JAX | PIT | 6.6 | 4.9 | 17% | 3 | 28 | Med | 🔥 |
 | Xavier Hutchinson | WR | HOU | WAS | 6.6 | 4.8 | 15% | 2 | 9 | Med | 🔥 |
+| Josh Cameron | WR | JAX | PIT | 6.5 | 4.9 | 17% | 3 | 30 | Med | 🔥 |
 
 
 ## Dynasty watchlist — young, ascending, unrostered here

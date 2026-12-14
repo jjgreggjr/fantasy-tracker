@@ -138,3 +138,4 @@ ran_at,season,week,status,fails,warns,detail,note
 2026-12-12T11:52:03Z,2026,14,WARN,0,1,player_weeks.volume: suspiciously few rows in week(s) [14],
 2026-12-14T02:42:28Z,2026,14,WARN,0,1,player_weeks.snaps: 93% of week 14 missing snap counts,
 2026-12-14T04:40:24Z,2026,14,WARN,0,1,player_weeks.snaps: 93% of week 14 missing snap counts,
+2026-12-14T07:05:05Z,2026,14,WARN,0,1,player_weeks.snaps: 93% of week 14 missing snap counts,

@@ -211,7 +211,7 @@ gsis_id,sleeper_id,espn_id,pfr_id,name,team,position,age,years_exp,rookie_year,d
 00-0041558,13322,4685504,RousSa00,Sam Roush,CHI,TE,23.3,0,2026,69.0,ACT,,,,,,,1797211205966.0,1.0,Active,True
 00-0041562,13269,4837248,MendFe00,Fernando Mendoza,LV,QB,23.2,0,2026,1.0,ACT,,,,,,,1797215405571.0,1.0,Active,True
 00-0041565,13289,4714771,AllaDr00,Drew Allar,PIT,QB,22.8,0,2026,76.0,ACT,,,,,,,1796602244677.0,3.0,Active,True
-00-0041568,13275,4685522,SimpTy00,Ty Simpson,LA,QB,24.0,0,2026,13.0,ACT,Out,,Coach's Decision,,,,1797193804417.0,3.0,Active,True
+00-0041568,13275,4685522,SimpTy00,Ty Simpson,LA,QB,24.0,0,2026,13.0,INA,Out,,Coach's Decision,,,,1797193804417.0,3.0,Active,True
 00-0041512,13286,4685512,PricJa02,Jadarian Price,SEA,RB,23.2,0,2026,32.0,RES,IR,Surgery,Knee - ACL,,,,1796840721660.0,9.0,Inactive,True
 00-0041523,13296,4869645,DougCa00,Caleb Douglas,MIA,WR,23.3,0,2026,75.0,ACT,Questionable,,Quadriceps,,,,1797199803679.0,1.0,Active,True
 00-0041524,13434,4880236,KacmWi00,Will Kacmarek,MIA,TE,23.8,0,2026,87.0,ACT,Questionable,,Ankle,,,,1797214806372.0,2.0,Active,True
@@ -243,7 +243,7 @@ gsis_id,sleeper_id,espn_id,pfr_id,name,team,position,age,years_exp,rookie_year,d
 00-0030506,1466,15847,KelcTr00,Travis Kelce,KC,TE,37.2,13,2013,63.0,ACT,,,,,,,1797204304038.0,1.0,Active,True
 00-0030565,1373,15864,SmitGe00,Geno Smith,NYJ,QB,36.2,13,2013,39.0,ACT,,,,,,,1797207605221.0,1.0,Active,True
 00-0031235,2078,16733,BeckOd00,Odell Beckham Jr.,MIN,WR,34.1,12,2014,12.0,DEV,,,,,,,1794515123084.0,,Active,True
-00-0031236,2197,16731,CookBr00,Brandin Cooks,SF,WR,33.2,12,2014,20.0,ACT,Out,,Coach's Decision,,,,1797193502854.0,6.0,Active,True
+00-0031236,2197,16731,CookBr00,Brandin Cooks,SF,WR,33.2,12,2014,20.0,INA,Out,,Coach's Decision,,,,1797193502854.0,6.0,Active,True
 00-0031237,2152,16728,BridTe00,Teddy Bridgewater,DET,QB,34.1,12,2014,32.0,RET,NA,,Personal,,,,1786300229642.0,,Active,True
 00-0031381,2133,16800,AdamDa01,Davante Adams,LA,WR,34.0,12,2014,53.0,RES,IR,Surgery,Hamstring,,,,1797179400534.0,5.0,Inactive,True
 00-0031408,2216,16737,EvanMi00,Mike Evans,SF,WR,33.3,12,2014,7.0,ACT,,,,,,,1797212704441.0,1.0,Active,True
@@ -371,7 +371,7 @@ gsis_id,sleeper_id,espn_id,pfr_id,name,team,position,age,years_exp,rookie_year,d
 00-0038134,8151,4567048,WalkKe00,Kenneth Walker III,KC,RB,26.1,4,2022,41.0,ACT,,,,,,,1797200403712.0,1.0,Active,True
 00-0038145,8924,4363554,OdukTh00,Thomas Odukoya,KC,TE,29.6,4,2022,,DEV,,,,,,,1788740134498.0,,Active,True
 00-0038046,8127,4241263,KolaCh00,Charlie Kolar,LAC,TE,27.8,4,2022,128.0,ACT,,,,,,,1796780737956.0,3.0,Active,True
-00-0038090,8168,4430191,MoorSk01,Skyy Moore,GB,WR,26.3,4,2022,54.0,ACT,Out,,Ribs,,,,1797030646858.0,6.0,Active,True
+00-0038090,8168,4430191,MoorSk01,Skyy Moore,GB,WR,26.3,4,2022,54.0,INA,Out,,Ribs,,,,1797030646858.0,6.0,Active,True
 00-0038092,8114,4362186,EzukEr00,Erik Ezukanma,PHI,WR,26.9,4,2022,125.0,DEV,,,,,,,1791417002015.0,,Active,True
 00-0038098,8116,4249836,StroPi00,Pierre Strong,GB,RB,28.0,4,2022,127.0,DEV,,,,,,,1795306259481.0,,Active,True
 00-0038102,8160,4240703,PickKe00,Kenny Pickett,CAR,QB,28.5,4,2022,20.0,ACT,,,,,,,1789921855947.0,2.0,Active,True
@@ -411,7 +411,7 @@ gsis_id,sleeper_id,espn_id,pfr_id,name,team,position,age,years_exp,rookie_year,d
 00-0038458,11384,4249616,WrigOw00,Owen Wright,LV,RB,27.8,3,2023,,DEV,,,,,,,1790791220512.0,,Active,True
 00-0038752,10867,4360405,BoboJa00,Jake Bobo,SEA,WR,28.4,3,2023,,RES,IR,,Knee,,,,1787423424538.0,6.0,Inactive,True
 00-0038783,11433,4383440,AdkiNa00,Nate Adkins,DEN,TE,27.4,3,2023,,ACT,,,,,,,1796736034122.0,3.0,Active,True
-00-0038794,11439,4722893,McLaJa00,Jaleel McLaughlin,LAC,RB,26.3,3,2023,,ACT,Out,,Coach's Decision,,,,1797192002981.0,5.0,Active,True
+00-0038794,11439,4722893,McLaJa00,Jaleel McLaughlin,LAC,RB,26.3,3,2023,,INA,Out,,Coach's Decision,,,,1797192002981.0,5.0,Active,True
 00-0038797,11435,4887558,WilsEm00,Emanuel Wilson,SEA,RB,27.6,3,2023,,ACT,,,,,,,1797052250075.0,2.0,Active,True
 00-0038809,11082,4373030,SimsBe00,Ben Sims,SEA,TE,26.6,3,2023,,DEV,,,,,,,1793235025316.0,,Active,True
 00-0038824,11421,4369466,MillRy01,Ryan Miller,NE,WR,26.8,3,2023,,DEV,,,,,,,1793673950804.0,,Active,True
@@ -491,7 +491,7 @@ gsis_id,sleeper_id,espn_id,pfr_id,name,team,position,age,years_exp,rookie_year,d
 00-0039361,11584,4596448,IrviBu00,Bucky Irving,TB,RB,24.3,2,2024,125.0,ACT,,,,,,,1797202503886.0,1.0,Active,True
 00-0039363,11651,4372561,GuerIs00,Isaac Guerendo,SF,RB,26.5,2,2024,129.0,RES,PUP,Surgery,Pectoral,,,,1795134903914.0,6.0,Active,True
 00-0039364,11729,4912274,VakiSi00,Sione Vaki,DET,RB,25.4,2,2024,132.0,ACT,Out,,Ribs,,,,1797199803668.0,1.0,Active,True
-00-0039365,11616,4575665,CowiJa00,Jacob Cowing,SF,WR,25.9,2,2024,135.0,ACT,Out,,Coach's Decision,,,,1796780737970.0,9.0,Active,True
+00-0039365,11616,4575665,CowiJa00,Jacob Cowing,SF,WR,25.9,2,2024,135.0,INA,Out,,Coach's Decision,,,,1796780737970.0,9.0,Active,True
 00-0039373,11579,4569682,EstiAu00,Audric Estime,NO,RB,23.3,2,2024,147.0,ACT,,,,,,,1797203405093.0,2.0,Active,True
 00-0039299,12048,4429835,HolaGe00,George Holani,SEA,RB,27.0,2,2024,,RES,IR,Sprain,Knee - MCL,,,,1795500022967.0,6.0,Inactive,True
 00-0039305,12045,4361100,WestJa01,Jack Westover,WAS,TE,27.5,2,2024,,DEV,,,,,,,1788483316581.0,,Active,True
@@ -531,17 +531,17 @@ gsis_id,sleeper_id,espn_id,pfr_id,name,team,position,age,years_exp,rookie_year,d
 00-0039376,11562,4426339,RattSp00,Spencer Rattler,NO,QB,26.2,2,2024,150.0,ACT,,,,,,,1797203105182.0,1.0,Active,True
 00-0039379,11633,4428678,ThraJa01,Jamari Thrash,TEN,WR,26.0,2,2024,156.0,DEV,,,,,,,1794964547900.0,,Active,True
 00-0039384,11655,4360516,TracTy00,Tyrone Tracy Jr.,NYG,RB,27.1,2,2024,166.0,ACT,,,,,,,1797194102280.0,4.0,Active,True
-00-0039391,11647,4430968,VidaKi00,Kimani Vidal,LAC,RB,25.3,2,2024,181.0,ACT,Out,Sprain,Knee - MCL,,,,1797037848483.0,6.0,Active,True
+00-0039391,11647,4430968,VidaKi00,Kimani Vidal,LAC,RB,25.3,2,2024,181.0,INA,Out,Sprain,Knee - MCL,,,,1797037848483.0,6.0,Active,True
 00-0039394,11806,4428796,WashCa01,Casey Washington,CAR,WR,25.8,2,2024,187.0,DEV,,,,,,,1788309624501.0,,Active,True
 00-0039397,11802,4875912,PalmTe00,Tejhaun Palmer,LAC,WR,26.6,2,2024,191.0,DEV,,,,,,,1793145607789.0,,Active,True
 00-0039796,11570,4690013,AlixRa00,Rasheen Ali,BAL,RB,25.8,2,2024,165.0,ACT,,,,,,,1795018552733.0,3.0,Active,True
 00-0039798,11571,4695404,DaviIs00,Isaiah Davis,NYJ,RB,24.8,2,2024,173.0,ACT,,,,,,,1796177454944.0,3.0,Active,True
-00-0039811,11581,4429023,LloyMa00,MarShawn Lloyd,GB,RB,25.9,2,2024,88.0,ACT,Out,,Coach's Decision,,,,1797206704882.0,4.0,Active,True
+00-0039811,11581,4429023,LloyMa00,MarShawn Lloyd,GB,RB,25.9,2,2024,88.0,INA,Out,,Coach's Decision,,,,1797206704882.0,4.0,Active,True
 00-0039814,11592,4427834,AllxEr00,Erick All,CIN,TE,26.3,2,2024,115.0,RES,IR,Surgery,Knee - ACL,,,,1793214623245.0,6.0,Inactive,True
 00-0039816,11762,4429684,GoulAn00,Anthony Gould,IND,WR,25.7,2,2024,142.0,ACT,,,,,,,1797214205482.0,2.0,Active,True
 00-0039824,11595,4430723,WileJa00,Jared Wiley,KC,TE,26.1,2,2024,131.0,RES,IR,Fracture,Ankle,,,,1795050655879.0,6.0,Inactive,True
 00-0039843,12267,4379769,IsmaQa01,Qadir Ismail,CHI,TE,26.8,2,2024,,ACT,,,,,,,1797144058040.0,5.0,Active,True
-00-0039847,11597,4429148,JohnTh00,Theo Johnson,NYG,TE,25.8,2,2024,107.0,ACT,Out,,Coach's Decision,,,,1797193502841.0,4.0,Active,True
+00-0039847,11597,4429148,JohnTh00,Theo Johnson,NYG,TE,25.8,2,2024,107.0,INA,Out,,Coach's Decision,,,,1797193502841.0,4.0,Active,True
 00-0039739,11630,4431492,WilsRo02,Roman Wilson,PIT,WR,25.5,2,2024,84.0,ACT,,,,,,,1796699118689.0,4.0,Active,True
 00-0039746,11577,4431545,ShipWi00,Will Shipley,PHI,RB,24.3,2,2024,127.0,ACT,,,,,,,1797029146480.0,2.0,Active,True
 00-0039751,11623,4569382,WhitJo04,Jordan Whittington,LA,WR,26.2,2,2024,213.0,RES,IR,,Back,,,,1794468033074.0,9.0,Inactive,True
@@ -678,7 +678,7 @@ gsis_id,sleeper_id,espn_id,pfr_id,name,team,position,age,years_exp,rookie_year,d
 00-0035644,5857,4036131,FantNo00,Noah Fant,NO,TE,29.1,7,2019,20.0,ACT,,,,,,,1797094252318.0,2.0,Active,True
 00-0040466,12472,4601080,SandRa00,Raheim Sanders,CLE,RB,24.5,1,2025,,ACT,,,,,,,1797201004971.0,2.0,Active,True
 00-0040476,12826,4426689,BentUl00,Ulysses Bentley IV,CLE,RB,26.0,1,2025,,DEV,,,,,,,1796761536039.0,,Active,True
-00-0040488,13122,5155825,RunyCa00,Carter Runyon,LV,TE,25.4,1,2025,,ACT,Out,,Coach's Decision,,,,1795914336024.0,4.0,Active,True
+00-0040488,13122,5155825,RunyCa00,Carter Runyon,LV,TE,25.4,1,2025,,INA,Out,,Coach's Decision,,,,1795914336024.0,4.0,Active,True
 00-0040494,12775,4573398,BrosMa00,Max Brosmer,MIN,QB,25.7,1,2025,,INA,Out,,Coach's Decision,,,,1795392610275.0,4.0,Active,True
 00-0040498,12946,4565297,FlemDo00,Dontae Fleming,NYG,WR,25.0,1,2025,,DEV,,,,,,,1791330302783.0,,Active,True
 00-0040506,13075,4430656,PricMy00,Myles Price,MIN,WR,25.0,1,2025,,INA,Out,,Groin,,,,1796849724581.0,9.0,Active,True
@@ -705,13 +705,13 @@ gsis_id,sleeper_id,espn_id,pfr_id,name,team,position,age,years_exp,rookie_year,d
 00-0040618,13200,4694237,HurlMa00,Max Hurleman,PIT,WR,25.2,1,2025,,ACT,,,,,,,1796700018815.0,5.0,Active,True
 00-0040621,13199,4600597,FostMo00,Montorie Foster Jr,SEA,WR,25.4,1,2025,,DEV,,,,,,,1794286545714.0,,Active,True
 00-0040628,13210,4429466,DabnDr00,Drake Dabney,GB,TE,24.6,1,2025,,DEV,,,,,,,1794879940219.0,,Active,True
-00-0040581,12541,4432775,ThorDo00,Dont'e Thornton Jr.,LV,WR,24.0,1,2025,108.0,ACT,Out,,Coach's Decision,,,,1795378508501.0,6.0,Active,True
+00-0040581,12541,4432775,ThorDo00,Dont'e Thornton Jr.,LV,WR,24.0,1,2025,108.0,INA,Out,,Coach's Decision,,,,1795378508501.0,6.0,Active,True
 00-0040582,12539,4429105,SmitAr01,Arian Smith,NYJ,WR,25.2,1,2025,110.0,RES,IR,,Knee,,,,1790200518019.0,8.0,Inactive,True
 00-0040583,12474,4429059,MarkWo00,Woody Marks,HOU,RB,26.0,1,2025,116.0,ACT,,,,,,,1797207605237.0,1.0,Active,True
 00-0040584,12502,4686728,HelmGu00,Gunnar Helm,TEN,TE,24.3,1,2025,120.0,ACT,,,,,,,1797213605230.0,1.0,Active,True
-00-0040589,12477,4430431,RourKu01,Kurtis Rourke,SF,QB,26.1,1,2025,227.0,ACT,Out,,Coach's Decision,,,,1797194102729.0,3.0,Active,True
+00-0040589,12477,4430431,RourKu01,Kurtis Rourke,SF,QB,26.1,1,2025,227.0,INA,Out,,Coach's Decision,,,,1797194102729.0,3.0,Active,True
 00-0040590,12718,4710855,MumpKo00,Konata Mumpfield,LA,WR,24.1,1,2025,242.0,ACT,,,,,,,1797213605241.0,1.0,Active,True
-00-0040597,13011,4431342,PresBr00,Brennan Presley,LA,WR,24.9,1,2025,,ACT,Out,,Coach's Decision,,,,1795943439609.0,10.0,Active,True
+00-0040597,13011,4431342,PresBr00,Brennan Presley,LA,WR,24.9,1,2025,,INA,Out,,Coach's Decision,,,,1795943439609.0,10.0,Active,True
 00-0040553,12884,4572380,SkinQu01,Quincy Skinner Jr.,GB,WR,23.8,1,2025,,DEV,,,,,,,1789601422820.0,,Active,True
 00-0040556,12491,4431431,KineCo00,Corey Kiner,NE,RB,24.9,1,2025,,ACT,,,,,,,1797037847406.0,2.0,Active,True
 00-0040558,13074,4428116,NeyoIs00,Isaiah Neyor,GB,WR,25.5,1,2025,,DEV,,,,,,,1788311724785.0,,Active,True
@@ -724,7 +724,7 @@ gsis_id,sleeper_id,espn_id,pfr_id,name,team,position,age,years_exp,rookie_year,d
 00-0040552,12883,4430482,SimoJo03,Joshua Simon,CAR,TE,26.0,1,2025,,DEV,,,,,,,1794991251402.0,,Active,True
 00-0040718,12530,4685415,HuntTr00,Travis Hunter,JAX,WR,23.6,1,2025,2.0,ACT,,,,,,,,,,
 00-0040719,12490,4882093,TuteBh00,Bhayshul Tuten,JAX,RB,24.8,1,2025,104.0,ACT,Questionable,,Ankle,,,,1797185101526.0,1.0,Active,True
-00-0040727,12509,4686612,HarrTr03,Tre Harris,LAC,WR,24.8,1,2025,55.0,ACT,Out,,Back,,,,1797191701847.0,6.0,Active,True
+00-0040727,12509,4686612,HarrTr03,Tre Harris,LAC,WR,24.8,1,2025,55.0,INA,Out,,Back,,,,1797191701847.0,6.0,Active,True
 00-0040729,12483,4603186,BechJa00,Jack Bech,LV,WR,24.0,1,2025,58.0,ACT,Questionable,,Concussion,,,,1797208504704.0,2.0,Active,True
 00-0040730,12489,4568490,HarvRJ00,RJ Harvey,DEN,RB,25.9,1,2025,60.0,ACT,,,,,,,1797203703925.0,2.0,Active,True
 00-0040734,12529,4432710,HendTr02,TreVeyon Henderson,NE,RB,24.1,1,2025,38.0,RES,IR,,Illness,,,,1796958920227.0,5.0,Inactive,True
@@ -765,7 +765,7 @@ gsis_id,sleeper_id,espn_id,pfr_id,name,team,position,age,years_exp,rookie_year,d
 00-0035021,6427,4061956,DuliAs00,Ashton Dulin,IND,WR,29.6,7,2019,,ACT,Questionable,,Toe,,,,1797195302819.0,3.0,Active,True
 00-0035039,6451,3948283,CarlSt00,Stephen Carlson,CHI,TE,30.0,7,2019,,ACT,Doubtful,,Knee,,,,1797211205985.0,2.0,Active,True
 00-0035045,6453,4249030,MontDJ01,D.J. Montgomery,IND,WR,30.1,7,2019,,RES,IR,,Abdomen,,,,1788196813756.0,7.0,Inactive,True
-00-0035100,6111,3886812,BrowJa08,Jake Browning,LAC,QB,30.7,7,2019,,ACT,Out,,Coach's Decision,,,,1797191402589.0,2.0,Active,True
+00-0035100,6111,3886812,BrowJa08,Jake Browning,LAC,QB,30.7,7,2019,,INA,Out,,Coach's Decision,,,,1797191402589.0,2.0,Active,True
 00-0035125,6109,3917668,IngoAl01,Alec Ingold,LAC,RB,30.4,7,2019,,RES,,,,,,,,,,
 00-0035140,5917,4035004,HardMe00,Mecole Hardman,IND,WR,28.8,7,2019,56.0,DEV,,,,,,,1792535146170.0,,Active,True
 00-0035208,6271,3917914,ZaccOl01,Olamide Zaccheaus,ATL,WR,29.4,7,2019,,ACT,,,,,,,1796745033947.0,4.0,Active,True
@@ -782,7 +782,7 @@ gsis_id,sleeper_id,espn_id,pfr_id,name,team,position,age,years_exp,rookie_year,d
 00-0040888,13302,4685526,RandAd00,Adam Randall,BAL,RB,22.4,0,2026,174.0,INA,Out,,Coach's Decision,,,,1795365906635.0,5.0,Active,True
 00-0040890,13413,4912218,AlleCy00,Cyrus Allen,KC,WR,23.8,0,2026,176.0,ACT,,,,,,,1797214205479.0,4.0,Active,True
 00-0040891,13335,4879250,PaytCo00,Cole Payton,PHI,QB,24.1,0,2026,178.0,ACT,,,,,,,1796586642713.0,4.0,Active,True
-00-0040894,13329,5150247,BensMa00,Malik Benson,LV,WR,24.2,0,2026,195.0,ACT,Out,,Coach's Decision,,,,1794772830331.0,7.0,Active,True
+00-0040894,13329,5150247,BensMa00,Malik Benson,LV,WR,24.2,0,2026,195.0,INA,Out,,Coach's Decision,,,,1794772830331.0,7.0,Active,True
 00-0040895,13313,4685381,HendEm00,Emmanuel Henderson Jr.,SEA,WR,23.7,0,2026,199.0,DEV,,,,,,,1788408938179.0,,Active,True
 00-0040901,13422,4877034,KanaJa00,Jaren Kanak,TEN,TE,22.8,0,2026,225.0,RES,IR,,Pectoral,,,,1786946722005.0,6.0,Inactive,True
 00-0040853,13407,4702120,TowtCa00,Carson Towt,IND,TE,25.5,0,2026,,RES,IR,,Undisclosed,,,,1787124054406.0,8.0,Inactive,True
@@ -922,7 +922,7 @@ gsis_id,sleeper_id,espn_id,pfr_id,name,team,position,age,years_exp,rookie_year,d
 00-0041435,14020,4875613,PattDe00,Dean Patterson IV,TB,WR,24.6,0,2026,,DEV,,,,,,,1788410438344.0,,Active,True
 00-0041436,14026,4685116,HermDJ00,DJ Herman,MIA,RB,24.7,0,2026,,ACT,,,,,,,1796146851633.0,3.0,Active,True
 00-0041438,13279,4871023,TateCa00,Carnell Tate,TEN,WR,21.9,0,2026,4.0,ACT,,,,,,,1797210006040.0,1.0,Active,True
-00-0041443,13402,4683153,BellSk00,Skyler Bell,BUF,WR,24.4,0,2026,125.0,ACT,Out,,Coach's Decision,,,,1795366807324.0,9.0,Active,True
+00-0041443,13402,4683153,BellSk00,Skyler Bell,BUF,WR,24.4,0,2026,125.0,INA,Out,,Coach's Decision,,,,1795366807324.0,9.0,Active,True
 00-0041446,13412,4685441,LawxKe00,Kendrick Law,DET,WR,22.5,0,2026,168.0,RES,IR,,Knee - ACL,,,,1781769316050.0,9.0,Inactive,True
 00-0041384,13630,5082633,SvobEv00,Evan Svoboda,NO,TE,23.7,0,2026,,DEV,,,,,,,1796774737258.0,,Active,True
 00-0041395,13421,4831959,RariEl00,Eli Raridon,NE,TE,22.8,0,2026,95.0,ACT,,,,,,,1797027646523.0,2.0,Active,True
@@ -954,7 +954,7 @@ gsis_id,sleeper_id,espn_id,pfr_id,name,team,position,age,years_exp,rookie_year,d
 00-0033280,4034,3117251,McCaCh01,Christian McCaffrey,SF,RB,30.5,9,2017,8.0,ACT,,,,,,,1797065749535.0,1.0,Active,True
 00-0033288,4217,3040151,KittGe00,George Kittle,SF,TE,33.2,9,2017,146.0,ACT,,,,,,,1797066649618.0,1.0,Active,True
 00-0033293,4199,3042519,JoneAa00,Aaron Jones,MIN,RB,32.0,9,2017,182.0,ACT,,,,,,,1796999124489.0,2.0,Active,True
-00-0033319,4464,3059989,MullNi00,Nick Mullens,SEA,QB,31.7,9,2017,,ACT,Out,,Coach's Decision,,,,1797193502826.0,2.0,Active,True
+00-0033319,4464,3059989,MullNi00,Nick Mullens,SEA,QB,31.7,9,2017,,INA,Out,,Coach's Decision,,,,1797193502826.0,2.0,Active,True
 00-0033375,4351,3134353,PatrTi00,Tim Patrick,NYJ,WR,33.1,9,2017,,INA,Out,,Coach's Decision,,,,1794762629282.0,6.0,Active,True
 00-0032918,3832,4012556,HamxC.00,C.J. Ham,MIN,RB,33.4,10,2016,,RET,,,,,,,,,,
 00-0032950,3161,2573079,WentCa00,Carson Wentz,MIN,QB,34.0,10,2016,2.0,INA,Out,,Coach's Decision,,,,1796949620316.0,2.0,Active,True
