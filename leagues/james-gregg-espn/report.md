@@ -1,7 +1,7 @@
 # Average Joes — 2026 Week 14
 
 redraft · 17 roster slots  
-Generated 2026-12-14 02:41 UTC · baselines: 2026 only · lineup as of 2026-12-14T02:42:20Z
+Generated 2026-12-14 04:40 UTC · baselines: 2026 only · lineup as of 2026-12-14T04:40:18Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -69,8 +69,8 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Jordan Mason | RB | MIN | NE | 10.1 | 13.5 | 46% | 1 | 15 | High |  |
 | Hunter Henry | TE | NE | MIN | 9.7 | 5.1 | 17% | 1 | 5 | High |  |
 | Albert Okwuegbunam | TE | LV | LAC | 9.2 | 6.0 |  |  | 7 | Low |  |
-| David Njoku | TE | LAC | LV | 9.0 | 4.0 | 16% | 1 | 3 | High |  |
 | Dalton Kincaid | TE | BUF | GB | 9.0 | 4.8 | 16% | 1 | 23 | High |  |
+| David Njoku | TE | LAC | LV | 9.0 | 4.0 | 16% | 1 | 3 | High |  |
 | Mark Andrews | TE | BAL | TB | 8.8 | 4.9 | 16% | 1 | 2 | Med | 🔥 |
 | Tyler Higbee | TE | LA | SF | 8.5 | 4.6 | 16% | 1 | 11 | High | 🔥 |
 | Konata Mumpfield | WR | LA | SF | 9.5 | 5.8 | 20% | 1 | 18 | High | 🔥 |

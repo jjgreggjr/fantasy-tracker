@@ -1,7 +1,7 @@
 # Where You At? — 2026 Week 14
 
 dynasty · 34 roster slots · IDP  
-Generated 2026-12-14 02:41 UTC · baselines: 2026 only · lineup as of 2026-12-14T02:41:55Z
+Generated 2026-12-14 04:40 UTC · baselines: 2026 only · lineup as of 2026-12-14T04:40:04Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -101,22 +101,22 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 |---|---|---|---|---|---|---|---|---|---|---|
 | Brandon Jones | DB | DEN | NYJ | 7.1 | 4.5 |  |  |  | High |  |
 | Dane Belton | DB | NYJ | DEN | 7.0 | 6.3 |  |  |  | High |  |
-| D.J. Reed | DB | DET | TEN | 6.7 | 2.5 |  |  |  | High |  |
 | Chuck Clark | DB | DET | TEN | 6.7 | 5.0 |  |  |  | High |  |
+| D.J. Reed | DB | DET | TEN | 6.7 | 2.5 |  |  |  | High |  |
 | Alontae Taylor | DB | TEN | DET | 6.6 | 2.0 |  |  |  | High |  |
 | Cole Bishop | DB | BUF | GB | 6.6 | 4.7 |  |  |  | High |  |
 | Austin Booker | DL | CHI | MIA | 7.6 | 2.7 |  |  |  | Med |  |
 | Byron Murphy II | DL | SEA | NYG | 7.1 | 5.3 |  |  |  | High |  |
 | Zach Allen | DL | DEN | NYJ | 7.0 | 4.3 |  |  |  | High |  |
 | Leonard Williams | DL | SEA | NYG | 6.3 | 2.0 |  |  |  | High |  |
-| Mason Graham | DL | CLE | ATL | 5.6 | 3.0 |  |  |  | High |  |
 | Alim McNeill | DL | DET | TEN | 5.6 | 1.3 |  |  |  | High |  |
+| Mason Graham | DL | CLE | ATL | 5.6 | 3.0 |  |  |  | High |  |
 | Matt Gay | K | LV | LAC | 8.9 | 3.7 |  |  |  | High | 🔥 |
 | Justin Tucker | K | KC | CIN | 8.0 | 4.0 |  |  |  | High | 🔥 |
 | Drew Stevens | K | WAS | HOU | 7.8 | 5.3 |  |  |  | High |  |
-| Eddy Pineiro | K | SF | LA | 7.4 | 5.3 |  |  |  | High |  |
+| Trey Smack | K | GB | BUF | 7.4 | 4.3 |  |  |  | High |  |
 | Ryan Fitzgerald | K | CAR | NO | 7.4 | 4.0 |  |  |  | High |  |
-| Trey Smack | K | GB | BUF | 7.4 | 4.3 |  |  |  | High | 🔥 |
+| Eddy Pineiro | K | SF | LA | 7.4 | 5.3 |  |  |  | High |  |
 | Ernest Jones | LB | SEA | NYG | 9.2 | 9.0 |  |  |  | High |  |
 | Drue Tranquill | LB | KC | CIN | 9.0 | 9.0 |  |  |  | High |  |
 | Princely Umanmielen | LB | CAR | NO | 8.3 | 2.0 |  |  |  | Med |  |
@@ -128,7 +128,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Andy Dalton | QB | ATL | CLE | 11.2 | 2.5 |  | 1 | 22 | Med |  |
 | Mitchell Trubisky | QB | TEN | DET | 10.6 | 2.2 |  | 2 | 10 | Med |  |
 | Kyle McCord | QB | MIA | CHI | 10.4 | 3.4 |  | 1 | 17 | Med |  |
-| Spencer Rattler | QB | NO | CAR | 10.0 | 3.9 |  | 2 | 8 | Med | 🔥 |
+| Tommy DeVito | QB | NE | MIN | 10.0 | 4.0 |  | 1 | 24 | Med |  |
 | Dameon Pierce | RB | CHI | MIA | 9.1 | 3.0 |  |  | 12 | Low |  |
 | Audric Estime | RB | NO | CAR | 8.9 | 10.4 | 31% | 2 | 4 | High | 🔥 |
 | Salvon Ahmed | RB | CHI | MIA | 8.5 | 10.0 | 25% | 3 | 12 | Low | 🔥 |

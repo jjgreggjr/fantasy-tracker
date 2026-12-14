@@ -1,7 +1,7 @@
 # We can think of something funny — 2026 Week 14
 
 dynasty · 31 roster slots  
-Generated 2026-12-14 02:41 UTC · baselines: 2026 only · lineup as of 2026-12-14T02:41:55Z
+Generated 2026-12-14 04:40 UTC · baselines: 2026 only · lineup as of 2026-12-14T04:40:04Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 

@@ -1,6 +1,6 @@
 # Week 14 digest — 2026
 
-Generated 2026-12-14 02:41 UTC  
+Generated 2026-12-14 04:40 UTC  
 Stats through: **Week 13** · Baselines: **2026 only**
 
 
@@ -11,9 +11,9 @@ Stats through: **Week 13** · Baselines: **2026 only**
 - 2025 baseline weeks: 18 weeks
 - players in dimension: 967
 - Sleeper players cache: 2026-12-14
-- projections: 885 players (Sleeper, 2026-12-14T02:42:05Z)
-- league rosters: 3 leagues, lineups read 2026-12-14T02:41:54Z
-- ESPN rosters: Average Joes (2026-12-14T02:42:20Z)
+- projections: 885 players (Sleeper, 2026-12-14T04:40:10Z)
+- league rosters: 3 leagues, lineups read 2026-12-14T04:40:04Z
+- ESPN rosters: Average Joes (2026-12-14T04:40:18Z)
 - status rows: 1618 players; 260 with practice reports
 - gameday inactives: 0 on the week 14 list (games not yet started)
 
@@ -79,7 +79,7 @@ Full report: `leagues/we-can-think-of-something-funny/report.md`
 
 **Needs a decision:** Jaxson Dart (IR), Dak Prescott (BYE), David Montgomery (IR), D'Andre Swift (OUT), Terry McLaurin (IR), Rashod Bateman (OUT), Chris Godwin Jr. (OUT), Parker Washington (OUT), Budda Baker (BYE), Zach Sieler (IR)
 
-**Trending and still free here:** Matt Gay (K, 8.9), Justin Tucker (K, 8.0), Trey Smack (K, 7.4)
+**Trending and still free here:** Matt Gay (K, 8.9), Justin Tucker (K, 8.0), Spencer Rattler (QB, 10.0)
 
 
 Full report: `leagues/where-you-at/report.md`
