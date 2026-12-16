@@ -1,7 +1,7 @@
 # Gooma's Family League — 2026 Week 15
 
 redraft · 20 roster slots  
-Generated 2026-12-16 08:59 UTC · baselines: 2026 only · lineup as of 2026-12-16T08:59:21Z
+Generated 2026-12-16 22:08 UTC · baselines: 2026 only · lineup as of 2026-12-16T22:08:38Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -94,10 +94,10 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Audric Estime | RB | NO | TB | 6.8 | 8.2 | 23% | 2 | 9 | Med |  |
 | Austin Ekeler | RB | WAS | ATL | 6.6 | 7.0 | 18% | 2 | 2 | High |  |
 | Devin Neal | RB | WAS | ATL | 13.2 | 8.4 |  |  | 2 | Low |  |
-| Albert Okwuegbunam | TE | LV | DEN | 7.8 | 6.0 |  |  | 30 | Low |  |
 | Jonnu Smith | TE | GB | MIA | 7.8 | 3.4 | 12% | 1 | 28 | Low | 🔥 |
-| Colby Parkinson | TE | LA | DAL | 7.6 | 4.2 | 13% | 2 | 29 | High | 🔥 |
+| Albert Okwuegbunam | TE | LV | DEN | 7.8 | 6.0 |  |  | 30 | Low |  |
 | Juwan Johnson | TE | NO | TB | 7.6 | 3.8 | 12% | 1 | 2 | High |  |
+| Colby Parkinson | TE | LA | DAL | 7.6 | 4.2 | 13% | 2 | 29 | High | 🔥 |
 | Dallas Goedert | TE | PHI | SEA | 7.4 | 4.2 | 14% | 1 | 8 | Low |  |
 | David Njoku | TE | LAC | SF | 7.1 | 3.6 | 12% | 1 | 11 | Med |  |
 | Kevin Austin Jr. | WR | NO | TB | 9.7 | 4.6 |  |  | 14 | Low |  |

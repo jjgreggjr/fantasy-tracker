@@ -1,7 +1,7 @@
 # Where You At? — 2026 Week 15
 
 dynasty · 34 roster slots · IDP  
-Generated 2026-12-16 08:59 UTC · baselines: 2026 only · lineup as of 2026-12-16T08:59:22Z
+Generated 2026-12-16 22:08 UTC · baselines: 2026 only · lineup as of 2026-12-16T22:08:39Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -15,6 +15,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 - Parker Washington: depth charts disagree (ESPN 1 vs Sleeper 6) — his listed rank may reflect availability, not role
 - Chris Godwin Jr.: depth charts disagree (ESPN 2 vs Sleeper 6) — his listed rank may reflect availability, not role
 - Terry McLaurin: depth charts disagree (ESPN 7 vs Sleeper 4) — his listed rank may reflect availability, not role
+- Emanuel Wilson: 28% of the volume ahead of him belongs to players unlikely to play (Zach Charbonnet (healthy, Did Not Participate In Practice))
 - David Montgomery: IR (Foot) — his depth rank of 4 reflects that, not his role
 - Jaxson Dart: IR (Knee - Meniscus) — his depth rank of 3 reflects that, not his role
 - Terry McLaurin: IR (Knee) — his depth rank of 7 reflects that, not his role
@@ -139,7 +140,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Kevin Austin Jr. | WR | NO | TB | 8.2 | 4.6 |  |  | 14 | Low |  |
 | Laquon Treadwell | WR | IND | TEN | 7.1 | 4.6 | 17% | 1 | 3 | High |  |
 | Xavier Restrepo | WR | TEN | IND | 6.9 | 4.2 | 14% | 3 | 12 | Med |  |
-| Tre Tucker | WR | LV | DEN | 6.9 | 5.5 | 17% | 1 | 25 | High | 🔥 |
+| Tre Tucker | WR | LV | DEN | 6.9 | 5.5 | 17% | 1 | 25 | High |  |
 | Anthony Gould | WR | IND | TEN | 6.2 | 3.7 | 14% | 2 | 3 | High | 🔥 |
 
 

@@ -1,6 +1,6 @@
 # Week 15 digest — 2026
 
-Generated 2026-12-16 08:59 UTC  
+Generated 2026-12-16 22:08 UTC  
 Stats through: **Week 14** · Baselines: **2026 only**
 
 
@@ -11,10 +11,10 @@ Stats through: **Week 14** · Baselines: **2026 only**
 - 2025 baseline weeks: 18 weeks
 - players in dimension: 967
 - Sleeper players cache: 2026-12-16
-- projections: 887 players (Sleeper, 2026-12-16T08:59:31Z)
-- league rosters: 3 leagues, lineups read 2026-12-16T08:59:21Z
-- ESPN rosters: Average Joes (2026-12-16T08:59:42Z)
-- status rows: 1604 players; 39 with practice reports
+- projections: 887 players (Sleeper, 2026-12-16T22:08:46Z)
+- league rosters: 3 leagues, lineups read 2026-12-16T22:08:38Z
+- ESPN rosters: Average Joes (2026-12-16T22:08:57Z)
+- status rows: 1604 players; 49 with practice reports
 - gameday inactives: 0 on the week 15 list (games not yet started)
 
 ### Data integrity
@@ -58,7 +58,7 @@ Full report: `leagues/gooma-s-family-league/report.md`
 
 **Needs a decision:** Carson Beck (REPEAT_DNP), Quinshon Judkins (QUESTIONABLE), TreVeyon Henderson (IR), Denzel Boston (QUESTIONABLE), Rashid Shaheed (QUESTIONABLE), Jaylin Noel (IR), Ricky Pearsall (IR), Jayden Reed (IR)
 
-**Trending and still free here:** Spencer Rattler (QB, 11.9), Quinn Ewers (QB, 8.3), Josh Williams (RB, 4.1)
+**Trending and still free here:** Spencer Rattler (QB, 11.9), Quinn Ewers (QB, 8.3), Cade Otton (TE, 10.8)
 
 
 Full report: `leagues/we-can-think-of-something-funny/report.md`

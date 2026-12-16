@@ -1,7 +1,7 @@
 # We can think of something funny — 2026 Week 15
 
 dynasty · 31 roster slots  
-Generated 2026-12-16 08:59 UTC · baselines: 2026 only · lineup as of 2026-12-16T08:59:21Z
+Generated 2026-12-16 22:08 UTC · baselines: 2026 only · lineup as of 2026-12-16T22:08:38Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -13,7 +13,8 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 - Carson Beck: depth charts disagree (ESPN 1 vs Sleeper 4) — his listed rank may reflect availability, not role
 - D'Andre Swift: depth charts disagree (ESPN 1 vs Sleeper 4) — his listed rank may reflect availability, not role
 - Quinshon Judkins: depth charts disagree (ESPN 1 vs Sleeper 5) — his listed rank may reflect availability, not role
-- Ricky Pearsall: 18% of the volume ahead of him belongs to players unlikely to play (Mike Evans (questionable, Did Not Participate In Practice); Deebo Samuel (questionable, Limited Participation in Practice); Keenan Allen (healthy); Demarcus Robinson (healthy); Jordan Watkins (healthy); Brandin Cooks (healthy); Jacob Cowing (healthy); De'Zhaun Stribling (ir); Christian Kirk (ir))
+- Rashid Shaheed: 18% of the volume ahead of him belongs to players unlikely to play (Jaxon Smith-Njigba (healthy, Did Not Participate In Practice))
+- Tory Horton: 27% of the volume ahead of him belongs to players unlikely to play (Jaxon Smith-Njigba (healthy, Did Not Participate In Practice); Rashid Shaheed (questionable, Did Not Participate In Practice); Cooper Kupp (healthy))
 - Jayden Reed: IR (Neck) — his depth rank of 7 reflects that, not his role
 - Jaylin Noel: IR (Toe) — his depth rank of 8 reflects that, not his role
 - TreVeyon Henderson: IR (Illness) — his depth rank of 4 reflects that, not his role
@@ -103,14 +104,14 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Devin Neal | RB | WAS | ATL | 13.2 | 8.4 |  |  | 2 | Low |  |
 | Colby Parkinson | TE | LA | DAL | 9.2 | 4.2 | 13% | 2 | 29 | High | 🔥 |
 | Jonnu Smith | TE | GB | MIA | 9.0 | 3.4 | 12% | 1 | 28 | Low | 🔥 |
-| Gunnar Helm | TE | TEN | IND | 9.0 | 4.2 | 14% | 1 | 18 | High | 🔥 |
 | Juwan Johnson | TE | NO | TB | 9.0 | 3.8 | 12% | 1 | 2 | High |  |
+| Gunnar Helm | TE | TEN | IND | 9.0 | 4.2 | 14% | 1 | 18 | High | 🔥 |
 | Cade Otton | TE | TB | NO | 10.8 | 5.2 | 18% | 1 | 7 | High | 🔥 |
 | Albert Okwuegbunam | TE | LV | DEN | 10.0 | 6.0 |  |  | 30 | Low |  |
 | Kevin Austin Jr. | WR | NO | TB | 9.7 | 4.6 |  |  | 14 | Low |  |
 | Laquon Treadwell | WR | IND | TEN | 8.5 | 4.6 | 17% | 1 | 3 | High |  |
-| Chris Godwin Jr. | WR | TB | NO | 8.4 | 4.5 | 15% | 2 | 11 | Low |  |
 | Xavier Restrepo | WR | TEN | IND | 8.4 | 4.2 | 14% | 3 | 12 | Med |  |
+| Chris Godwin Jr. | WR | TB | NO | 8.4 | 4.5 | 15% | 2 | 11 | Low |  |
 | Jahan Dotson | WR | ATL | WAS | 8.2 | 4.3 | 14% | 2 | 9 | High |  |
 | Anthony Gould | WR | IND | TEN | 7.5 | 3.7 | 14% | 2 | 3 | High | 🔥 |
 
@@ -125,6 +126,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Evan Hull | RB | ARI | 26.1 | 3 | 3 (was 3) | 11% | RB3 on depth chart; snap share trending +11%/wk; age 26 |
 | Marlin Klein | TE | HOU | 24.2 | 0 | 2 (was 2) | 35% | TE2 on depth chart; snap share trending +11%/wk; team passes #2; age 24 |
 | Dylan Laube | RB | LV | 27.0 | 2 | 3 (was 3) | 16% | RB3 on depth chart; snap share trending +9%/wk; age 27 |
+| Sione Vaki | RB | DET | 25.4 | 2 | 2 (was 2) | 35% | RB2 on depth chart; snap share trending +8%/wk; age 25 |
 | Chris Brooks | RB | GB | 26.9 | 3 | 2 (was 2) | 39% | RB2 on depth chart; snap share trending +5%/wk; age 27 |
 | Lan Larison | RB | NE | 25.2 | 1 | 3 (was 3) | 6% | RB3 on depth chart; age 25 |
 | Brevyn Spann-Ford | TE | DAL | 27.0 | 2 | 2 (was 2) | 76% | TE2 on depth chart; team passes #4; age 27 |
@@ -133,7 +135,6 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Sam Roush | TE | CHI | 23.3 | 0 | 2 (was 2) | 87% | TE2 on depth chart; team passes #12; age 23 |
 | Mitchell Evans | TE | CAR | 23.6 | 1 | 3 (was 3) | 54% | TE3 on depth chart; team passes #5; age 24 |
 | Thomas Fidone II | TE | NYG | 24.2 | 1 | 2 (was 2) | 26% | TE2 on depth chart; team passes #14; age 24 |
-| Bam Knight | RB | ARI | 25.7 | 4 | 2 (was 2) | 19% | RB2 on depth chart; age 26 |
 
 
 ## Ask me

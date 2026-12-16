@@ -1,7 +1,7 @@
 # Average Joes — 2026 Week 15
 
 redraft · 17 roster slots  
-Generated 2026-12-16 08:59 UTC · baselines: 2026 only · lineup as of 2026-12-16T08:59:42Z
+Generated 2026-12-16 22:08 UTC · baselines: 2026 only · lineup as of 2026-12-16T22:08:57Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -59,21 +59,21 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Mason Rudolph | QB | PIT | BAL | 17.5 | 1.4 |  | 1 | 2 | Med |  |
 | Sam Darnold | QB | SEA | PHI | 17.1 | 3.4 |  | 1 | 3 | Low | 🔥 |
 | Carson Beck | QB | ARI | NYJ | 15.9 | 3.1 |  | 1 | 15 | Med |  |
-| Anthony Richardson | QB | IND | TEN | 15.6 | 6.0 |  | 1 | 1 | Med |  |
+| Kyle McCord | QB | MIA | GB | 15.3 | 2.0 |  | 1 | 12 | Med |  |
 | Dameon Pierce | RB | CHI | BUF | 9.2 | 3.0 |  |  | 26 | Low |  |
 | Jawhar Jordan | RB | HOU | JAX | 7.7 | 10.4 | 32% |  | 32 | Med |  |
 | Phil Mafah | RB | NYG | CLE | 7.2 | 6.0 |  |  | 24 | Low |  |
 | Devin Neal | RB | WAS | ATL | 13.2 | 8.4 |  |  | 2 | Low |  |
 | Samaje Perine | RB | CIN | CAR | 11.9 | 10.8 | 35% | 2 | 4 | Med | 🔥 |
 | Jordan Mason | RB | MIN | DET | 10.9 | 13.5 | 46% | 1 | 3 | High |  |
-| Dalton Kincaid | TE | BUF | CHI | 9.1 | 4.6 | 15% | 1 | 24 | High |  |
 | Tyler Higbee | TE | LA | DAL | 8.2 | 4.5 | 14% | 1 | 29 | High | 🔥 |
 | Darren Waller | TE | CAR | CIN | 7.9 | 3.9 | 12% | 2 | 14 | Med |  |
 | Jonnu Smith | TE | GB | MIA | 7.8 | 3.4 | 12% | 1 | 28 | Low | 🔥 |
 | Albert Okwuegbunam | TE | LV | DEN | 7.8 | 6.0 |  |  | 30 | Low |  |
-| Juwan Johnson | TE | NO | TB | 7.6 | 3.8 | 12% | 1 | 2 | High |  |
+| Colby Parkinson | TE | LA | DAL | 7.6 | 4.2 | 13% | 2 | 29 | High | 🔥 |
+| Isaiah Likely | TE | NYG | CLE | 13.0 | 7.1 | 26% | 1 | 17 | High |  |
 | Kevin Austin Jr. | WR | NO | TB | 9.7 | 4.6 |  |  | 14 | Low |  |
-| Konata Mumpfield | WR | LA | DAL | 8.7 | 4.2 | 13% | 1 | 2 | High |  |
+| Konata Mumpfield | WR | LA | DAL | 8.7 | 4.2 | 13% | 1 | 2 | High | 🔥 |
 | Laquon Treadwell | WR | IND | TEN | 8.5 | 4.6 | 17% | 1 | 3 | High |  |
 | Omar Cooper Jr. | WR | NYJ | ARI | 10.2 | 4.4 | 14% | 3 | 16 | Med | 🔥 |
 | Harrison Wallace III | WR | ARI | NYJ | 10.1 | 5.7 | 19% | 1 | 21 | High |  |

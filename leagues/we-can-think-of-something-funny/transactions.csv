@@ -343,3 +343,5 @@ season,week,type,action,sleeper_id,name,rosters
 2026,14,free_agent,drop,9506,Sean Tucker,8
 2026,14,free_agent,add,SEA,,2
 2026,14,free_agent,drop,JAX,,2
+2026,15,free_agent,add,12787,Josh Williams,2
+2026,15,free_agent,drop,11729,Sione Vaki,2
