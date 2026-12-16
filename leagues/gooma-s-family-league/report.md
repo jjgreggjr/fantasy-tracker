@@ -1,7 +1,7 @@
 # Gooma's Family League — 2026 Week 15
 
 redraft · 20 roster slots  
-Generated 2026-12-16 08:47 UTC · baselines: 2026 only · lineup as of 2026-12-16T08:48:26Z
+Generated 2026-12-16 08:59 UTC · baselines: 2026 only · lineup as of 2026-12-16T08:59:21Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -116,7 +116,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Evan Hull | RB | ARI | 26.1 | 3 | 3 (was 3) | 11% | RB3 on depth chart; snap share trending +11%/wk; age 26 |
 | Marlin Klein | TE | HOU | 24.2 | 0 | 2 (was 2) | 35% | TE2 on depth chart; snap share trending +11%/wk; team passes #2; age 24 |
 | Dylan Laube | RB | LV | 27.0 | 2 | 3 (was 3) | 16% | RB3 on depth chart; snap share trending +9%/wk; age 27 |
-| Chris Brooks | RB | GB | 26.9 | 3 | 2 (was 3) | 39% | RB2 on depth chart; up from 3; snap share trending +5%/wk; age 27 |
+| Chris Brooks | RB | GB | 26.9 | 3 | 2 (was 2) | 39% | RB2 on depth chart; snap share trending +5%/wk; age 27 |
 | Marvin Harrison Jr. | WR | HOU | 24.3 | 2 | 3 (was 3) | 66% | WR3 on depth chart; team passes #2; age 24 |
 | Lan Larison | RB | NE | 25.2 | 1 | 3 (was 3) | 6% | RB3 on depth chart; age 25 |
 | Kaelon Black | RB | SF | 25.2 | 0 | 2 (was 2) | 20% | RB2 on depth chart; age 25 |
@@ -125,7 +125,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Nicholas Singleton | RB | TEN | 22.9 | 0 | 2 (was 2) | 6% | RB2 on depth chart; age 23 |
 | Jake Briningstool | TE | KC | 24.0 | 1 | 3 (was 3) | 15% | TE3 on depth chart; team passes #10; age 24 |
 | Mitchell Evans | TE | CAR | 23.6 | 1 | 3 (was 3) | 54% | TE3 on depth chart; team passes #5; age 24 |
-| Thomas Fidone II | TE | NYG | 24.2 | 1 | 2 (was 3) | 26% | TE2 on depth chart; up from 3; team passes #14; age 24 |
+| Thomas Fidone II | TE | NYG | 24.2 | 1 | 2 (was 2) | 26% | TE2 on depth chart; team passes #14; age 24 |
 | Kimani Vidal | RB | LAC | 25.3 | 2 | 3 (was 3) | 33% | RB3 on depth chart; age 25 |
 
 

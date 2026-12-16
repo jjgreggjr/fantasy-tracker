@@ -1,7 +1,7 @@
 # Average Joes — 2026 Week 15
 
 redraft · 17 roster slots  
-Generated 2026-12-16 08:47 UTC · baselines: 2026 only · lineup as of 2026-12-16T08:48:50Z
+Generated 2026-12-16 08:59 UTC · baselines: 2026 only · lineup as of 2026-12-16T08:59:42Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -92,7 +92,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Marlin Klein | TE | HOU | 24.2 | 0 | 2 (was 2) | 35% | TE2 on depth chart; snap share trending +11%/wk; team passes #2; age 24 |
 | Jonathon Brooks | RB | CAR | 23.4 | 2 | 2 (was 2) | 21% | RB2 on depth chart; snap share trending +10%/wk; age 23 |
 | Dylan Laube | RB | LV | 27.0 | 2 | 3 (was 3) | 16% | RB3 on depth chart; snap share trending +9%/wk; age 27 |
-| Chris Brooks | RB | GB | 26.9 | 3 | 2 (was 3) | 39% | RB2 on depth chart; up from 3; snap share trending +5%/wk; age 27 |
+| Chris Brooks | RB | GB | 26.9 | 3 | 2 (was 2) | 39% | RB2 on depth chart; snap share trending +5%/wk; age 27 |
 | Marvin Harrison Jr. | WR | HOU | 24.3 | 2 | 3 (was 3) | 66% | WR3 on depth chart; team passes #2; age 24 |
 | Lan Larison | RB | NE | 25.2 | 1 | 3 (was 3) | 6% | RB3 on depth chart; age 25 |
 | Kaelon Black | RB | SF | 25.2 | 0 | 2 (was 2) | 20% | RB2 on depth chart; age 25 |
