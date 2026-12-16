@@ -321,6 +321,20 @@ season,week,type,action,sleeper_id,name,rosters
 2026,13,free_agent,drop,HOU,,6
 2026,13,free_agent,add,8135,Treylon Burks,2
 2026,13,free_agent,drop,13670,Harrison Wallace III,2
+2026,14,waiver,add,11588,Jawhar Jordan,4
+2026,14,waiver,drop,4037,Chris Godwin Jr.,4
+2026,14,waiver,add,12472,Raheim Sanders,1
+2026,14,waiver,drop,10219,Chris Rodriguez Jr.,1
+2026,14,waiver,add,9506,Sean Tucker,1
+2026,14,waiver,drop,5849,Kyler Murray,1
+2026,14,waiver,add,13297,Reggie Virgil,2
+2026,14,waiver,drop,11539,,2
+2026,14,waiver,add,GB,,4
+2026,14,waiver,drop,DEN,,4
+2026,14,waiver,add,9754,Quentin Johnston,6
+2026,14,waiver,drop,4993,Mike Gesicki,6
+2026,14,waiver,add,KC,,6
+2026,14,waiver,drop,CHI,,6
 2026,14,free_agent,add,8205,Isiah Pacheco,1
 2026,14,free_agent,drop,12491,Corey Kiner,1
 2026,14,free_agent,add,13670,Harrison Wallace III,4

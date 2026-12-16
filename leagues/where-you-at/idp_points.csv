@@ -18828,6 +18828,7 @@ season,week,gsis_id,name,position,pts
 2026,13,00-0041569,Gabe Jacas,LB,1.5
 2026,14,00-0026190,Calais Campbell,DL,8.0
 2026,14,00-0027962,Cameron Jordan,LB,0.5
+2026,14,00-0027969,Cameron Heyward,DL,10.5
 2026,14,00-0029255,Bobby Wagner,LB,5.5
 2026,14,00-0029597,Justin Tucker,K,9.0
 2026,14,00-0029606,Harrison Smith,DB,3.0
@@ -18836,6 +18837,7 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0030294,Tony Jefferson,DB,8.0
 2026,14,00-0031040,Khalil Mack,LB,24.5
 2026,14,00-0031054,DaQuan Jones,DL,0.5
+2026,14,00-0031136,Chris Boswell,K,11.0
 2026,14,00-0031203,Cairo Santos,K,13.0
 2026,14,00-0031270,Shelby Harris,DL,1.0
 2026,14,00-0031360,Kyle Van Noy,LB,5.5
@@ -18850,6 +18852,7 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0031957,Rakeem Nunez-Roches,DL,0.5
 2026,14,00-0032052,Dante Fowler Jr.,LB,11.5
 2026,14,00-0032103,Denzel Perryman,LB,2.5
+2026,14,00-0032164,Arik Armstead,DL,2.0
 2026,14,00-0032378,DeForest Buckner,DL,3.5
 2026,14,00-0032399,Miles Killebrew,DB,1.5
 2026,14,00-0032424,DJ Reader,DL,3.5
@@ -18858,6 +18861,7 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0032762,Chris Jones,DL,4.0
 2026,14,00-0032889,A'Shawn Robinson,DL,3.5
 2026,14,00-0033051,David Onyemata,DL,0.5
+2026,14,00-0033055,Jalen Ramsey,DB,5.5
 2026,14,00-0033131,Maliek Collins,DL,1.0
 2026,14,00-0033132,Kevin Byard,DB,11.0
 2026,14,00-0033281,Marlon Humphrey,DB,4.5
@@ -18870,8 +18874,11 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0033546,Dalvin Tomlinson,DL,0.5
 2026,14,00-0033548,Chidobe Awuzie,DB,1.0
 2026,14,00-0033787,Jake Elliott,K,0.0
+2026,14,00-0033860,Davon Godchaux,DL,3.0
 2026,14,00-0033870,Solomon Thomas,DL,0.5
+2026,14,00-0033886,T.J. Watt,LB,5.0
 2026,14,00-0033914,Alex Anzalone,LB,8.0
+2026,14,00-0033928,Jourdan Lewis,DB,3.0
 2026,14,00-0033945,Samson Ebukam,DL,2.0
 2026,14,00-0033947,Deatrich Wise,DL,2.0
 2026,14,00-0033952,Grover Stewart,DL,1.5
@@ -18890,10 +18897,13 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0034384,D.J. Reed,DB,2.5
 2026,14,00-0034391,Siran Neal,DB,1.0
 2026,14,00-0034397,Tim Settle,DL,4.0
+2026,14,00-0034413,Foyesade Oluokun,LB,5.5
 2026,14,00-0034431,Zaire Franklin,LB,5.0
 2026,14,00-0034465,Jeremy Reaves,DB,8.5
+2026,14,00-0034473,Dennis Gardeck,LB,4.5
 2026,14,00-0034485,Jonathan Owens,DB,1.5
 2026,14,00-0034573,Charvarius Ward,DB,4.0
+2026,14,00-0034675,Jessie Bates,DB,5.0
 2026,14,00-0034720,Robert Spillane,LB,9.0
 2026,14,00-0034773,Vita Vea,DL,0.5
 2026,14,00-0034778,Carlton Davis III,DB,4.0
@@ -18918,12 +18928,14 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0035202,Del'Shawn Phillips,LB,15.5
 2026,14,00-0035230,Ed Oliver,DL,2.0
 2026,14,00-0035236,Byron Murphy,DB,4.0
+2026,14,00-0035240,Jahlani Tavai,LB,1.5
 2026,14,00-0035248,Zach Allen,DL,6.0
 2026,14,00-0035262,Drue Tranquill,LB,7.5
 2026,14,00-0035269,Matt Gay,K,12.0
 2026,14,00-0035276,Blake Cashman,LB,15.0
 2026,14,00-0035277,Michael Jackson,DB,12.0
 2026,14,00-0035278,Byron Cowart,DL,0.5
+2026,14,00-0035286,Cole Holcomb,LB,0.5
 2026,14,00-0035316,Kaden Elliss,LB,13.0
 2026,14,00-0035352,Tyrel Dodson,LB,4.5
 2026,14,00-0035357,Cam Lewis,DB,1.0
@@ -18936,6 +18948,7 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0035525,Devin Bush,LB,1.5
 2026,14,00-0035632,Amani Hooker,DB,5.5
 2026,14,00-0035637,Rock Ya-Sin,DB,5.0
+2026,14,00-0035642,Josh Hines-Allen,DL,11.5
 2026,14,00-0035643,Jeffery Simmons,DL,6.0
 2026,14,00-0035647,Montez Sweat,DL,1.0
 2026,14,00-0035672,Cody Barton,LB,4.5
@@ -18943,6 +18956,7 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0035680,Quincy Williams,LB,1.0
 2026,14,00-0035683,Dexter Lawrence,DL,14.0
 2026,14,00-0035687,Bobby Okereke,LB,3.5
+2026,14,00-0035699,Jamel Dean,DB,10.0
 2026,14,00-0035707,Devin White,LB,7.0
 2026,14,00-0035717,Nick Bosa,DL,11.5
 2026,14,00-0035763,Malcolm Roach,DL,1.5
@@ -18974,6 +18988,8 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0036302,Jaylinn Hawkins,DB,5.5
 2026,14,00-0036306,Daniel Thomas,DB,0.5
 2026,14,00-0036321,Chase Young,DL,1.0
+2026,14,00-0036323,Patrick Queen,LB,10.5
+2026,14,00-0036333,Alex Highsmith,LB,10.5
 2026,14,00-0036335,DJ Wonnum,DL,16.5
 2026,14,00-0036337,James Lynch,DL,2.5
 2026,14,00-0036338,Troy Dye,LB,4.5
@@ -19039,11 +19055,13 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0036998,Jevon Holland,DB,3.5
 2026,14,00-0037003,Chazz Surratt,LB,1.0
 2026,14,00-0037034,Dee Alford,DB,2.0
+2026,14,00-0037073,Jordan Davis,DL,2.0
 2026,14,00-0037074,Quay Walker,LB,6.5
 2026,14,00-0037075,Devonte Wyatt,DL,1.5
 2026,14,00-0037082,Dominique Robinson,DL,1.0
 2026,14,00-0037083,Kingsley Enagbare,LB,14.0
 2026,14,00-0037096,Elijah Hicks,DB,5.0
+2026,14,00-0037106,Jaylon Jones,DB,0.5
 2026,14,00-0037130,Reed Blankenship,DB,10.0
 2026,14,00-0037137,Josh Jobe,DB,3.0
 2026,14,00-0037155,Tony Adams,DB,4.5
@@ -19053,6 +19071,7 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0037193,Bryan Cook,DB,11.0
 2026,14,00-0037205,Brenden Schooler,DB,1.0
 2026,14,00-0037224,Cameron Dicker,K,5.0
+2026,14,00-0037235,Travon Walker,DL,22.5
 2026,14,00-0037237,Derek Stingley Jr.,DB,6.5
 2026,14,00-0037244,Devin Lloyd,LB,2.5
 2026,14,00-0037246,Jalen Pitre,DB,7.0
@@ -19062,11 +19081,13 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0037259,Micah McFadden,LB,14.5
 2026,14,00-0037268,Zyon McCollum,DB,5.5
 2026,14,00-0037271,D'Marco Jackson,LB,3.0
+2026,14,00-0037274,Esezi Otomewo,DL,2.0
 2026,14,00-0037283,John Ridgeway,DL,1.5
 2026,14,00-0037288,Christian Benford,DB,2.0
 2026,14,00-0037294,Jordan Jackson,DL,0.5
 2026,14,00-0037301,Theo Jackson,DB,1.0
 2026,14,00-0037312,Chance Campbell,LB,0.5
+2026,14,00-0037313,Montaric Brown,DB,6.5
 2026,14,00-0037323,Rodney Thomas,DB,8.5
 2026,14,00-0037384,Ja'Quan McMillian,DB,9.0
 2026,14,00-0037493,Mike Brown,DB,0.5
@@ -19097,6 +19118,7 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0038125,Roger McCreary,DB,4.0
 2026,14,00-0038127,Logan Hall,DL,2.0
 2026,14,00-0038133,Boye Mafe,DL,17.5
+2026,14,00-0038135,Jaquan Brisker,DB,4.5
 2026,14,00-0038381,Kyu Blu Kelly,DB,1.0
 2026,14,00-0038386,Jalen Carter,DL,22.0
 2026,14,00-0038387,Colby Wooden,DL,1.5
@@ -19117,12 +19139,15 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0038560,Jordan Battle,DB,10.5
 2026,14,00-0038562,Jake Moody,K,-2.0
 2026,14,00-0038568,Clark Phillips III,DB,0.5
+2026,14,00-0038570,Ventrell Miller,LB,1.5
 2026,14,00-0038574,Isaiah McGuire,DL,4.0
+2026,14,00-0038577,Nick Herbig,LB,3.0
 2026,14,00-0038578,Jay Ward,DB,1.0
 2026,14,00-0038580,Yasir Abdullah,LB,0.5
 2026,14,00-0038587,Jammie Robinson,DB,3.0
 2026,14,00-0038588,Jordan Howden,DB,13.0
 2026,14,00-0038591,Mike Morris,DL,5.0
+2026,14,00-0038596,Antonio Johnson,DB,3.0
 2026,14,00-0038599,Henry To'oTo'o,LB,11.0
 2026,14,00-0038605,JL Skinner,DB,1.5
 2026,14,00-0038628,DeMarcco Hellams,DB,4.5
@@ -19152,6 +19177,7 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0039068,Yaya Diaby,LB,4.5
 2026,14,00-0039070,Gervon Dexter Sr.,DL,5.0
 2026,14,00-0039108,Will Anderson Jr.,DL,2.0
+2026,14,00-0039110,Keeanu Benton,DL,1.5
 2026,14,00-0039111,Tuli Tuipulotu,LB,11.5
 2026,14,00-0039112,Lukas Van Ness,LB,4.5
 2026,14,00-0039137,Byron Young,LB,3.0
@@ -19188,6 +19214,7 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0039388,Jaylan Ford,LB,2.5
 2026,14,00-0039401,Khristian Boyd,DL,1.0
 2026,14,00-0039404,Will Reichard,K,6.0
+2026,14,00-0039409,Cam Little,K,9.0
 2026,14,00-0039417,Myles Harden,DB,5.0
 2026,14,00-0039421,Levi Drake Rodriguez,DL,3.0
 2026,14,00-0039423,Jonah Laulu,DL,2.5
@@ -19196,7 +19223,9 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0039622,Isaiah Stalbird,LB,1.0
 2026,14,00-0039632,PJ Jules,DB,1.5
 2026,14,00-0039725,Jayden Price,DB,0.0
+2026,14,00-0039733,Ruke Orhorhoro,DL,2.0
 2026,14,00-0039734,Braden Fiske,DL,5.0
+2026,14,00-0039741,Payton Wilson,LB,5.0
 2026,14,00-0039743,Jordan Jefferson,DL,1.5
 2026,14,00-0039749,Tyler Davis,DL,2.0
 2026,14,00-0039750,Joshua Karty,K,0.0
@@ -19249,6 +19278,7 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0040141,Kevin Winston Jr.,DB,3.5
 2026,14,00-0040143,Jacob Parrish,DB,3.0
 2026,14,00-0040144,Jamaree Caldwell,DL,5.0
+2026,14,00-0040145,Caleb Ransaw,DB,1.0
 2026,14,00-0040148,Xavier Watts,DB,5.5
 2026,14,00-0040149,Jaylin Smith,DB,1.0
 2026,14,00-0040152,Upton Stout,DB,14.0
@@ -19265,12 +19295,15 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0040178,Jason Marshall Jr.,DB,2.5
 2026,14,00-0040182,Dante Trader Jr.,DB,1.5
 2026,14,00-0040185,Marques Sigle,DB,12.5
+2026,14,00-0040188,Yahya Black,DL,2.0
 2026,14,00-0040192,Jordan Hancock,DB,7.0
 2026,14,00-0040200,Andy Borregales,K,12.0
 2026,14,00-0040201,Marcus Harris,DB,2.5
 2026,14,00-0040204,Jaylen Reed,DB,9.0
+2026,14,00-0040213,Rayuan Lane III,DB,1.0
 2026,14,00-0040221,R.J. Mickens,DB,3.5
 2026,14,00-0040228,Cody Lindenberg,LB,1.0
+2026,14,00-0040231,Carson Bruener,LB,0.5
 2026,14,00-0040235,Hunter Wohler,DB,1.0
 2026,14,00-0040255,Adin Huntington,DL,2.0
 2026,14,00-0040261,Easton Mascarenas-Arnold,LB,17.5
@@ -19278,6 +19311,9 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0040279,Ryan Fitzgerald,K,11.0
 2026,14,00-0040289,Bam Martin-Scott,LB,1.0
 2026,14,00-0040293,Michael Reid,DB,0.5
+2026,14,00-0040326,Branson Combs,LB,2.5
+2026,14,00-0040341,Doneiko Slaughter,DB,1.0
+2026,14,00-0040342,Danny Striggow,DL,2.0
 2026,14,00-0040347,Johnathan Edwards,DB,1.0
 2026,14,00-0040434,Trace Ford,LB,0.5
 2026,14,00-0040449,Karene Reid,LB,2.5
@@ -19309,6 +19345,7 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0040709,Maxwell Hairston,DB,2.0
 2026,14,00-0040710,Deone Walker,DL,5.0
 2026,14,00-0040716,Craig Woodson,DB,10.0
+2026,14,00-0040718,Travis Hunter,DB,13.0
 2026,14,00-0040720,Jahdae Barron,DB,1.0
 2026,14,00-0040722,Mike Green,LB,9.0
 2026,14,00-0040723,Jack Kiser,LB,0.5
@@ -19337,6 +19374,7 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0041043,A.J. Haulcy,DB,9.5
 2026,14,00-0041046,Domonique Orange,DL,1.5
 2026,14,00-0041057,Keionte Scott,DB,1.0
+2026,14,00-0041059,Wesley Williams,DL,2.0
 2026,14,00-0041060,Malik Muhammad,DB,11.0
 2026,14,00-0041063,Will Lee III,DB,5.5
 2026,14,00-0041064,Genesis Smith,DB,5.0
@@ -19358,9 +19396,12 @@ season,week,gsis_id,name,position,pts
 2026,14,00-0041182,Drew Stevens,K,11.0
 2026,14,00-0041188,Malcolm DeWalt IV,DB,1.0
 2026,14,00-0041227,Tahj Chambers,LB,1.0
+2026,14,00-0041261,Kevin Jobity Jr.,DL,1.5
 2026,14,00-0041354,Jacob Thomas,DB,9.0
 2026,14,00-0041382,Avery Smith,DB,5.0
 2026,14,00-0041391,Davison Igbinosun,DB,3.0
+2026,14,00-0041393,Daylen Everette,DB,5.5
+2026,14,00-0041401,Robert Spears-Jennings,DB,1.5
 2026,14,00-0041410,Jaden Keller,LB,0.5
 2026,14,00-0041440,Kayden McDonald,DL,2.0
 2026,14,00-0041441,Derrick Moore,DL,8.0
