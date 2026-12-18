@@ -164,8 +164,8 @@ season,week,gsis_id,name,position,pts
 2025,1,00-0039807,Max Melton,DB,5.0
 2025,1,00-0038565,Mekhi Blackmon,DB,2.5
 2025,1,00-0036501,Michael Carter II,DB,6.5
+2025,1,00-0035277,Michael Jackson,DB,7.0
 2025,1,00-0034843,Mike Hughes,DB,2.0
-2025,1,00-0035277,Mike Jackson,DB,7.0
 2025,1,00-0039898,Mike Sainristil,DB,1.5
 2025,1,00-0032399,Miles Killebrew,DB,1.0
 2025,1,00-0034789,Minkah Fitzpatrick,DB,7.5
@@ -292,7 +292,7 @@ season,week,gsis_id,name,position,pts
 2025,1,00-0033073,Emmanuel Ogbah,DL,0.5
 2025,1,00-0037269,Eric Johnson,DL,1.0
 2025,1,00-0038106,Eyioma Uwazurike,DL,1.5
-2025,1,00-0034275,Foley Fatukasi,DL,9.5
+2025,1,00-0034275,Folorunso Fatukasi,DL,9.5
 2025,1,00-0037192,George Karlaftis,DL,10.5
 2025,1,00-0039070,Gervon Dexter Sr.,DL,9.5
 2025,1,00-0031583,Grady Jarrett,DL,2.0
@@ -802,10 +802,10 @@ season,week,gsis_id,name,position,pts
 2025,2,00-0039807,Max Melton,DB,2.0
 2025,2,00-0038565,Mekhi Blackmon,DB,4.5
 2025,2,00-0036501,Michael Carter II,DB,2.0
+2025,2,00-0035277,Michael Jackson,DB,2.0
 2025,2,00-0037493,Mike Brown,DB,1.0
 2025,2,00-0034639,Mike Ford,DB,4.5
 2025,2,00-0034843,Mike Hughes,DB,2.0
-2025,2,00-0035277,Mike Jackson,DB,2.0
 2025,2,00-0039898,Mike Sainristil,DB,5.5
 2025,2,00-0032399,Miles Killebrew,DB,2.0
 2025,2,00-0034789,Minkah Fitzpatrick,DB,6.0
@@ -943,7 +943,7 @@ season,week,gsis_id,name,position,pts
 2025,2,00-0037051,Elijah Garcia,DL,8.0
 2025,2,00-0040183,Elijah Roberts,DL,3.5
 2025,2,00-0038106,Eyioma Uwazurike,DL,1.5
-2025,2,00-0034275,Foley Fatukasi,DL,3.0
+2025,2,00-0034275,Folorunso Fatukasi,DL,3.0
 2025,2,00-0037192,George Karlaftis,DL,2.0
 2025,2,00-0039070,Gervon Dexter Sr.,DL,4.0
 2025,2,00-0031583,Grady Jarrett,DL,2.5
@@ -1461,8 +1461,8 @@ season,week,gsis_id,name,position,pts
 2025,3,00-0039807,Max Melton,DB,2.5
 2025,3,00-0038565,Mekhi Blackmon,DB,4.5
 2025,3,00-0036501,Michael Carter II,DB,3.5
+2025,3,00-0035277,Michael Jackson,DB,12.5
 2025,3,00-0034843,Mike Hughes,DB,2.0
-2025,3,00-0035277,Mike Jackson,DB,12.5
 2025,3,00-0039898,Mike Sainristil,DB,4.0
 2025,3,00-0032399,Miles Killebrew,DB,0.5
 2025,3,00-0034789,Minkah Fitzpatrick,DB,4.5
@@ -1603,7 +1603,7 @@ season,week,gsis_id,name,position,pts
 2025,3,00-0040183,Elijah Roberts,DL,2.0
 2025,3,00-0037269,Eric Johnson,DL,3.0
 2025,3,00-0038106,Eyioma Uwazurike,DL,3.0
-2025,3,00-0034275,Foley Fatukasi,DL,3.5
+2025,3,00-0034275,Folorunso Fatukasi,DL,3.5
 2025,3,00-0037192,George Karlaftis,DL,24.0
 2025,3,00-0039070,Gervon Dexter Sr.,DL,1.5
 2025,3,00-0031583,Grady Jarrett,DL,1.0
@@ -2107,10 +2107,10 @@ season,week,gsis_id,name,position,pts
 2025,4,00-0039807,Max Melton,DB,4.5
 2025,4,00-0038565,Mekhi Blackmon,DB,9.0
 2025,4,00-0036501,Michael Carter II,DB,1.0
+2025,4,00-0035277,Michael Jackson,DB,4.5
 2025,4,00-0034639,Mike Ford,DB,1.5
 2025,4,00-0032521,Mike Hilton,DB,8.5
 2025,4,00-0034843,Mike Hughes,DB,5.0
-2025,4,00-0035277,Mike Jackson,DB,4.5
 2025,4,00-0039898,Mike Sainristil,DB,12.0
 2025,4,00-0034789,Minkah Fitzpatrick,DB,5.0
 2025,4,00-0037313,Montaric Brown,DB,1.0
@@ -2246,7 +2246,7 @@ season,week,gsis_id,name,position,pts
 2025,4,00-0040624,Elijah Williams,DL,3.5
 2025,4,00-0033073,Emmanuel Ogbah,DL,1.5
 2025,4,00-0038106,Eyioma Uwazurike,DL,1.0
-2025,4,00-0034275,Foley Fatukasi,DL,0.5
+2025,4,00-0034275,Folorunso Fatukasi,DL,0.5
 2025,4,00-0037192,George Karlaftis,DL,12.0
 2025,4,00-0039070,Gervon Dexter Sr.,DL,0.5
 2025,4,00-0035667,Greg Gaines,DL,1.0
@@ -2327,7 +2327,6 @@ season,week,gsis_id,name,position,pts
 2025,4,00-0036942,Osa Odighizuwa,DL,8.5
 2025,4,00-0038795,PJ Mustipher,DL,2.5
 2025,4,00-0033595,Pat O'Connor,DL,1.5
-2025,4,00-0036922,Patrick Johnson,DL,0.0
 2025,4,00-0034234,Poona Ford,DL,1.0
 2025,4,00-0035718,Quinnen Williams,DL,9.5
 2025,4,00-0036568,Roy Lopez,DL,2.5
@@ -2549,6 +2548,7 @@ season,week,gsis_id,name,position,pts
 2025,4,00-0039774,Omar Speights,LB,5.0
 2025,4,00-0034754,Oren Burks,LB,0.5
 2025,4,00-0038600,Owen Pappoe,LB,0.5
+2025,4,00-0036922,Patrick Johnson,LB,0.0
 2025,4,00-0036323,Patrick Queen,LB,20.5
 2025,4,00-0039741,Payton Wilson,LB,15.5
 2025,4,00-0036927,Pete Werner,LB,3.0
@@ -2727,8 +2727,8 @@ season,week,gsis_id,name,position,pts
 2025,5,00-0040185,Marques Sigle,DB,11.0
 2025,5,00-0033874,Marshon Lattimore,DB,3.0
 2025,5,00-0038565,Mekhi Blackmon,DB,11.5
+2025,5,00-0035277,Michael Jackson,DB,3.5
 2025,5,00-0032521,Mike Hilton,DB,2.0
-2025,5,00-0035277,Mike Jackson,DB,3.5
 2025,5,00-0039898,Mike Sainristil,DB,16.0
 2025,5,00-0034789,Minkah Fitzpatrick,DB,14.5
 2025,5,00-0037313,Montaric Brown,DB,4.0
@@ -3299,9 +3299,9 @@ season,week,gsis_id,name,position,pts
 2025,6,00-0033874,Marshon Lattimore,DB,1.0
 2025,6,00-0039807,Max Melton,DB,4.0
 2025,6,00-0038565,Mekhi Blackmon,DB,12.5
+2025,6,00-0035277,Michael Jackson,DB,6.0
 2025,6,00-0034639,Mike Ford,DB,0.5
 2025,6,00-0034843,Mike Hughes,DB,5.5
-2025,6,00-0035277,Mike Jackson,DB,6.0
 2025,6,00-0039898,Mike Sainristil,DB,2.5
 2025,6,00-0032399,Miles Killebrew,DB,0.5
 2025,6,00-0034789,Minkah Fitzpatrick,DB,7.0
@@ -3510,7 +3510,6 @@ season,week,gsis_id,name,position,pts
 2025,6,00-0037270,Otito Ogbonnia,DL,1.0
 2025,6,00-0038795,PJ Mustipher,DL,1.5
 2025,6,00-0033595,Pat O'Connor,DL,1.0
-2025,6,00-0036922,Patrick Johnson,DL,8.5
 2025,6,00-0034234,Poona Ford,DL,4.0
 2025,6,00-0031935,Preston Smith,DL,1.0
 2025,6,00-0035718,Quinnen Williams,DL,5.5
@@ -3717,6 +3716,7 @@ season,week,gsis_id,name,position,pts
 2025,6,00-0036940,Odafe Oweh,LB,9.5
 2025,6,00-0034754,Oren Burks,LB,1.0
 2025,6,00-0038600,Owen Pappoe,LB,0.0
+2025,6,00-0036922,Patrick Johnson,LB,8.5
 2025,6,00-0037007,Patrick Jones II,LB,2.0
 2025,6,00-0036323,Patrick Queen,LB,6.0
 2025,6,00-0039741,Payton Wilson,LB,7.5
@@ -3915,8 +3915,8 @@ season,week,gsis_id,name,position,pts
 2025,7,00-0033874,Marshon Lattimore,DB,4.5
 2025,7,00-0039807,Max Melton,DB,6.0
 2025,7,00-0038565,Mekhi Blackmon,DB,6.5
+2025,7,00-0035277,Michael Jackson,DB,6.5
 2025,7,00-0034843,Mike Hughes,DB,5.0
-2025,7,00-0035277,Mike Jackson,DB,6.5
 2025,7,00-0039898,Mike Sainristil,DB,4.5
 2025,7,00-0034789,Minkah Fitzpatrick,DB,3.5
 2025,7,00-0037313,Montaric Brown,DB,4.0
@@ -4118,7 +4118,6 @@ season,week,gsis_id,name,position,pts
 2025,7,00-0036942,Osa Odighizuwa,DL,0.5
 2025,7,00-0038795,PJ Mustipher,DL,1.0
 2025,7,00-0033595,Pat O'Connor,DL,1.0
-2025,7,00-0036922,Patrick Johnson,DL,3.5
 2025,7,00-0031935,Preston Smith,DL,1.5
 2025,7,00-0035718,Quinnen Williams,DL,8.0
 2025,7,00-0031957,Rakeem Nunez-Roches,DL,1.0
@@ -4326,6 +4325,7 @@ season,week,gsis_id,name,position,pts
 2025,7,00-0039774,Omar Speights,LB,1.5
 2025,7,00-0034754,Oren Burks,LB,3.5
 2025,7,00-0038600,Owen Pappoe,LB,1.0
+2025,7,00-0036922,Patrick Johnson,LB,3.5
 2025,7,00-0036323,Patrick Queen,LB,2.5
 2025,7,00-0039741,Payton Wilson,LB,4.5
 2025,7,00-0036927,Pete Werner,LB,1.0
@@ -4505,9 +4505,9 @@ season,week,gsis_id,name,position,pts
 2025,8,00-0040709,Maxwell Hairston,DB,1.0
 2025,8,00-0038565,Mekhi Blackmon,DB,6.0
 2025,8,00-0036501,Michael Carter II,DB,0.5
+2025,8,00-0035277,Michael Jackson,DB,3.0
 2025,8,00-0034639,Mike Ford,DB,2.0
 2025,8,00-0034843,Mike Hughes,DB,6.0
-2025,8,00-0035277,Mike Jackson,DB,3.0
 2025,8,00-0039898,Mike Sainristil,DB,3.5
 2025,8,00-0034789,Minkah Fitzpatrick,DB,3.0
 2025,8,00-0039417,Myles Harden,DB,1.5
@@ -5043,9 +5043,9 @@ season,week,gsis_id,name,position,pts
 2025,9,00-0039807,Max Melton,DB,3.5
 2025,9,00-0040709,Maxwell Hairston,DB,7.0
 2025,9,00-0038565,Mekhi Blackmon,DB,4.5
+2025,9,00-0035277,Michael Jackson,DB,5.0
 2025,9,00-0034639,Mike Ford,DB,2.0
 2025,9,00-0034843,Mike Hughes,DB,4.0
-2025,9,00-0035277,Mike Jackson,DB,5.0
 2025,9,00-0039898,Mike Sainristil,DB,8.5
 2025,9,00-0034789,Minkah Fitzpatrick,DB,4.0
 2025,9,00-0037313,Montaric Brown,DB,11.5
@@ -5607,8 +5607,8 @@ season,week,gsis_id,name,position,pts
 2025,10,00-0040709,Maxwell Hairston,DB,8.0
 2025,10,00-0038565,Mekhi Blackmon,DB,3.5
 2025,10,00-0033697,Michael Davis,DB,0.5
+2025,10,00-0035277,Michael Jackson,DB,2.0
 2025,10,00-0034639,Mike Ford,DB,1.0
-2025,10,00-0035277,Mike Jackson,DB,2.0
 2025,10,00-0039898,Mike Sainristil,DB,5.5
 2025,10,00-0034789,Minkah Fitzpatrick,DB,9.0
 2025,10,00-0037313,Montaric Brown,DB,4.0
@@ -5787,7 +5787,6 @@ season,week,gsis_id,name,position,pts
 2025,10,00-0034760,Nathan Shepherd,DL,11.0
 2025,10,00-0036366,Neville Gallimore,DL,0.5
 2025,10,00-0038795,PJ Mustipher,DL,1.0
-2025,10,00-0036922,Patrick Johnson,DL,1.5
 2025,10,00-0034234,Poona Ford,DL,2.5
 2025,10,00-0031935,Preston Smith,DL,2.5
 2025,10,00-0035000,Quinton Bell,DL,0.5
@@ -5977,6 +5976,7 @@ season,week,gsis_id,name,position,pts
 2025,10,00-0039013,Nolan Smith,LB,8.0
 2025,10,00-0036940,Odafe Oweh,LB,0.5
 2025,10,00-0039774,Omar Speights,LB,7.5
+2025,10,00-0036922,Patrick Johnson,LB,1.5
 2025,10,00-0038764,Patrick O'Connell,LB,2.5
 2025,10,00-0036323,Patrick Queen,LB,7.0
 2025,10,00-0039741,Payton Wilson,LB,5.5
@@ -6188,7 +6188,7 @@ season,week,gsis_id,name,position,pts
 2025,11,00-0040185,Marques Sigle,DB,1.0
 2025,11,00-0039807,Max Melton,DB,4.0
 2025,11,00-0040020,Micah Robinson,DB,1.0
-2025,11,00-0035277,Mike Jackson,DB,2.5
+2025,11,00-0035277,Michael Jackson,DB,2.5
 2025,11,00-0039898,Mike Sainristil,DB,2.5
 2025,11,00-0034789,Minkah Fitzpatrick,DB,11.5
 2025,11,00-0037313,Montaric Brown,DB,2.0
@@ -6781,10 +6781,10 @@ season,week,gsis_id,name,position,pts
 2025,12,00-0040020,Micah Robinson,DB,0.5
 2025,12,00-0036501,Michael Carter II,DB,1.0
 2025,12,00-0033697,Michael Davis,DB,1.0
+2025,12,00-0035277,Michael Jackson,DB,10.0
 2025,12,00-0037493,Mike Brown,DB,2.0
 2025,12,00-0034639,Mike Ford,DB,2.0
 2025,12,00-0034843,Mike Hughes,DB,7.0
-2025,12,00-0035277,Mike Jackson,DB,10.0
 2025,12,00-0037313,Montaric Brown,DB,7.0
 2025,12,00-0036087,Myles Bryant,DB,0.5
 2025,12,00-0039417,Myles Harden,DB,4.5
@@ -7368,10 +7368,10 @@ season,week,gsis_id,name,position,pts
 2025,13,00-0040185,Marques Sigle,DB,0.5
 2025,13,00-0038565,Mekhi Blackmon,DB,4.5
 2025,13,00-0033697,Michael Davis,DB,0.0
+2025,13,00-0035277,Michael Jackson,DB,14.0
 2025,13,00-0037493,Mike Brown,DB,0.0
 2025,13,00-0035681,Mike Edwards,DB,4.0
 2025,13,00-0034843,Mike Hughes,DB,7.0
-2025,13,00-0035277,Mike Jackson,DB,14.0
 2025,13,00-0039898,Mike Sainristil,DB,5.5
 2025,13,00-0034789,Minkah Fitzpatrick,DB,16.5
 2025,13,00-0037313,Montaric Brown,DB,6.5
@@ -7580,7 +7580,6 @@ season,week,gsis_id,name,position,pts
 2025,13,00-0036366,Neville Gallimore,DL,2.5
 2025,13,00-0036942,Osa Odighizuwa,DL,3.0
 2025,13,00-0038795,PJ Mustipher,DL,0.5
-2025,13,00-0036922,Patrick Johnson,DL,1.0
 2025,13,00-0034234,Poona Ford,DL,3.0
 2025,13,00-0031935,Preston Smith,DL,2.0
 2025,13,00-0035718,Quinnen Williams,DL,3.5
@@ -7810,6 +7809,7 @@ season,week,gsis_id,name,position,pts
 2025,13,00-0036940,Odafe Oweh,LB,1.0
 2025,13,00-0039774,Omar Speights,LB,5.0
 2025,13,00-0034754,Oren Burks,LB,1.0
+2025,13,00-0036922,Patrick Johnson,LB,1.0
 2025,13,00-0038764,Patrick O'Connell,LB,2.0
 2025,13,00-0036323,Patrick Queen,LB,7.0
 2025,13,00-0039741,Payton Wilson,LB,9.5
@@ -8573,8 +8573,8 @@ season,week,gsis_id,name,position,pts
 2025,15,00-0033281,Marlon Humphrey,DB,9.0
 2025,15,00-0040709,Maxwell Hairston,DB,5.0
 2025,15,00-0038565,Mekhi Blackmon,DB,2.5
+2025,15,00-0035277,Michael Jackson,DB,12.5
 2025,15,00-0034639,Mike Ford,DB,0.5
-2025,15,00-0035277,Mike Jackson,DB,12.5
 2025,15,00-0039898,Mike Sainristil,DB,10.0
 2025,15,00-0034789,Minkah Fitzpatrick,DB,7.5
 2025,15,00-0037313,Montaric Brown,DB,11.0
@@ -9200,8 +9200,8 @@ season,week,gsis_id,name,position,pts
 2025,16,00-0040185,Marques Sigle,DB,0.5
 2025,16,00-0038565,Mekhi Blackmon,DB,4.0
 2025,16,00-0040020,Micah Robinson,DB,1.0
+2025,16,00-0035277,Michael Jackson,DB,7.0
 2025,16,00-0035681,Mike Edwards,DB,1.5
-2025,16,00-0035277,Mike Jackson,DB,7.0
 2025,16,00-0039898,Mike Sainristil,DB,9.0
 2025,16,00-0037313,Montaric Brown,DB,5.5
 2025,16,00-0036087,Myles Bryant,DB,3.5
@@ -9840,9 +9840,9 @@ season,week,gsis_id,name,position,pts
 2025,17,00-0038565,Mekhi Blackmon,DB,1.0
 2025,17,00-0040020,Micah Robinson,DB,1.0
 2025,17,00-0033697,Michael Davis,DB,0.5
+2025,17,00-0035277,Michael Jackson,DB,16.5
 2025,17,00-0035681,Mike Edwards,DB,0.5
 2025,17,00-0034639,Mike Ford,DB,1.5
-2025,17,00-0035277,Mike Jackson,DB,16.5
 2025,17,00-0039898,Mike Sainristil,DB,6.0
 2025,17,00-0039312,Miles Battle,DB,3.0
 2025,17,00-0037313,Montaric Brown,DB,7.0
@@ -10469,8 +10469,8 @@ season,week,gsis_id,name,position,pts
 2025,18,00-0038565,Mekhi Blackmon,DB,3.0
 2025,18,00-0040020,Micah Robinson,DB,9.0
 2025,18,00-0036501,Michael Carter II,DB,4.5
+2025,18,00-0035277,Michael Jackson,DB,5.5
 2025,18,00-0034639,Mike Ford,DB,2.0
-2025,18,00-0035277,Mike Jackson,DB,5.5
 2025,18,00-0039898,Mike Sainristil,DB,5.5
 2025,18,00-0037313,Montaric Brown,DB,3.0
 2025,18,00-0036087,Myles Bryant,DB,4.5

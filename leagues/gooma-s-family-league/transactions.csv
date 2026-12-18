@@ -223,6 +223,14 @@ season,week,type,action,sleeper_id,name,rosters
 2026,13,free_agent,drop,5189,,6
 2026,13,free_agent,add,13322,Sam Roush,12
 2026,13,free_agent,drop,LAC,,12
+2026,14,waiver,add,13670,Harrison Wallace III,8
+2026,14,waiver,drop,3286,Demarcus Robinson,8
+2026,14,waiver,add,11648,Kedon Slovis,8
+2026,14,waiver,drop,2306,Jameis Winston,8
+2026,14,waiver,add,9506,Sean Tucker,3
+2026,14,waiver,drop,11729,Sione Vaki,3
+2026,14,waiver,add,GB,,11
+2026,14,waiver,drop,CAR,,11
 2026,14,free_agent,drop,4227,,2
 2026,14,free_agent,add,11729,Sione Vaki,3
 2026,14,free_agent,drop,13301,Antonio Williams,3
@@ -235,3 +243,7 @@ season,week,type,action,sleeper_id,name,rosters
 2026,14,free_agent,drop,WAS,,6
 2026,14,free_agent,add,DET,,2
 2026,14,free_agent,drop,CIN,,2
+2026,15,free_agent,add,12787,Josh Williams,2
+2026,15,free_agent,drop,829,Andy Dalton,2
+2026,15,free_agent,add,829,Andy Dalton,2
+2026,15,free_agent,drop,5927,Terry McLaurin,2

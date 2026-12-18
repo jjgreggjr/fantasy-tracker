@@ -1,20 +1,20 @@
 # Week 15 digest — 2026
 
-Generated 2026-12-16 22:08 UTC  
+Generated 2026-12-18 00:24 UTC  
 Stats through: **Week 14** · Baselines: **2026 only**
 
 
 ## Data freshness
 
-- depth chart snapshot: 2026-12-16T07:01:10Z
+- depth chart snapshot: 2026-12-17T17:01:04Z
 - 2026 player weeks: weeks [np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9), np.int64(10), np.int64(11), np.int64(12), np.int64(13), np.int64(14)]
 - 2025 baseline weeks: 18 weeks
-- players in dimension: 967
-- Sleeper players cache: 2026-12-16
-- projections: 887 players (Sleeper, 2026-12-16T22:08:46Z)
-- league rosters: 3 leagues, lineups read 2026-12-16T22:08:38Z
-- ESPN rosters: Average Joes (2026-12-16T22:08:57Z)
-- status rows: 1604 players; 49 with practice reports
+- players in dimension: 968
+- Sleeper players cache: 2026-12-18
+- projections: 891 players (Sleeper, 2026-12-18T00:24:39Z)
+- league rosters: 3 leagues, lineups read 2026-12-18T00:24:29Z
+- ESPN rosters: Average Joes (2026-12-18T00:24:50Z)
+- status rows: 1607 players; 225 with practice reports
 - gameday inactives: 0 on the week 15 list (games not yet started)
 
 ### Data integrity
@@ -28,16 +28,16 @@ All 19 checks passed.
 
 | Player | Pos | Tm | Opp | E_pts | Opps | Share | Depth | DvP | Conf | Note |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Joe Burrow | QB | CIN | CAR | 23.9 | 3.4 |  | 1 | 7 | Med |  |
-| Geno Smith | QB | NYJ | ARI | 18.3 | 3.0 |  | 1 | 22 | High |  |
-| Tony Pollard | RB | TEN | IND | 17.0 | 21.6 | 68% | 1 | 31 | High |  |
-| Breece Hall | RB | NYJ | ARI | 14.4 | 17.7 | 50% | 1 | 7 | High |  |
-| Aaron Jones | RB | MIN | DET | 11.9 | 13.3 | 40% | 2 | 3 | High |  |
+| Joe Burrow | QB | CIN | CAR | 23.4 | 3.4 |  | 1 | 7 | Med | QUESTIONABLE |
+| Geno Smith | QB | NYJ | ARI | 18.5 | 3.0 |  | 1 | 22 | High |  |
+| Tony Pollard | RB | TEN | IND | 16.6 | 21.0 | 68% | 1 | 31 | High |  |
+| Breece Hall | RB | NYJ | ARI | 14.2 | 17.8 | 50% | 1 | 7 | High |  |
+| Aaron Jones | RB | MIN | DET | 11.8 | 13.4 | 40% | 2 | 3 | High |  |
 
 
-**Needs a decision:** Drake Maye (OUT), Quinshon Judkins (QUESTIONABLE), TreVeyon Henderson (IR), Kenny Gainwell (IR), Parker Washington (REPEAT_DNP), Jaylin Noel (IR), Dontayvion Wicks (IR)
+**Needs a decision:** Joe Burrow (QUESTIONABLE), Drake Maye (OUT), Quinshon Judkins (QUESTIONABLE), TreVeyon Henderson (IR), Kenny Gainwell (IR), Brock Bowers (QUESTIONABLE), T.J. Hockenson (QUESTIONABLE), Parker Washington (REPEAT_DNP), Jaylin Noel (IR), Dontayvion Wicks (IR)
 
-**Trending and still free here:** Quinn Ewers (QB, 8.0), Kaelon Black (RB, 5.7), Josh Williams (RB, 4.1)
+**Trending and still free here:** Quinn Ewers (QB, 8.0), Kaelon Black (RB, 5.8), Isiah Pacheco (RB, 2.6)
 
 
 Full report: `leagues/gooma-s-family-league/report.md`
@@ -49,16 +49,16 @@ Full report: `leagues/gooma-s-family-league/report.md`
 
 | Player | Pos | Tm | Opp | E_pts | Opps | Share | Depth | DvP | Conf | Note |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Matthew Stafford | QB | LA | DAL | 19.9 | 1.3 |  | 1 | 8 | High |  |
-| Bo Nix | QB | DEN | LV | 19.3 | 4.7 |  | 1 | 6 | Med |  |
-| Carson Beck | QB | ARI | NYJ | 17.2 | 3.1 |  | 1 | 15 | Med | REPEAT_DNP |
-| Tony Pollard | RB | TEN | IND | 17.0 | 21.6 | 68% | 1 | 31 | High |  |
-| Zach Charbonnet | RB | SEA | PHI | 15.3 | 18.8 | 54% | 1 | 10 | High |  |
+| Matthew Stafford | QB | LA | DAL | 20.1 | 1.3 |  | 1 | 8 | High |  |
+| Bo Nix | QB | DEN | LV | 19.6 | 4.7 |  | 1 | 6 | Med |  |
+| Carson Beck | QB | ARI | NYJ | 5.4 |  |  | 2 | 15 | Low | REPEAT_DNP |
+| Tony Pollard | RB | TEN | IND | 16.6 | 21.0 | 68% | 1 | 31 | High |  |
+| Zach Charbonnet | RB | SEA | PHI | 14.9 | 19.0 | 54% | 1 | 10 | Med | QUESTIONABLE |
 
 
-**Needs a decision:** Carson Beck (REPEAT_DNP), Quinshon Judkins (QUESTIONABLE), TreVeyon Henderson (IR), Denzel Boston (QUESTIONABLE), Rashid Shaheed (QUESTIONABLE), Jaylin Noel (IR), Ricky Pearsall (IR), Jayden Reed (IR)
+**Needs a decision:** Carson Beck (REPEAT_DNP), Zach Charbonnet (QUESTIONABLE), Bhayshul Tuten (QUESTIONABLE), Quinshon Judkins (QUESTIONABLE), Alvin Kamara (QUESTIONABLE), TreVeyon Henderson (IR), Harold Fannin Jr. (QUESTIONABLE), Kyle Pitts (QUESTIONABLE), Denzel Boston (QUESTIONABLE), Jaylin Noel (IR), Ricky Pearsall (IR), Jayden Reed (IR)
 
-**Trending and still free here:** Spencer Rattler (QB, 11.9), Quinn Ewers (QB, 8.3), Cade Otton (TE, 10.8)
+**Trending and still free here:** Spencer Rattler (QB, 12.7), Kedon Slovis (QB, 12.1), Quinn Ewers (QB, 8.3)
 
 
 Full report: `leagues/we-can-think-of-something-funny/report.md`
@@ -70,16 +70,16 @@ Full report: `leagues/we-can-think-of-something-funny/report.md`
 
 | Player | Pos | Tm | Opp | E_pts | Opps | Share | Depth | DvP | Conf | Note |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Brock Purdy | QB | SF | LAC | 21.9 | 4.1 |  | 1 | 11 | Med |  |
-| Bo Nix | QB | DEN | LV | 18.7 | 4.7 |  | 1 | 6 | Med |  |
-| Dak Prescott | QB | DAL | LA | 15.7 | 2.9 |  | 1 | 23 | High |  |
-| Trevor Lawrence | QB | JAX | HOU | 14.3 | 3.8 |  | 1 | 29 | Med | QUESTIONABLE |
-| Kenneth Walker III | RB | KC | NE | 20.4 | 23.4 | 68% | 1 | 15 | High |  |
+| Brock Purdy | QB | SF | LAC | 21.8 | 4.1 |  | 1 | 11 | Med |  |
+| Bo Nix | QB | DEN | LV | 19.0 | 4.7 |  | 1 | 6 | Med |  |
+| Dak Prescott | QB | DAL | LA | 15.5 | 2.9 |  | 1 | 23 | High |  |
+| Trevor Lawrence | QB | JAX | HOU | 13.9 | 3.8 |  | 1 | 29 | Med | QUESTIONABLE |
+| Kenneth Walker III | RB | KC | NE | 21.2 | 25.5 | 67% | 1 | 15 | High |  |
 
 
-**Needs a decision:** Trevor Lawrence (QUESTIONABLE), Jaxson Dart (IR), David Montgomery (IR), Parker Washington (REPEAT_DNP), Deebo Samuel Sr. (QUESTIONABLE), Chris Godwin Jr. (QUESTIONABLE), Rashod Bateman (QUESTIONABLE), Terry McLaurin (IR), Zach Sieler (IR)
+**Needs a decision:** Trevor Lawrence (QUESTIONABLE), Jaxson Dart (IR), David Montgomery (IR), Kyle Pitts (QUESTIONABLE), Parker Washington (REPEAT_DNP), Terry McLaurin (IR), Zach Sieler (IR)
 
-**Trending and still free here:** Spencer Rattler (QB, 11.1), Quinn Ewers (QB, 7.8), Raheim Sanders (RB, 3.8)
+**Trending and still free here:** Trey Smack (K, 7.8), Justin Tucker (K, 7.8), Brandon McManus (K, 7.2)
 
 
 Full report: `leagues/where-you-at/report.md`
@@ -91,16 +91,16 @@ Full report: `leagues/where-you-at/report.md`
 
 | Player | Pos | Tm | Opp | E_pts | Opps | Share | Depth | DvP | Conf | Note |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Bryce Young | QB | CAR | CIN | 19.2 | 2.9 |  | 1 | 14 | Low |  |
-| Zach Charbonnet | RB | SEA | PHI | 15.3 | 18.8 | 54% | 1 | 10 | High |  |
-| Breece Hall | RB | NYJ | ARI | 14.4 | 17.7 | 50% | 1 | 7 | High |  |
-| Aaron Jones | RB | MIN | DET | 11.9 | 13.3 | 40% | 2 | 3 | High |  |
-| Rhamondre Stevenson | RB | NE | KC | 11.2 | 19.4 | 59% | 1 | 27 | High |  |
+| Bryce Young | QB | CAR | CIN | 19.7 | 2.9 |  | 1 | 14 | Low |  |
+| Zach Charbonnet | RB | SEA | PHI | 14.9 | 19.0 | 54% | 1 | 10 | Med | QUESTIONABLE |
+| Breece Hall | RB | NYJ | ARI | 14.2 | 17.8 | 50% | 1 | 7 | High |  |
+| Aaron Jones | RB | MIN | DET | 11.8 | 13.4 | 40% | 2 | 3 | High |  |
+| Rhamondre Stevenson | RB | NE | KC | 11.5 | 21.2 | 60% | 1 | 27 | High | QUESTIONABLE |
 
 
-**Needs a decision:** Drake Maye (OUT)
+**Needs a decision:** Drake Maye (OUT), Zach Charbonnet (QUESTIONABLE), Rhamondre Stevenson (QUESTIONABLE)
 
-**Trending and still free here:** Geno Smith (QB, 18.3), Sam Darnold (QB, 17.1), Spencer Rattler (QB, 11.1)
+**Trending and still free here:** Geno Smith (QB, 18.5), Sam Darnold (QB, 18.1), Shedeur Sanders (QB, 14.3)
 
 
 Full report: `leagues/james-gregg-espn/report.md`

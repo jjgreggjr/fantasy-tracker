@@ -173,7 +173,6 @@ season,week,gsis_id,name,position,pts
 2025,1,00-0033858,Jonnu Smith,TE,12.5
 2025,1,00-0035249,Josh Oliver,TE,1.5
 2025,1,00-0038720,Julian Hill,TE,2.0
-2025,1,00-0038590,Justin Shorter,TE,0.0
 2025,1,00-0036040,Juwan Johnson,TE,15.6
 2025,1,00-0037311,Ko Kieft,TE,0.0
 2025,1,00-0036970,Kyle Pitts,TE,12.9
@@ -285,6 +284,7 @@ season,week,gsis_id,name,position,pts
 2025,1,00-0033943,Josh Reynolds,WR,3.8
 2025,1,00-0033857,JuJu Smith-Schuster,WR,10.5
 2025,1,00-0036322,Justin Jefferson,WR,14.8
+2025,1,00-0038590,Justin Shorter,WR,0.0
 2025,1,00-0034386,Justin Watson,WR,4.7
 2025,1,00-0037801,KaVontae Turpin,WR,4.7
 2025,1,00-0032464,Kalif Raymond,WR,3.6
@@ -1236,7 +1236,6 @@ season,week,gsis_id,name,position,pts
 2025,4,00-0033858,Jonnu Smith,TE,2.6
 2025,4,00-0035249,Josh Oliver,TE,0.0
 2025,4,00-0038720,Julian Hill,TE,2.9
-2025,4,00-0038590,Justin Shorter,TE,0.0
 2025,4,00-0036040,Juwan Johnson,TE,5.8
 2025,4,00-0036970,Kyle Pitts,TE,18.0
 2025,4,00-0036876,Kylen Granson,TE,0.0
@@ -1345,6 +1344,7 @@ season,week,gsis_id,name,position,pts
 2025,4,00-0033943,Josh Reynolds,WR,0.0
 2025,4,00-0033857,JuJu Smith-Schuster,WR,13.6
 2025,4,00-0036322,Justin Jefferson,WR,22.6
+2025,4,00-0038590,Justin Shorter,WR,0.0
 2025,4,00-0037801,KaVontae Turpin,WR,6.4
 2025,4,00-0032464,Kalif Raymond,WR,3.3
 2025,4,00-0039589,Kameron Johnson,WR,0.0
@@ -1887,7 +1887,6 @@ season,week,gsis_id,name,position,pts
 2025,6,00-0033246,Johnny Mundt,TE,2.4
 2025,6,00-0033858,Jonnu Smith,TE,5.8
 2025,6,00-0038720,Julian Hill,TE,6.1
-2025,6,00-0038590,Justin Shorter,TE,0.0
 2025,6,00-0036040,Juwan Johnson,TE,1.5
 2025,6,00-0036970,Kyle Pitts,TE,4.8
 2025,6,00-0036887,Luke Farrell,TE,0.0
@@ -1988,6 +1987,7 @@ season,week,gsis_id,name,position,pts
 2025,6,00-0036988,Josh Palmer,WR,8.0
 2025,6,00-0033943,Josh Reynolds,WR,5.5
 2025,6,00-0033857,JuJu Smith-Schuster,WR,8.7
+2025,6,00-0038590,Justin Shorter,WR,0.0
 2025,6,00-0032464,Kalif Raymond,WR,0.0
 2025,6,00-0039589,Kameron Johnson,WR,16.4
 2025,6,00-0038608,Kayshon Boutte,WR,26.3
