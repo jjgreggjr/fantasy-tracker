@@ -243,6 +243,9 @@ season,week,type,action,sleeper_id,name,rosters
 2026,14,free_agent,drop,WAS,,6
 2026,14,free_agent,add,DET,,2
 2026,14,free_agent,drop,CIN,,2
+2026,15,free_agent,drop,8161,Malik Willis,1
+2026,15,free_agent,add,7694,Tommy Tremble,11
+2026,15,free_agent,drop,6130,Devin Singletary,12
 2026,15,free_agent,add,12787,Josh Williams,2
 2026,15,free_agent,drop,829,Andy Dalton,2
 2026,15,free_agent,add,829,Andy Dalton,2
