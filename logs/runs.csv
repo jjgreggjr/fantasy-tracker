@@ -150,3 +150,4 @@ ran_at,season,week,status,fails,warns,detail,note
 2026-12-19T01:16:40Z,2026,15,WARN,0,1,player_weeks.volume: suspiciously few rows in week(s) [15],
 2026-12-20T16:22:22Z,2026,15,WARN,0,1,player_weeks.volume: suspiciously few rows in week(s) [15],
 2026-12-20T17:58:44Z,2026,15,WARN,0,1,player_weeks.volume: suspiciously few rows in week(s) [15],
+2026-12-20T20:36:26Z,2026,15,WARN,0,1,player_weeks.volume: suspiciously few rows in week(s) [15],
