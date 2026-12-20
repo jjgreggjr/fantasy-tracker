@@ -1,21 +1,21 @@
 # Week 15 digest — 2026
 
-Generated 2026-12-20 16:21 UTC  
+Generated 2026-12-20 17:58 UTC  
 Stats through: **Week 14** · Baselines: **2026 only**
 
 
 ## Data freshness
 
-- depth chart snapshot: 2026-12-20T07:01:19Z
+- depth chart snapshot: 2026-12-20T17:01:17Z
 - 2026 player weeks: weeks [np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9), np.int64(10), np.int64(11), np.int64(12), np.int64(13), np.int64(14), np.int64(15)]
 - 2025 baseline weeks: 18 weeks
 - players in dimension: 968
 - Sleeper players cache: 2026-12-20
-- projections: 891 players (Sleeper, 2026-12-20T16:22:07Z)
-- league rosters: 3 leagues, lineups read 2026-12-20T16:22:00Z
-- ESPN rosters: Average Joes (2026-12-20T16:22:15Z)
+- projections: 891 players (Sleeper, 2026-12-20T17:58:26Z)
+- league rosters: 3 leagues, lineups read 2026-12-20T17:58:19Z
+- ESPN rosters: Average Joes (2026-12-20T17:58:36Z)
 - status rows: 1631 players; 278 with practice reports
-- gameday inactives: 0 on the week 15 list (games not yet started)
+- gameday inactives: 98 on the week 15 list (games not yet started)
 
 ### Data integrity
 
@@ -35,9 +35,9 @@ Stats through: **Week 14** · Baselines: **2026 only**
 | Aaron Jones | RB | MIN | DET | 11.8 | 13.3 | 40% | 2 | 2 | High |  |
 
 
-**Needs a decision:** Drake Maye (OUT), Quinshon Judkins (OUT), TreVeyon Henderson (IR), Kenny Gainwell (IR), T.J. Hockenson (QUESTIONABLE), DeVonta Smith (QUESTIONABLE), Jaylin Noel (IR), Dontayvion Wicks (IR)
+**Needs a decision:** Drake Maye (OUT), Quinshon Judkins (INACTIVE), TreVeyon Henderson (IR), Kenny Gainwell (IR), T.J. Hockenson (QUESTIONABLE), DeVonta Smith (QUESTIONABLE), Jaylin Noel (IR), Dontayvion Wicks (IR)
 
-**Trending and still free here:** Quinn Ewers (QB, 14.3), Seth McGowan (RB, 6.0), Jacob Saylors (RB, 4.7)
+**Trending and still free here:** Quinn Ewers (QB, 14.3), Malik Willis (QB, 14.2), Seth McGowan (RB, 6.0)
 
 
 Full report: `leagues/gooma-s-family-league/report.md`
@@ -56,7 +56,7 @@ Full report: `leagues/gooma-s-family-league/report.md`
 | D'Andre Swift | RB | CHI | BUF | 13.5 | 14.8 | 43% | 1 | 15 | High |  |
 
 
-**Needs a decision:** Carson Beck (REPEAT_DNP), Zach Charbonnet (OUT), Quinshon Judkins (OUT), TreVeyon Henderson (IR), Denzel Boston (QUESTIONABLE), Jaylin Noel (IR), Ricky Pearsall (IR), Jayden Reed (IR)
+**Needs a decision:** Carson Beck (REPEAT_DNP), Zach Charbonnet (OUT), Quinshon Judkins (INACTIVE), TreVeyon Henderson (IR), Denzel Boston (QUESTIONABLE), Jaylin Noel (IR), Ricky Pearsall (IR), Jayden Reed (IR)
 
 **Trending and still free here:** Quinn Ewers (QB, 15.1), Spencer Rattler (QB, 12.3), Kedon Slovis (QB, 10.9)
 
@@ -77,7 +77,7 @@ Full report: `leagues/we-can-think-of-something-funny/report.md`
 | D'Andre Swift | RB | CHI | BUF | 12.2 | 14.8 | 43% | 1 | 15 | High |  |
 
 
-**Needs a decision:** Jaxson Dart (IR), Trevor Lawrence (OUT), David Montgomery (IR), Deebo Samuel Sr. (QUESTIONABLE), Terry McLaurin (IR), Zach Sieler (IR)
+**Needs a decision:** Jaxson Dart (IR), Trevor Lawrence (INACTIVE), David Montgomery (IR), Deebo Samuel Sr. (QUESTIONABLE), Terry McLaurin (IR), Zach Sieler (IR)
 
 **Trending and still free here:** Matt Gay (K, 8.1), Trey Smack (K, 8.0), Justin Tucker (K, 7.8)
 

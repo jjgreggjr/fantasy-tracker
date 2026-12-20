@@ -1,7 +1,7 @@
 # We can think of something funny — 2026 Week 15
 
 dynasty · 31 roster slots  
-Generated 2026-12-20 16:21 UTC · baselines: 2026 only · lineup as of 2026-12-20T16:22:00Z
+Generated 2026-12-20 17:58 UTC · baselines: 2026 only · lineup as of 2026-12-20T17:58:19Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -13,12 +13,12 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 - Carson Beck: depth charts disagree (ESPN 2 vs Sleeper 4) — his listed rank may reflect availability, not role
 - Quinshon Judkins: depth charts disagree (ESPN 1 vs Sleeper 5) — his listed rank may reflect availability, not role
 - Ricky Pearsall: 26% of the volume ahead of him belongs to players unlikely to play (Mike Evans (out, Limited Participation in Practice); Deebo Samuel (questionable, Limited Participation in Practice); Keenan Allen (healthy); Demarcus Robinson (healthy); Jordan Watkins (healthy); Brandin Cooks (out); Jacob Cowing (out); De'Zhaun Stribling (ir); Christian Kirk (ir))
-- Quinshon Judkins: OUT (Concussion) — his depth rank of 1 reflects that, not his role
 - Jayden Reed: IR (Neck) — his depth rank of 7 reflects that, not his role
 - Jaylin Noel: IR (Toe) — his depth rank of 8 reflects that, not his role
 - TreVeyon Henderson: IR (Illness) — his depth rank of 4 reflects that, not his role
 - Zach Charbonnet: OUT (Concussion) — his depth rank of 1 reflects that, not his role
 - Ricky Pearsall: IR (Knee - PCL) — his depth rank of 10 reflects that, not his role
+- Quinshon Judkins: INACTIVE on the gameday list (posted ~2026-12-20T16:30:00Z) — he will not dress; E_pts blanked
 - Carson Beck: REPEAT DNP — 0 opportunities in weeks 12,13 and no Full practice this week (play_prob 0.25)
 - Jayden Reed: REPEAT DNP — 0 opportunities in weeks 13,14 and no Full practice this week (play_prob 0.00; E_pts blanked)
 - Jaylin Noel: REPEAT DNP — 0 opportunities in weeks 13,14 and no Full practice this week (play_prob 0.00; E_pts blanked)
@@ -39,7 +39,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Mike Washington Jr. | RB | LV | DEN | 4.1 | 6.9 | 24% | 2 | 29 | Med |  |
 | Alvin Kamara | RB | NO | TB | 1.8 | 2.0 | 5% | 3 | 12 | Med |  |
 | Zach Charbonnet | RB | SEA | PHI |  |  | 56% | 1 | 9 | Low | OUT |
-| Quinshon Judkins | RB | CLE | NYG |  |  |  | 1 | 5 | Low | OUT |
+| Quinshon Judkins | RB | CLE | NYG |  |  |  | 1 | 5 | Low | INACTIVE |
 | TreVeyon Henderson | RB | NE | KC |  |  | 13% | 4 | 20 | Low | IR |
 | Harold Fannin Jr. | TE | CLE | NYG | 13.0 | 5.9 | 20% | 1 | 14 | High |  |
 | Dalton Kincaid | TE | BUF | CHI | 10.7 | 4.6 | 16% | 1 | 24 | High |  |
@@ -73,7 +73,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 - **Mike Washington Jr.** — 6.9 exp opps (proj 7, recent 8) · RB2 · 24% of team carries · vs DEN (DvP 29, -9%) · TD regress +0.3 (season 0.9%/opp -> 1.7%) · Med confidence
 - **Alvin Kamara** — 2.0 exp opps (proj 2, recent 2) · RB3 · 5% of team carries · vs TB (DvP 12, +4%) · TD regress -0.2 (season 6.5%/opp -> 5.2%) · Med confidence
 - **Zach Charbonnet** — RB1 · 56% of team carries · vs PHI (DvP 9, +6%) · TD regress +0.2 (season 2.7%/opp -> 2.9%) · Low confidence · OUT
-- **Quinshon Judkins** — RB1 · vs NYG (DvP 5, +9%) · TD regress +0.2 (season 2.2%/opp -> 2.4%) · Low confidence · OUT
+- **Quinshon Judkins** — RB1 · vs NYG (DvP 5, +9%) · TD regress +0.2 (season 2.2%/opp -> 2.4%) · Low confidence · INACTIVE
 - **TreVeyon Henderson** — RB4 · 13% of team carries · vs KC (DvP 20, -2%) · TD regress +0.2 (season 1.7%/opp -> 2.5%) · Low confidence · IR
 - **Harold Fannin Jr.** — 5.9 exp opps (proj 6, recent 8) · TE1 · 20% of team targets · vs NYG (DvP 14, +2%) · High confidence
 - **Dalton Kincaid** — 4.6 exp opps (proj 5, recent 5) · TE1 · 16% of team targets · vs CHI (DvP 24, -5%) · TD regress +0.1 (season 5.5%/opp -> 5.8%) · High confidence
@@ -109,8 +109,8 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Albert Okwuegbunam | TE | LV | DEN | 10.0 | 6.0 |  |  | 30 | Low |  |
 | Kevin Austin Jr. | WR | NO | TB | 9.6 | 4.6 |  |  | 16 | Low |  |
 | Chris Godwin Jr. | WR | TB | NO | 9.3 | 5.0 | 15% | 2 | 10 | High |  |
-| Xavier Restrepo | WR | TEN | IND | 8.3 | 4.2 | 14% | 3 | 15 | Med |  |
 | Laquon Treadwell | WR | IND | TEN | 8.3 | 4.6 | 17% | 1 | 11 | Med | 🔥 |
+| Xavier Restrepo | WR | TEN | IND | 8.3 | 4.2 | 14% | 3 | 15 | Med |  |
 | Jahan Dotson | WR | ATL | WAS | 8.3 | 4.3 | 14% | 2 | 9 | High |  |
 | Kalif Raymond | WR | CHI | BUF | 8.0 | 4.9 | 15% | 3 | 12 | Med |  |
 
@@ -129,11 +129,11 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Sione Vaki | RB | DET | 25.4 | 2 | 2 (was 2) | 40% | RB2 on depth chart; age 25 |
 | Sam Roush | TE | CHI | 23.3 | 0 | 2 (was 2) | 85% | TE2 on depth chart; team passes #11; age 23 |
 | Bam Knight | RB | ARI | 25.7 | 4 | 2 (was 2) | 33% | RB2 on depth chart; age 26 |
-| Will Shipley | RB | PHI | 24.3 | 2 | 2 (was 3) | 41% | RB2 on depth chart; up from 3; age 24 |
+| Will Shipley | RB | PHI | 24.3 | 2 | 2 (was 2) | 41% | RB2 on depth chart; age 24 |
+| Theo Johnson | TE | NYG | 25.8 | 2 | 3 (was 4) | 87% | TE3 on depth chart; up from 4; team passes #14; age 26 |
 | Evan Hull | RB | ARI | 26.1 | 3 | 3 (was 3) | 16% | RB3 on depth chart; age 26 |
 | Brevyn Spann-Ford | TE | DAL | 27.0 | 2 | 2 (was 2) | 77% | TE2 on depth chart; team passes #4; age 27 |
 | DJ Giddens | RB | IND | 23.3 | 1 | 3 (was 3) | 12% | RB3 on depth chart; age 23 |
-| Dylan Laube | RB | LV | 27.0 | 2 | 3 (was 3) | 20% | RB3 on depth chart; age 27 |
 
 
 ## Ask me

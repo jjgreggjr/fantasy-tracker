@@ -1,7 +1,7 @@
 # Average Joes — 2026 Week 15
 
 redraft · 17 roster slots  
-Generated 2026-12-20 16:21 UTC · baselines: 2026 only · lineup as of 2026-12-20T16:22:15Z
+Generated 2026-12-20 17:58 UTC · baselines: 2026 only · lineup as of 2026-12-20T17:58:36Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -85,7 +85,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 
 | Player | Pos | Tm | Age | Yrs | Depth | Snap% | Why |
 |---|---|---|---|---|---|---|---|
-| Raheim Sanders | RB | CLE | 24.5 | 1 | 2 (was 3) | 29% | RB2 on depth chart; up from 3; snap share trending +44%/wk; age 24 |
+| Raheim Sanders | RB | CLE | 24.5 | 1 | 2 (was 2) | 29% | RB2 on depth chart; snap share trending +44%/wk; age 24 |
 | Chris Brooks | RB | GB | 26.9 | 3 | 2 (was 2) | 38% | RB2 on depth chart; snap share trending +26%/wk; age 27 |
 | Marvin Harrison Jr. | WR | HOU | 24.4 | 2 | 3 (was 3) | 64% | WR3 on depth chart; snap share trending +25%/wk; team passes #2; age 24 |
 | Mitchell Evans | TE | CAR | 23.6 | 1 | 3 (was 3) | 50% | TE3 on depth chart; snap share trending +25%/wk; team passes #5; age 24 |

@@ -1,7 +1,7 @@
 # Where You At? — 2026 Week 15
 
 dynasty · 34 roster slots · IDP  
-Generated 2026-12-20 16:21 UTC · baselines: 2026 only · lineup as of 2026-12-20T16:22:01Z
+Generated 2026-12-20 17:58 UTC · baselines: 2026 only · lineup as of 2026-12-20T17:58:19Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -13,12 +13,11 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 - Terry McLaurin: depth charts disagree (ESPN 8 vs Sleeper 6) — his listed rank may reflect availability, not role
 - Emanuel Wilson: 55% of the volume ahead of him belongs to players unlikely to play (Zach Charbonnet (out, Limited Participation in Practice))
 - Deebo Samuel: 21% of the volume ahead of him belongs to players unlikely to play (Mike Evans (out, Limited Participation in Practice))
-- Terry McLaurin: 15% of the volume ahead of him belongs to players unlikely to play (Stefon Diggs (healthy, Did Not Participate In Practice); Antonio Williams (questionable, Full Participation in Practice); Treylon Burks (healthy); Van Jefferson (healthy); Jaden Bradley (healthy); Luke McCaffrey (ir); Dyami Brown (out, Did Not Participate In Practice))
 - David Montgomery: IR (Foot) — his depth rank of 5 reflects that, not his role
-- Trevor Lawrence: OUT (Concussion) — his depth rank of 1 reflects that, not his role
 - Jaxson Dart: IR (Knee - Meniscus) — his depth rank of 3 reflects that, not his role
 - Terry McLaurin: IR (Knee) — his depth rank of 8 reflects that, not his role
 - Zach Sieler: IR (Biceps)
+- Trevor Lawrence: INACTIVE on the gameday list (posted ~2026-12-20T16:30:00Z) — he will not dress; E_pts blanked
 - Jaxson Dart: REPEAT DNP — 0 opportunities in weeks 13,14 and no Full practice this week (play_prob 0.00; E_pts blanked)
 - Terry McLaurin: REPEAT DNP — 0 opportunities in weeks 13,14 and no Full practice this week (play_prob 0.00; E_pts blanked)
 
@@ -31,7 +30,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Bo Nix | QB | DEN | LV | 18.3 | 3.9 |  | 1 | 3 | High |  |
 | Dak Prescott | QB | DAL | LA | 15.7 | 2.9 |  | 1 | 22 | High |  |
 | Jaxson Dart | QB | NYG | CLE |  |  |  | 3 | 23 | Low | IR |
-| Trevor Lawrence | QB | JAX | HOU |  |  |  | 1 | 21 | Low | OUT |
+| Trevor Lawrence | QB | JAX | HOU |  |  |  | 1 | 21 | Low | INACTIVE |
 | Kenneth Walker III | RB | KC | NE | 20.3 | 24.8 | 68% | 1 | 16 | High |  |
 | D'Andre Swift | RB | CHI | BUF | 12.2 | 14.8 | 43% | 1 | 15 | High |  |
 | Aaron Jones | RB | MIN | DET | 10.5 | 13.3 | 40% | 2 | 2 | High |  |
@@ -70,7 +69,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 - **Bo Nix** — 3.9 exp opps (proj 4, recent 4) · QB1 · vs LV (DvP 3, +10%) · TD regress +0.3 (season 3.8%/opp -> 4.0%) · High confidence
 - **Dak Prescott** — 2.9 exp opps (proj 3, recent 4) · QB1 · vs LA (DvP 22, -4%) · TD regress -0.5 (season 5.9%/opp -> 5.6%) · High confidence
 - **Jaxson Dart** — QB3 · vs CLE (DvP 23, -5%) · TD regress -2.3 (season 8.8%/opp -> 5.4%) · Low confidence · IR
-- **Trevor Lawrence** — QB1 · vs HOU (DvP 21, -3%) · TD regress -0.4 (season 5.7%/opp -> 5.4%) · Low confidence · OUT
+- **Trevor Lawrence** — QB1 · vs HOU (DvP 21, -3%) · TD regress -0.4 (season 5.7%/opp -> 5.4%) · Low confidence · INACTIVE
 - **Kenneth Walker III** — 24.8 exp opps (proj 25, recent 23) · RB1 · 68% of team carries · vs NE (DvP 16, +1%) · TD regress -0.5 (season 5.0%/opp -> 4.6%) · High confidence
 - **D'Andre Swift** — 14.8 exp opps (proj 15, recent 13) · RB1 · 43% of team carries · vs BUF (DvP 15, +1%) · TD regress -0.4 (season 5.2%/opp -> 4.8%) · High confidence
 - **Aaron Jones** — 13.3 exp opps (proj 13, recent 14) · RB2 · 40% of team carries · vs DET (DvP 2, +11%) · High confidence
@@ -93,23 +92,23 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Player | Pos | Tm | Opp | E_pts | Opps | Share | Depth | DvP | Conf | Trending |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Jordan Howden | DB | NO | TB | 9.0 | 9.7 |  |  |  | Med |  |
-| Dane Belton | DB | NYJ | ARI | 7.4 | 7.0 |  |  |  | High |  |
 | Jalen Ramsey | DB | PIT | BAL | 7.4 | 3.7 |  |  |  | High |  |
 | Brandon Jones | DB | DEN | LV | 7.4 | 6.3 |  |  |  | High |  |
+| Dane Belton | DB | NYJ | ARI | 7.4 | 7.0 |  |  |  | High |  |
 | Keisean Nixon | DB | GB | MIA | 7.1 | 7.3 |  |  |  | High |  |
-| Alontae Taylor | DB | TEN | IND | 6.8 | 1.0 |  |  |  | High |  |
+| Cole Bishop | DB | BUF | CHI | 6.8 | 5.0 |  |  |  | High |  |
 | Zach Allen | DL | DEN | LV | 7.3 | 4.3 |  |  |  | High |  |
 | Byron Murphy II | DL | SEA | PHI | 7.2 | 4.7 |  |  |  | High |  |
 | Leonard Williams | DL | SEA | PHI | 6.4 | 3.0 |  |  |  | High |  |
 | Laiatu Latu | DL | IND | TEN | 6.0 | 4.0 |  |  |  | High |  |
 | Mason Graham | DL | CLE | NYG | 5.5 | 2.7 |  |  |  | High |  |
-| Devonte Wyatt | DL | GB | MIA | 5.2 | 3.0 |  |  |  | High |  |
+| Chris Jones | DL | KC | NE | 5.2 | 2.0 |  |  |  | High |  |
 | Drew Stevens | K | WAS | ATL | 8.3 | 5.0 |  |  |  | High |  |
 | Matt Gay | K | LV | DEN | 8.1 | 4.3 |  |  |  | High | 🔥 |
-| Riley Patterson | K | BAL | PIT | 8.0 | 5.3 |  |  |  | Med |  |
 | Trey Smack | K | GB | MIA | 8.0 | 5.7 |  |  |  | High | 🔥 |
 | Justin Tucker | K | KC | NE | 7.8 | 4.0 |  |  |  | High | 🔥 |
-| Joey Slye | K | TEN | IND | 7.6 | 4.7 |  |  |  | High |  |
+| Joey Slye | K | TEN | IND | 7.6 | 4.7 |  |  |  | High | 🔥 |
+| Eddy Pineiro | K | SF | LAC | 7.3 | 5.7 |  |  |  | High |  |
 | Ernest Jones | LB | SEA | PHI | 9.4 | 8.3 |  |  |  | High |  |
 | Nate Landman | LB | LA | DAL | 8.9 | 6.7 |  |  |  | High |  |
 | Drue Tranquill | LB | KC | NE | 8.7 | 10.0 |  |  |  | High |  |
@@ -154,13 +153,13 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Sione Vaki | RB | DET | 25.4 | 2 | 2 (was 2) | 40% | RB2 on depth chart; age 25 |
 | Sam Roush | TE | CHI | 23.3 | 0 | 2 (was 2) | 85% | TE2 on depth chart; team passes #11; age 23 |
 | Bam Knight | RB | ARI | 25.7 | 4 | 2 (was 2) | 33% | RB2 on depth chart; age 26 |
-| Will Shipley | RB | PHI | 24.3 | 2 | 2 (was 3) | 41% | RB2 on depth chart; up from 3; age 24 |
+| Will Shipley | RB | PHI | 24.3 | 2 | 2 (was 2) | 41% | RB2 on depth chart; age 24 |
+| Theo Johnson | TE | NYG | 25.8 | 2 | 3 (was 4) | 87% | TE3 on depth chart; up from 4; team passes #14; age 26 |
 | Evan Hull | RB | ARI | 26.1 | 3 | 3 (was 3) | 16% | RB3 on depth chart; age 26 |
 | Reggie Virgil | WR | ARI | 22.6 | 0 | 2 (was 2) | 66% | WR2 on depth chart; team passes #7; age 23 |
 | Brevyn Spann-Ford | TE | DAL | 27.0 | 2 | 2 (was 2) | 77% | TE2 on depth chart; team passes #4; age 27 |
 | DJ Giddens | RB | IND | 23.3 | 1 | 3 (was 3) | 12% | RB3 on depth chart; age 23 |
 | Dylan Laube | RB | LV | 27.0 | 2 | 3 (was 3) | 20% | RB3 on depth chart; age 27 |
-| Drake Dabney | TE | GB | 24.6 | 1 | 3 (was 4) | 88% | TE3 on depth chart; up from 4; team passes #6; age 25 |
 
 
 ## Ask me

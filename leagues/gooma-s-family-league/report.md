@@ -1,7 +1,7 @@
 # Gooma's Family League — 2026 Week 15
 
 redraft · 20 roster slots  
-Generated 2026-12-20 16:21 UTC · baselines: 2026 only · lineup as of 2026-12-20T16:22:00Z
+Generated 2026-12-20 17:58 UTC · baselines: 2026 only · lineup as of 2026-12-20T17:58:19Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -12,13 +12,13 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 
 - Quinshon Judkins: depth charts disagree (ESPN 1 vs Sleeper 5) — his listed rank may reflect availability, not role
 - Dontayvion Wicks: depth charts disagree (ESPN 7 vs Sleeper 5) — his listed rank may reflect availability, not role
-- Quinshon Judkins: OUT (Concussion) — his depth rank of 1 reflects that, not his role
 - Jaylin Noel: IR (Toe) — his depth rank of 8 reflects that, not his role
 - Drake Maye: OUT (Ankle) — his depth rank of 3 reflects that, not his role
 - TreVeyon Henderson: IR (Illness) — his depth rank of 4 reflects that, not his role
 - Dontayvion Wicks: IR (Ankle) — his depth rank of 7 reflects that, not his role
 - Kenny Gainwell: IR (Shoulder) — his depth rank of 4 reflects that, not his role
-- Chris Boswell: OUT (Back)
+- Quinshon Judkins: INACTIVE on the gameday list (posted ~2026-12-20T16:30:00Z) — he will not dress; E_pts blanked
+- Chris Boswell: INACTIVE on the gameday list (posted ~2026-12-20T16:30:00Z) — he will not dress; E_pts blanked
 - Jaylin Noel: REPEAT DNP — 0 opportunities in weeks 13,14 and no Full practice this week (play_prob 0.00; E_pts blanked)
 - Drake Maye: REPEAT DNP — 0 opportunities in weeks 13,14 and no Full practice this week (play_prob 0.00; E_pts blanked)
 - Dontayvion Wicks: REPEAT DNP — 0 opportunities in weeks 13,14 and no Full practice this week (play_prob 0.00; E_pts blanked)
@@ -35,7 +35,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Tony Pollard | RB | TEN | IND | 17.2 | 22.1 | 70% | 1 | 32 | High |  |
 | Breece Hall | RB | NYJ | ARI | 13.3 | 15.9 | 44% | 1 | 8 | High |  |
 | Aaron Jones | RB | MIN | DET | 11.8 | 13.3 | 40% | 2 | 2 | High |  |
-| Quinshon Judkins | RB | CLE | NYG |  |  |  | 1 | 5 | Low | OUT |
+| Quinshon Judkins | RB | CLE | NYG |  |  |  | 1 | 5 | Low | INACTIVE |
 | TreVeyon Henderson | RB | NE | KC |  |  | 13% | 4 | 20 | Low | IR |
 | Kenny Gainwell | RB | TB | NO |  |  |  | 4 | 7 | Low | IR |
 | Brock Bowers | TE | LV | DEN | 14.6 | 8.8 | 26% | 1 | 30 | High |  |
@@ -60,7 +60,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 - **Tony Pollard** — 22.1 exp opps (proj 22, recent 31) · RB1 · 70% of team carries · vs IND (DvP 32, -11%) · High confidence
 - **Breece Hall** — 15.9 exp opps (proj 16, recent 18) · RB1 · 44% of team carries · vs ARI (DvP 8, +7%) · TD regress +0.5 (season 1.3%/opp -> 1.9%) · High confidence
 - **Aaron Jones** — 13.3 exp opps (proj 13, recent 14) · RB2 · 40% of team carries · vs DET (DvP 2, +11%) · High confidence
-- **Quinshon Judkins** — RB1 · vs NYG (DvP 5, +9%) · TD regress +0.2 (season 2.2%/opp -> 2.4%) · Low confidence · OUT
+- **Quinshon Judkins** — RB1 · vs NYG (DvP 5, +9%) · TD regress +0.2 (season 2.2%/opp -> 2.4%) · Low confidence · INACTIVE
 - **TreVeyon Henderson** — RB4 · 13% of team carries · vs KC (DvP 20, -2%) · TD regress +0.2 (season 1.7%/opp -> 2.5%) · Low confidence · IR
 - **Kenny Gainwell** — RB4 · vs NO (DvP 7, +7%) · TD regress +0.6 (season 1.0%/opp -> 1.9%) · Low confidence · IR
 - **Brock Bowers** — 8.8 exp opps (proj 9, recent 7) · TE1 · 26% of team targets · vs DEN (DvP 30, -10%) · TD regress -0.3 (season 7.6%/opp -> 6.9%) · High confidence
@@ -83,8 +83,8 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Mitchell Trubisky | QB | TEN | IND | 9.4 | 2.2 |  | 2 | 26 | Med |  |
 | Tommy DeVito | QB | NE | KC | 8.4 | 4.8 |  | 1 | 30 | Med |  |
 | Tanner McKee | QB | PHI | SEA | 8.3 | 1.0 |  | 2 | 20 | Med |  |
-| Daniel Jones | QB | ATL | WAS | 7.4 | 3.5 |  | 2 | 19 | Med |  |
 | Quinn Ewers | QB | JAX | HOU | 14.3 | 3.7 |  | 2 | 21 | Med | 🔥 |
+| Malik Willis | QB | MIA | GB | 14.2 | 5.3 |  | 1 | 15 | Med | 🔥 |
 | Andy Dalton | QB | ATL | WAS | 13.3 | 2.2 |  | 1 | 19 | Med |  |
 | Bam Knight | RB | ARI | NYJ | 8.7 | 9.6 | 31% | 2 | 11 | High |  |
 | Kaytron Allen | RB | MIA | GB | 8.2 | 10.9 | 38% | 3 | 1 | Med |  |
@@ -99,8 +99,8 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Jonnu Smith | TE | GB | MIA | 6.7 | 2.9 | 10% | 1 | 28 | Low | 🔥 |
 | Darnell Washington | TE | PIT | BAL | 6.3 | 2.6 | 10% | 2 | 1 | Med |  |
 | Kevin Austin Jr. | WR | NO | TB | 9.6 | 4.6 |  |  | 16 | Low |  |
-| Jahan Dotson | WR | ATL | WAS | 8.3 | 4.3 | 14% | 2 | 9 | High |  |
 | Laquon Treadwell | WR | IND | TEN | 8.3 | 4.6 | 17% | 1 | 11 | Med | 🔥 |
+| Jahan Dotson | WR | ATL | WAS | 8.3 | 4.3 | 14% | 2 | 9 | High |  |
 | Kalif Raymond | WR | CHI | BUF | 8.0 | 4.9 | 15% | 3 | 12 | Med |  |
 | Antonio Williams | WR | WAS | ATL | 7.9 | 4.6 | 17% | 2 | 27 | Low |  |
 | Savion Williams | WR | GB | MIA | 7.4 | 3.4 | 9% | 3 | 8 | Med |  |
@@ -121,10 +121,10 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Kaelon Black | RB | SF | 25.2 | 0 | 2 (was 2) | 23% | RB2 on depth chart; age 25 |
 | Nicholas Singleton | RB | TEN | 23.0 | 0 | 2 (was 2) | 8% | RB2 on depth chart; age 23 |
 | Bam Knight | RB | ARI | 25.7 | 4 | 2 (was 2) | 33% | RB2 on depth chart; age 26 |
+| Theo Johnson | TE | NYG | 25.8 | 2 | 3 (was 4) | 87% | TE3 on depth chart; up from 4; team passes #14; age 26 |
 | Evan Hull | RB | ARI | 26.1 | 3 | 3 (was 3) | 16% | RB3 on depth chart; age 26 |
 | Kaleb Johnson | RB | GB | 23.4 | 1 | 3 (was 3) | 10% | RB3 on depth chart; age 23 |
 | Reggie Virgil | WR | ARI | 22.6 | 0 | 2 (was 2) | 66% | WR2 on depth chart; team passes #7; age 23 |
-| Brevyn Spann-Ford | TE | DAL | 27.0 | 2 | 2 (was 2) | 77% | TE2 on depth chart; team passes #4; age 27 |
 
 
 ## Ask me
