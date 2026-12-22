@@ -1,7 +1,7 @@
-# Average Joes — 2026 Week 15
+# Average Joes — 2026 Week 16
 
 redraft · 17 roster slots  
-Generated 2026-12-20 20:35 UTC · baselines: 2026 only · lineup as of 2026-12-20T20:36:19Z
+Generated 2026-12-22 23:29 UTC · baselines: 2026 only · lineup as of 2026-12-22T23:30:18Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -10,96 +10,98 @@ Generated 2026-12-20 20:35 UTC · baselines: 2026 only · lineup as of 2026-12-2
 
 A depth-chart rank can reflect *availability* rather than role. These are the cases where that is happening on your roster.
 
+- Drake London: OUT (Concussion) — his depth rank of 1 reflects that, not his role
 - Drake Maye: OUT (Ankle) — his depth rank of 3 reflects that, not his role
 - Zach Charbonnet: OUT (Concussion) — his depth rank of 1 reflects that, not his role
-- Drake Maye: REPEAT DNP — 0 opportunities in weeks 13,14 and no Full practice this week (play_prob 0.00; E_pts blanked)
+- Drake Maye: REPEAT DNP — 0 opportunities in weeks 14,15 and no Full practice this week (play_prob 0.00; E_pts blanked)
+- Drake London: new QB1: Daniel Jones (was Andy Dalton) — re-check his role before trusting E_pts
 
 
 ## Your roster
 
 | Player | Pos | Tm | Opp | E_pts | Opps | Share | Depth | DvP | Conf | Note |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Bryce Young | QB | CAR | CIN | 18.6 | 1.9 |  | 1 | 16 | High |  |
-| Drake Maye | QB | NE | KC |  |  |  | 3 | 30 | Low | OUT |
-| Breece Hall | RB | NYJ | ARI | 13.3 | 15.9 | 44% | 1 | 8 | High |  |
-| Rhamondre Stevenson | RB | NE | KC | 12.2 | 20.6 | 59% | 1 | 20 | High |  |
-| Aaron Jones | RB | MIN | DET | 11.8 | 13.3 | 40% | 2 | 2 | High |  |
-| Kyle Monangai | RB | CHI | BUF | 8.1 | 9.0 | 28% | 2 | 15 | Med |  |
-| Zach Charbonnet | RB | SEA | PHI |  |  | 56% | 1 | 9 | Low | OUT |
-| Sam LaPorta | TE | DET | MIN | 10.3 | 6.0 | 18% | 1 | 12 | High |  |
-| Pat Freiermuth | TE | PIT | BAL | 9.8 | 4.0 | 15% | 1 | 1 | High |  |
-| Drake London | WR | ATL | WAS | 19.6 | 9.7 | 32% | 1 | 9 | High |  |
-| Nico Collins | WR | HOU | JAX | 15.2 | 7.3 | 23% | 1 | 7 | High |  |
-| Jalen Coker | WR | CAR | CIN | 14.0 | 7.6 | 22% | 2 | 19 | High |  |
-| Devaughn Vele | WR | NO | TB | 8.7 | 5.4 | 16% | 3 | 16 | Med |  |
+| Bryce Young | QB | CAR | PIT | 14.3 | 3.0 |  | 1 | 32 | Med |  |
+| Drake Maye | QB | NE | NYJ |  |  |  | 3 | 23 | Low | OUT |
+| Rhamondre Stevenson | RB | NE | NYJ | 14.5 | 19.7 | 58% | 1 | 23 | High |  |
+| Breece Hall | RB | NYJ | NE | 12.0 | 14.9 | 43% | 1 | 14 | High |  |
+| Aaron Jones | RB | MIN | WAS | 10.3 | 15.2 | 42% | 2 | 26 | Med | QUESTIONABLE |
+| Kyle Monangai | RB | CHI | GB | 8.3 | 9.3 | 27% | 2 | 11 | Med |  |
+| Zach Charbonnet | RB | SEA | LA |  |  | 47% | 1 | 25 | Low | OUT |
+| Sam LaPorta | TE | DET | NYG | 11.5 | 6.2 | 18% | 1 | 10 | High |  |
+| Pat Freiermuth | TE | PIT | CAR | 7.1 | 4.2 | 15% | 1 | 22 | High |  |
+| Nico Collins | WR | HOU | PHI | 14.6 | 6.9 | 23% | 1 | 3 | High |  |
+| Jalen Coker | WR | CAR | PIT | 11.0 | 6.6 | 20% | 2 | 24 | High |  |
+| Devaughn Vele | WR | NO | ARI | 7.7 | 4.4 | 15% | 3 | 22 | Med |  |
+| Drake London | WR | ATL | TB |  |  | 28% | 1 | 16 | Low | OUT |
 
 
 ### Why each call
 
-- **Bryce Young** — 1.9 exp opps (proj 2, recent 2) · QB1 · vs CIN (DvP 16, +1%) · TD regress -0.3 (season 5.6%/opp -> 5.3%) · High confidence
-- **Drake Maye** — QB3 · vs KC (DvP 30, -10%) · TD regress -0.7 (season 6.5%/opp -> 5.9%) · Low confidence · OUT
-- **Breece Hall** — 15.9 exp opps (proj 16, recent 18) · RB1 · 44% of team carries · vs ARI (DvP 8, +7%) · TD regress +0.5 (season 1.3%/opp -> 1.9%) · High confidence
-- **Rhamondre Stevenson** — 20.6 exp opps (proj 21, recent 20) · RB1 · 59% of team carries · vs KC (DvP 20, -2%) · TD regress -0.2 (season 3.9%/opp -> 3.8%) · High confidence
-- **Aaron Jones** — 13.3 exp opps (proj 13, recent 14) · RB2 · 40% of team carries · vs DET (DvP 2, +11%) · High confidence
-- **Kyle Monangai** — 9.0 exp opps (proj 9, recent 15) · RB2 · 28% of team carries · vs BUF (DvP 15, +1%) · TD regress -0.3 (season 5.0%/opp -> 4.4%) · Med confidence
-- **Zach Charbonnet** — RB1 · 56% of team carries · vs PHI (DvP 9, +6%) · TD regress +0.2 (season 2.7%/opp -> 2.9%) · Low confidence · OUT
-- **Sam LaPorta** — 6.0 exp opps (proj 6, recent 6) · TE1 · 18% of team targets · vs MIN (DvP 12, +4%) · TD regress +0.1 (season 5.3%/opp -> 5.6%) · High confidence
-- **Pat Freiermuth** — 4.0 exp opps (proj 4, recent 5) · TE1 · 15% of team targets · vs BAL (DvP 1, +12%) · TD regress -0.7 (season 11.9%/opp -> 8.9%) · High confidence
-- **Drake London** — 9.7 exp opps (proj 10, recent 12) · WR1 · 32% of team targets · vs WAS (DvP 9, +6%) · TD regress +0.5 (season 2.6%/opp -> 3.4%) · High confidence
-- **Nico Collins** — 7.3 exp opps (proj 7, recent 8) · WR1 · 23% of team targets · vs JAX (DvP 7, +7%) · TD regress -0.4 (season 7.0%/opp -> 6.1%) · High confidence
-- **Jalen Coker** — 7.6 exp opps (proj 8, recent 7) · WR2 · 22% of team targets · vs CIN (DvP 19, -2%) · High confidence
-- **Devaughn Vele** — 5.4 exp opps (proj 5, recent 4) · WR3 · 16% of team targets · vs TB (DvP 16, +1%) · TD regress -0.2 (season 6.4%/opp -> 5.8%) · Med confidence
+- **Bryce Young** — 3.0 exp opps (proj 3, recent 1) · QB1 · vs PIT (DvP 32, -11%) · TD regress -0.4 (season 6.0%/opp -> 5.7%) · Med confidence
+- **Drake Maye** — QB3 · vs NYJ (DvP 23, -5%) · TD regress -0.7 (season 6.5%/opp -> 5.9%) · Low confidence · OUT
+- **Rhamondre Stevenson** — 19.7 exp opps (proj 20, recent 23) · RB1 · 58% of team carries · vs NYJ (DvP 23, -5%) · TD regress -0.1 (season 3.4%/opp -> 3.4%) · High confidence
+- **Breece Hall** — 14.9 exp opps (proj 15, recent 16) · RB1 · 43% of team carries · vs NE (DvP 14, +2%) · TD regress +0.5 (season 1.2%/opp -> 1.8%) · High confidence
+- **Aaron Jones** — 15.2 exp opps (proj 15, recent 14) · RB2 · 42% of team carries · vs WAS (DvP 26, -7%) · TD regress +0.1 (season 2.8%/opp -> 2.9%) · Med confidence · QUESTIONABLE
+- **Kyle Monangai** — 9.3 exp opps (proj 9, recent 15) · RB2 · 27% of team carries · vs GB (DvP 11, +4%) · TD regress -0.4 (season 5.4%/opp -> 4.7%) · Med confidence
+- **Zach Charbonnet** — RB1 · 47% of team carries · vs LA (DvP 25, -6%) · TD regress +0.3 (season 2.3%/opp -> 2.6%) · Low confidence · OUT
+- **Sam LaPorta** — 6.2 exp opps (proj 6, recent 6) · TE1 · 18% of team targets · vs NYG (DvP 10, +5%) · TD regress +0.2 (season 4.8%/opp -> 5.2%) · High confidence
+- **Pat Freiermuth** — 4.2 exp opps (proj 4, recent 6) · TE1 · 15% of team targets · vs CAR (DvP 22, -4%) · TD regress -0.5 (season 10.4%/opp -> 8.3%) · High confidence
+- **Nico Collins** — 6.9 exp opps (proj 7, recent 8) · WR1 · 23% of team targets · vs PHI (DvP 3, +10%) · TD regress -0.2 (season 6.5%/opp -> 5.9%) · High confidence
+- **Jalen Coker** — 6.6 exp opps (proj 7, recent 6) · WR2 · 20% of team targets · vs PIT (DvP 24, -5%) · TD regress +0.1 (season 4.6%/opp -> 4.8%) · High confidence
+- **Devaughn Vele** — 4.4 exp opps (proj 4, recent 3) · WR3 · 15% of team targets · vs ARI (DvP 22, -4%) · TD regress -0.2 (season 6.4%/opp -> 5.8%) · Med confidence
+- **Drake London** — WR1 · 28% of team targets · vs TB (DvP 16, +1%) · TD regress +0.4 (season 2.6%/opp -> 3.4%) · Low confidence · OUT
 
 
 ## Waiver wire — best available
 
 | Player | Pos | Tm | Opp | E_pts | Opps | Share | Depth | DvP | Conf | Trending |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Baker Mayfield | QB | TB | NO | 20.0 | 4.1 |  | 1 | 4 | High |  |
-| Sam Darnold | QB | SEA | PHI | 16.6 | 2.3 |  | 1 | 6 | Low |  |
-| Geno Smith | QB | NYJ | ARI | 16.0 | 2.7 |  | 1 | 31 | High | 🔥 |
-| Shedeur Sanders | QB | CLE | NYG | 15.5 | 4.6 |  | 1 | 2 | Med | 🔥 |
-| Mason Rudolph | QB | PIT | BAL | 15.2 | 1.4 |  | 1 | 1 | Med |  |
-| Kyle McCord | QB | MIA | GB | 15.0 | 2.5 |  | 2 | 15 | Med |  |
-| Chris Rodriguez Jr. | RB | JAX | HOU | 9.0 | 8.0 |  | 5 | 19 | Low |  |
-| Devin Neal | RB | WAS | ATL | 13.1 | 8.4 |  |  | 3 | Low |  |
-| Josh Williams | RB | TB | NO | 11.3 | 9.1 | 23% | 3 | 7 | Low | 🔥 |
-| Raheim Sanders | RB | CLE | NYG | 11.2 | 14.9 | 48% | 2 | 5 | High | 🔥 |
-| Jordan Mason | RB | MIN | DET | 10.9 | 13.5 | 46% | 1 | 2 | High |  |
-| Dameon Pierce | RB | CHI | BUF | 10.0 | 3.0 |  |  | 15 | Low |  |
-| David Njoku | TE | LAC | SF | 8.5 | 4.1 | 14% | 1 | 2 | High |  |
-| Tyler Higbee | TE | LA | DAL | 8.0 | 4.2 | 16% | 1 | 22 | High | 🔥 |
-| Albert Okwuegbunam | TE | LV | DEN | 7.8 | 6.0 |  |  | 30 | Low |  |
-| Mike Gesicki | TE | CIN | CAR | 7.7 | 3.7 | 10% | 1 | 8 | Med |  |
-| Juwan Johnson | TE | NO | TB | 7.6 | 3.8 | 12% | 1 | 3 | High |  |
-| Tommy Tremble | TE | CAR | CIN | 10.3 | 5.5 | 16% | 1 | 11 | High | 🔥 |
-| Kevin Austin Jr. | WR | NO | TB | 9.6 | 4.6 |  |  | 16 | Low |  |
-| Omar Cooper Jr. | WR | NYJ | ARI | 9.5 | 4.4 | 14% | 3 | 21 | Med | 🔥 |
-| Chris Godwin Jr. | WR | TB | NO | 9.3 | 5.0 | 15% | 2 | 10 | High |  |
-| Konata Mumpfield | WR | LA | DAL | 10.9 | 5.2 | 19% | 1 | 4 | High | 🔥 |
-| Harrison Wallace III | WR | ARI | NYJ | 10.6 | 6.1 | 20% | 1 | 24 | Med |  |
-| Caleb Douglas | WR | MIA | GB | 10.4 | 6.7 | 24% | 1 | 22 | High | 🔥 |
+| Justin Herbert | QB | LAC | MIA | 19.3 | 4.6 |  | 1 | 6 | High |  |
+| J.J. McCarthy | QB | NYG | DET | 17.7 | 3.0 |  | 1 | 11 | High |  |
+| Shedeur Sanders | QB | CLE | BAL | 17.7 | 4.2 |  | 1 | 2 | Med |  |
+| Malik Willis | QB | MIA | LAC | 17.4 | 5.7 |  | 1 | 13 | High |  |
+| Andy Dalton | QB | ATL | TB | 16.8 | 1.7 |  | 2 | 21 | Med |  |
+| Spencer Rattler | QB | NO | ARI | 15.5 | 3.8 |  | 2 | 27 | High | 🔥 |
+| Samaje Perine | RB | CIN | IND | 9.3 | 10.8 | 34% | 2 | 31 | Med | 🔥 |
+| Jordan Mason | RB | MIN | WAS | 8.5 | 14.7 | 45% | 1 | 26 | High |  |
+| Devin Neal | RB | WAS | MIN | 11.6 | 8.4 |  |  | 20 | Low |  |
+| Dameon Pierce | RB | CHI | GB | 10.4 | 3.0 |  |  | 11 | Low |  |
+| Justice Hill | RB | BAL | CLE | 10.1 | 10.0 | 26% | 2 | 19 | Med | 🔥 |
+| Jawhar Jordan | RB | HOU | PHI | 10.0 | 11.8 | 35% |  | 9 | Med |  |
+| Hunter Henry | TE | NE | NYJ | 9.2 | 4.5 | 15% | 1 | 5 | High |  |
+| Juwan Johnson | TE | NO | ARI | 8.6 | 4.1 | 14% | 1 | 7 | Med | 🔥 |
+| Greg Dulcich | TE | MIA | LAC | 8.5 | 4.3 | 16% | 1 | 8 | High |  |
+| Gunnar Helm | TE | TEN | LV | 8.5 | 4.6 | 14% | 1 | 12 | High | 🔥 |
+| Albert Okwuegbunam | TE | LV | TEN | 8.1 | 6.0 |  |  | 25 | Low |  |
+| Jonnu Smith | TE | GB | CHI | 7.6 | 4.0 | 12% | 1 | 26 | Low |  |
+| Quentin Johnston | WR | LAC | MIA | 9.6 | 4.8 | 16% | 2 | 8 | Med | 🔥 |
+| Malachi Fields | WR | NYG | DET | 9.3 | 5.1 | 17% | 2 | 6 | Med |  |
+| Harrison Wallace III | WR | ARI | NO | 12.5 | 7.1 | 23% | 1 | 14 | High |  |
+| Elic Ayomanor | WR | TEN | LV | 11.3 | 5.7 | 18% | 2 | 2 | Med | 🔥 |
+| Caleb Douglas | WR | MIA | LAC | 11.1 | 6.6 | 24% | 1 | 27 | Med | 🔥 |
+| Xavier Restrepo | WR | TEN | LV | 10.9 | 5.0 | 15% | 3 | 2 | Med | 🔥 |
 
 
 ## Dynasty watchlist — young, ascending, unrostered here
 
 | Player | Pos | Tm | Age | Yrs | Depth | Snap% | Why |
 |---|---|---|---|---|---|---|---|
-| Raheim Sanders | RB | CLE | 24.5 | 1 | 2 (was 2) | 29% | RB2 on depth chart; snap share trending +44%/wk; age 24 |
-| Chris Brooks | RB | GB | 26.9 | 3 | 2 (was 2) | 38% | RB2 on depth chart; snap share trending +26%/wk; age 27 |
-| Marvin Harrison Jr. | WR | HOU | 24.4 | 2 | 3 (was 3) | 64% | WR3 on depth chart; snap share trending +25%/wk; team passes #2; age 24 |
-| Mitchell Evans | TE | CAR | 23.6 | 1 | 3 (was 3) | 50% | TE3 on depth chart; snap share trending +25%/wk; team passes #5; age 24 |
-| Elic Ayomanor | WR | TEN | 23.5 | 1 | 2 (was 2) | 70% | WR2 on depth chart; snap share trending +17%/wk; team passes #16; age 24 |
-| Jordyn Tyson | WR | NO | 22.4 | 0 | 2 (was 2) | 66% | WR2 on depth chart; snap share trending +15%/wk; team passes #1; age 22 |
-| Xavier Restrepo | WR | TEN | 24.7 | 1 | 3 (was 3) | 59% | WR3 on depth chart; snap share trending +14%/wk; team passes #16; age 25 |
-| Kaytron Allen | RB | MIA | 23.9 | 0 | 3 (was 3) | 34% | RB3 on depth chart; snap share trending +13%/wk; age 24 |
-| Lan Larison | RB | NE | 25.2 | 1 | 3 (was 3) | 6% | RB3 on depth chart; snap share trending +13%/wk; age 25 |
-| Jonathon Brooks | RB | CAR | 23.4 | 2 | 2 (was 2) | 21% | RB2 on depth chart; snap share trending +10%/wk; age 23 |
-| Savion Williams | WR | GB | 25.1 | 1 | 3 (was 3) | 60% | WR3 on depth chart; snap share trending +5%/wk; team passes #6; age 25 |
-| Jordan James | RB | SF | 22.7 | 1 | 3 (was 3) | 3% | RB3 on depth chart; snap share trending +5%/wk; age 23 |
-| Sam Roush | TE | CHI | 23.3 | 0 | 2 (was 2) | 85% | TE2 on depth chart; team passes #11; age 23 |
-| Kaelon Black | RB | SF | 25.2 | 0 | 2 (was 2) | 23% | RB2 on depth chart; age 25 |
-| Nicholas Singleton | RB | TEN | 23.0 | 0 | 2 (was 2) | 8% | RB2 on depth chart; age 23 |
+| Raheim Sanders | RB | CLE | 24.5 | 1 | 3 (was 2) | 34% | RB3 on depth chart; snap share trending +19%/wk; age 24 |
+| Elic Ayomanor | WR | TEN | 23.6 | 1 | 2 (was 2) | 80% | WR2 on depth chart; snap share trending +18%/wk; team passes #15; age 24 |
+| Xavier Restrepo | WR | TEN | 24.7 | 1 | 3 (was 3) | 68% | WR3 on depth chart; snap share trending +16%/wk; team passes #15; age 25 |
+| Roman Wilson | WR | PIT | 25.5 | 2 | 4 (was 5) | 16% | WR4 on depth chart; up from 5; snap share trending +14%/wk; team passes #8; age 26 |
+| Mike Washington Jr. | RB | LV | 23.5 | 0 | 2 (was 2) | 26% | RB2 on depth chart; snap share trending +11%/wk; age 24 |
+| Devin Culp | TE | MIN | 26.9 | 2 | 3 (was 3) | 11% | TE3 on depth chart; snap share trending +9%/wk; team passes #16; age 27 |
+| Kaytron Allen | RB | MIA | 24.0 | 0 | 3 (was 3) | 38% | RB3 on depth chart; snap share trending +8%/wk; age 24 |
+| Reggie Virgil | WR | ARI | 22.6 | 0 | 2 (was 2) | 70% | WR2 on depth chart; snap share trending +8%/wk; team passes #6; age 23 |
+| CJ Daniels | WR | LA | 25.0 | 0 | 3 (was 4) | 28% | WR3 on depth chart; up from 4; snap share trending +7%/wk; team passes #8; age 25 |
+| Mitchell Evans | TE | CAR | 23.6 | 1 | 3 (was 3) | 51% | TE3 on depth chart; snap share trending +6%/wk; team passes #4; age 24 |
+| Jonathon Brooks | RB | CAR | 23.4 | 2 | 2 (was 2) | 23% | RB2 on depth chart; snap share trending +6%/wk; age 23 |
+| Michael Mayer | TE | LV | 25.5 | 3 | 2 (was 2) | 78% | TE2 on depth chart; snap share trending +6%/wk; team passes #11; age 26 |
+| Brevyn Spann-Ford | TE | DAL | 27.0 | 2 | 2 (was 2) | 80% | TE2 on depth chart; snap share trending +6%/wk; team passes #5; age 27 |
+| Max Klare | TE | LA | 23.5 | 0 | 3 (was 3) | 48% | TE3 on depth chart; snap share trending +6%/wk; team passes #8; age 24 |
+| Jordyn Tyson | WR | NO | 22.4 | 0 | 2 (was 2) | 67% | WR2 on depth chart; snap share trending +6%/wk; team passes #2; age 22 |
 
 
 ## Ask me

@@ -2,17 +2,17 @@
 
 ## Summary
 
-- Gate: MET, 11 of 6 completed weeks scored (model minus Sleeper +0.004 pick accuracy).
-- Pick accuracy, pooled on identical rows: model 0.674, sleeper 0.670, e_pts 0.664.
-- Lineup efficiency (points / hindsight-best lineup, pooled over 40 league-weeks): e_pts 83.0%, model 85.4%, sleeper 83.9%, call 83.9%, actual 92.0%.
-- Offense-only efficiency (QB/RB/WR/TE, the like-for-like number): e_pts 84.2%, model 86.7%, sleeper 85.2%, call 85.2%, actual 84.0%.
-- Lineup wins (highest total of e_pts / model / sleeper / call): e_pts 23, model 27, sleeper 23, call 26.
+- Gate: MET, 12 of 6 completed weeks scored (model minus Sleeper +0.004 pick accuracy).
+- Pick accuracy, pooled on identical rows: model 0.675, sleeper 0.671, e_pts 0.665.
+- Lineup efficiency (points / hindsight-best lineup, pooled over 44 league-weeks): e_pts 83.3%, model 85.4%, sleeper 84.3%, call 84.2%, actual 92.1%.
+- Offense-only efficiency (QB/RB/WR/TE, the like-for-like number): e_pts 84.2%, model 86.4%, sleeper 85.2%, call 85.2%, actual 83.9%.
+- Lineup wins (highest total of e_pts / model / sleeper / call): e_pts 25, model 28, sleeper 26, call 29.
 
 **Adoption gate: the model earns recipe preference only when it beats Sleeper's projection on pick accuracy over at least 6 completed 2026 weeks.**
 
-**Gate status: MET.** 11 of 6 completed weeks scored (2026 wk4, 2026 wk5, 2026 wk6, 2026 wk7, 2026 wk8, 2026 wk9, 2026 wk10, 2026 wk11, 2026 wk12, 2026 wk13, 2026 wk14). Pooled pick accuracy on identical rows: model (E_pts_model) 0.674, Sleeper 0.670 (difference 0.004). 
+**Gate status: MET.** 12 of 6 completed weeks scored (2026 wk4, 2026 wk5, 2026 wk6, 2026 wk7, 2026 wk8, 2026 wk9, 2026 wk10, 2026 wk11, 2026 wk12, 2026 wk13, 2026 wk14, 2026 wk15). Pooled pick accuracy on identical rows: model (E_pts_model) 0.675, Sleeper 0.671 (difference 0.004). 
 
-Week-blocked 95% interval for that difference: [-0.005, +0.014] (informational; the gate is the point estimate over 6+ weeks, as written).
+Week-blocked 95% interval for that difference: [-0.005, +0.012] (informational; the gate is the point estimate over 6+ weeks, as written).
 
 ## What is scored
 
@@ -32,11 +32,11 @@ Metrics: **pick accuracy** = over all same-position pairs in a league-week with 
 
 | comparator | players | pairs | pick accuracy | Spearman |
 |---|---|---|---|---|
-| `model_components` | 6608 | 145985 | 0.674 | 0.428 |
-| `model_flat` | 6608 | 145985 | 0.670 | 0.419 |
-| `model_blend` | 6608 | 145985 | 0.673 | 0.426 |
-| `sleeper` | 6608 | 145985 | 0.670 | 0.423 |
-| `e_pts` | 6608 | 145985 | 0.664 | 0.390 |
+| `model_components` | 7292 | 163904 | 0.675 | 0.432 |
+| `model_flat` | 7292 | 163904 | 0.672 | 0.424 |
+| `model_blend` | 7292 | 163904 | 0.674 | 0.430 |
+| `sleeper` | 7292 | 163904 | 0.671 | 0.425 |
+| `e_pts` | 7292 | 163904 | 0.665 | 0.393 |
 
 ### By position
 
@@ -44,41 +44,41 @@ Metrics: **pick accuracy** = over all same-position pairs in a league-week with 
 
 | comparator | players | pairs | pick accuracy | Spearman |
 |---|---|---|---|---|
-| `model_components` | 1029 | 11915 | 0.619 | 0.330 |
-| `model_flat` | 1029 | 11915 | 0.623 | 0.338 |
-| `model_blend` | 1029 | 11915 | 0.623 | 0.340 |
-| `sleeper` | 1029 | 11915 | 0.632 | 0.355 |
-| `e_pts` | 1029 | 11915 | 0.603 | 0.284 |
+| `model_components` | 1123 | 13003 | 0.626 | 0.345 |
+| `model_flat` | 1123 | 13003 | 0.629 | 0.352 |
+| `model_blend` | 1123 | 13003 | 0.629 | 0.355 |
+| `sleeper` | 1123 | 13003 | 0.633 | 0.360 |
+| `e_pts` | 1123 | 13003 | 0.609 | 0.296 |
 
 **RB**
 
 | comparator | players | pairs | pick accuracy | Spearman |
 |---|---|---|---|---|
-| `model_components` | 1942 | 43087 | 0.710 | 0.559 |
-| `model_flat` | 1942 | 43087 | 0.707 | 0.555 |
-| `model_blend` | 1942 | 43087 | 0.712 | 0.564 |
-| `sleeper` | 1942 | 43087 | 0.705 | 0.550 |
-| `e_pts` | 1942 | 43087 | 0.704 | 0.544 |
+| `model_components` | 2151 | 48511 | 0.713 | 0.566 |
+| `model_flat` | 2151 | 48511 | 0.712 | 0.563 |
+| `model_blend` | 2151 | 48511 | 0.716 | 0.571 |
+| `sleeper` | 2151 | 48511 | 0.711 | 0.561 |
+| `e_pts` | 2151 | 48511 | 0.706 | 0.549 |
 
 **WR**
 
 | comparator | players | pairs | pick accuracy | Spearman |
 |---|---|---|---|---|
-| `model_components` | 2617 | 79111 | 0.671 | 0.470 |
-| `model_flat` | 2617 | 79111 | 0.666 | 0.460 |
-| `model_blend` | 2617 | 79111 | 0.669 | 0.468 |
-| `sleeper` | 2617 | 79111 | 0.665 | 0.457 |
-| `e_pts` | 2617 | 79111 | 0.661 | 0.445 |
+| `model_components` | 2901 | 89335 | 0.669 | 0.467 |
+| `model_flat` | 2901 | 89335 | 0.665 | 0.458 |
+| `model_blend` | 2901 | 89335 | 0.667 | 0.465 |
+| `sleeper` | 2901 | 89335 | 0.664 | 0.454 |
+| `e_pts` | 2901 | 89335 | 0.660 | 0.444 |
 
 **TE**
 
 | comparator | players | pairs | pick accuracy | Spearman |
 |---|---|---|---|---|
-| `model_components` | 1020 | 11872 | 0.623 | 0.354 |
-| `model_flat` | 1020 | 11872 | 0.611 | 0.324 |
-| `model_blend` | 1020 | 11872 | 0.614 | 0.331 |
-| `sleeper` | 1020 | 11872 | 0.614 | 0.331 |
-| `e_pts` | 1020 | 11872 | 0.600 | 0.288 |
+| `model_components` | 1117 | 13055 | 0.621 | 0.349 |
+| `model_flat` | 1117 | 13055 | 0.609 | 0.322 |
+| `model_blend` | 1117 | 13055 | 0.612 | 0.328 |
+| `sleeper` | 1117 | 13055 | 0.610 | 0.326 |
+| `e_pts` | 1117 | 13055 | 0.598 | 0.284 |
 
 ### By week (pick accuracy, pooled over leagues)
 
@@ -95,15 +95,16 @@ Metrics: **pick accuracy** = over all same-position pairs in a league-week with 
 | 2026 wk12 | 0.694 | 0.686 | 0.691 | 0.698 | 0.693 |
 | 2026 wk13 | 0.673 | 0.660 | 0.667 | 0.671 | 0.654 |
 | 2026 wk14 | 0.693 | 0.689 | 0.691 | 0.676 | 0.673 |
+| 2026 wk15 | 0.679 | 0.683 | 0.682 | 0.681 | 0.674 |
 
 ### By league (pick accuracy, pooled over weeks)
 
 | league | model_components | model_flat | model_blend | sleeper | e_pts |
 |---|---|---|---|---|---|
-| gooma-s-family-league | 0.672 | 0.666 | 0.670 | 0.668 | 0.660 |
-| james-gregg-espn | 0.649 | 0.644 | 0.647 | 0.643 | 0.635 |
-| we-can-think-of-something-funny | 0.688 | 0.685 | 0.688 | 0.684 | 0.678 |
-| where-you-at | 0.673 | 0.670 | 0.672 | 0.669 | 0.665 |
+| gooma-s-family-league | 0.672 | 0.668 | 0.671 | 0.668 | 0.661 |
+| james-gregg-espn | 0.652 | 0.648 | 0.651 | 0.647 | 0.638 |
+| we-can-think-of-something-funny | 0.688 | 0.685 | 0.687 | 0.685 | 0.678 |
+| where-you-at | 0.673 | 0.671 | 0.674 | 0.670 | 0.666 |
 
 ## Coverage
 
@@ -122,6 +123,7 @@ Played rostered skill players per week (summed over leagues), how many had a mod
 | 2026 | 12 | 657 | 651 | 647 |
 | 2026 | 13 | 596 | 575 | 571 |
 | 2026 | 14 | 653 | 640 | 639 |
+| 2026 | 15 | 694 | 689 | 684 |
 
 ## Which comparators exist
 
@@ -173,10 +175,14 @@ Non-blank frozen values per league-week in `data/model_pts.csv` (the actual-poin
 | 2026 | 14 | james-gregg-espn | 467 | 138 | 467 | 467 | 467 | 394 | 446 |
 | 2026 | 14 | we-can-think-of-something-funny | 467 | 246 | 467 | 467 | 467 | 394 | 446 |
 | 2026 | 14 | where-you-at | 467 | 251 | 467 | 467 | 467 | 394 | 446 |
-| 2026 | 15 | gooma-s-family-league | 509 | 0 | 509 | 509 | 509 | 425 | 482 |
-| 2026 | 15 | james-gregg-espn | 509 | 0 | 509 | 509 | 509 | 425 | 482 |
-| 2026 | 15 | we-can-think-of-something-funny | 509 | 0 | 509 | 509 | 509 | 425 | 482 |
-| 2026 | 15 | where-you-at | 509 | 0 | 509 | 509 | 509 | 425 | 482 |
+| 2026 | 15 | gooma-s-family-league | 509 | 219 | 509 | 509 | 509 | 425 | 482 |
+| 2026 | 15 | james-gregg-espn | 509 | 139 | 509 | 509 | 509 | 425 | 482 |
+| 2026 | 15 | we-can-think-of-something-funny | 509 | 245 | 509 | 509 | 509 | 425 | 482 |
+| 2026 | 15 | where-you-at | 509 | 253 | 509 | 509 | 509 | 425 | 482 |
+| 2026 | 16 | gooma-s-family-league | 443 | 0 | 443 | 443 | 443 | 381 | 432 |
+| 2026 | 16 | james-gregg-espn | 443 | 0 | 443 | 443 | 443 | 381 | 432 |
+| 2026 | 16 | we-can-think-of-something-funny | 443 | 0 | 443 | 443 | 443 | 381 | 432 |
+| 2026 | 16 | where-you-at | 443 | 0 | 443 | 443 | 443 | 381 | 432 |
 
 ## Lineups: which number should pick my lineup
 
@@ -186,12 +192,12 @@ Each week the pipeline records four lineups per league: optimal by E_pts, by the
 
 | lineup | total points | offense points | efficiency | offense efficiency | league-weeks | wins | points vs actual |
 |---|---|---|---|---|---|---|---|
-| e_pts | 5420.9 | 5191.9 | 83.0% | 84.2% | 40 | 23 | -585.5 |
-| model | 5573.5 | 5344.5 | 85.4% | 86.7% | 40 | 27 | -432.9 |
-| sleeper | 5480.3 | 5251.3 | 83.9% | 85.2% | 40 | 23 | -526.2 |
-| call | 5477.3 | 5248.3 | 83.9% | 85.2% | 40 | 26 | -529.1 |
-| actual | 6006.4 | 5174.5 | 92.0% | 84.0% | 40 | - | - |
-| perfect | 6529.3 | 6162.3 | 100.0% | 100.0% | 40 | - | +522.8 |
+| e_pts | 5947.4 | 5674.9 | 83.3% | 84.2% | 44 | 25 | -624.2 |
+| model | 6094.4 | 5821.9 | 85.4% | 86.4% | 44 | 28 | -477.1 |
+| sleeper | 6014.1 | 5741.6 | 84.3% | 85.2% | 44 | 26 | -557.5 |
+| call | 6011.2 | 5738.7 | 84.2% | 85.2% | 44 | 29 | -560.3 |
+| actual | 6571.6 | 5652.0 | 92.1% | 83.9% | 44 | - | - |
+| perfect | 7136.6 | 6737.1 | 100.0% | 100.0% | 44 | - | +565.0 |
 
 ### gooma-s-family-league
 
@@ -207,8 +213,9 @@ Each week the pipeline records four lineups per league: optimal by E_pts, by the
 | 2026 wk12 | 133.6 (85.0%) | 133.6 (85.0%) | 133.6 (85.0%) | 133.6 (85.0%) | 155.1 (98.7%) | 157.2 (100.0%) | e_pts / model / sleeper / call |
 | 2026 wk13 | 108.2 (99.6%) | 108.2 (99.6%) | 108.2 (99.6%) | 108.2 (99.6%) | 113.4 (104.4%) | 108.6 (100.0%) | e_pts / model / sleeper / call |
 | 2026 wk14 | 120.0 (78.6%) | 125.0 (81.9%) | 118.4 (77.6%) | 125.0 (81.9%) | 132.4 (86.8%) | 152.6 (100.0%) | model / call |
+| 2026 wk15 | 127.3 (95.9%) | 124.9 (94.1%) | 127.3 (95.9%) | 127.3 (95.9%) | 129.9 (97.9%) | 132.7 (100.0%) | e_pts / sleeper / call |
 
-Selected team efficiency, season to date (points / hindsight-best lineup): e_pts 85.3% (offense 85.3%), model 89.0% (offense 89.0%), sleeper 87.6% (offense 87.6%), call 87.1% (offense 87.1%), actual 93.7% (offense 85.7%).
+Selected team efficiency, season to date (points / hindsight-best lineup): e_pts 86.1% (offense 86.1%), model 89.4% (offense 89.4%), sleeper 88.2% (offense 88.2%), call 87.8% (offense 87.8%), actual 94.0% (offense 86.3%).
 
 ### james-gregg-espn
 
@@ -224,8 +231,9 @@ Selected team efficiency, season to date (points / hindsight-best lineup): e_pts
 | 2026 wk12 | 125.9 (81.9%) | 125.9 (81.9%) | 125.9 (81.9%) | 125.9 (81.9%) | 109.9 (71.5%) | 153.7 (100.0%) | e_pts / model / sleeper / call |
 | 2026 wk13 | 111.7 (88.2%) | 111.7 (88.2%) | 111.7 (88.2%) | 111.7 (88.2%) | 118.7 (93.7%) | 126.7 (100.0%) | e_pts / model / sleeper / call |
 | 2026 wk14 | 117.3 (90.6%) | 116.5 (90.0%) | 117.3 (90.6%) | 117.3 (90.6%) | 129.9 (100.4%) | 129.4 (100.0%) | e_pts / sleeper / call |
+| 2026 wk15 | 63.9 (69.5%) | 63.9 (69.5%) | 74.4 (80.9%) | 63.9 (69.5%) | 85.9 (93.4%) | 92.0 (100.0%) | sleeper |
 
-Selected team efficiency, season to date (points / hindsight-best lineup): e_pts 83.0% (offense 83.0%), model 82.9% (offense 82.9%), sleeper 84.4% (offense 84.4%), call 84.2% (offense 84.2%), actual 93.6% (offense 83.0%).
+Selected team efficiency, season to date (points / hindsight-best lineup): e_pts 82.1% (offense 82.1%), model 82.0% (offense 82.0%), sleeper 84.1% (offense 84.1%), call 83.2% (offense 83.2%), actual 93.6% (offense 82.0%).
 
 ### we-can-think-of-something-funny
 
@@ -241,8 +249,9 @@ Selected team efficiency, season to date (points / hindsight-best lineup): e_pts
 | 2026 wk12 | 178.1 (82.7%) | 192.5 (89.3%) | 192.5 (89.3%) | 178.1 (82.7%) | 176.2 (81.8%) | 215.4 (100.0%) | model / sleeper |
 | 2026 wk13 | 204.2 (94.0%) | 204.2 (94.0%) | 204.2 (94.0%) | 204.2 (94.0%) | 211.9 (97.6%) | 217.2 (100.0%) | e_pts / model / sleeper / call |
 | 2026 wk14 | 197.9 (95.0%) | 197.9 (95.0%) | 189.0 (90.7%) | 197.9 (95.0%) | 201.1 (96.5%) | 208.4 (100.0%) | e_pts / model / call |
+| 2026 wk15 | 201.1 (89.5%) | 190.5 (84.7%) | 190.5 (84.7%) | 201.1 (89.5%) | 212.7 (94.6%) | 224.8 (100.0%) | e_pts / call |
 
-Selected team efficiency, season to date (points / hindsight-best lineup): e_pts 86.0% (offense 86.0%), model 89.1% (offense 89.1%), sleeper 86.4% (offense 86.4%), call 87.3% (offense 87.3%), actual 92.2% (offense 85.2%).
+Selected team efficiency, season to date (points / hindsight-best lineup): e_pts 86.4% (offense 86.4%), model 88.7% (offense 88.7%), sleeper 86.3% (offense 86.3%), call 87.5% (offense 87.5%), actual 92.4% (offense 85.2%).
 
 ### where-you-at
 
@@ -258,8 +267,9 @@ Selected team efficiency, season to date (points / hindsight-best lineup): e_pts
 | 2026 wk12 | 108.0 (65.2%) | 135.1 (81.6%) | 121.9 (73.7%) | 108.0 (65.2%) | 128.6 (77.7%) | 165.5 (100.0%) | model |
 | 2026 wk13 | 143.0 (111.9%) | 134.4 (105.2%) | 134.4 (105.2%) | 134.4 (105.2%) | 114.4 (89.5%) | 127.8 (100.0%) | e_pts |
 | 2026 wk14 | 135.4 (95.6%) | 135.4 (95.6%) | 135.4 (95.6%) | 135.4 (95.6%) | 140.4 (99.2%) | 141.6 (100.0%) | e_pts / model / sleeper / call |
+| 2026 wk15 | 134.1 (85.0%) | 141.6 (89.8%) | 141.6 (89.8%) | 141.6 (89.8%) | 136.6 (86.6%) | 157.7 (100.0%) | model / sleeper / call |
 
-Selected team efficiency, season to date (points / hindsight-best lineup): e_pts 76.8% (offense 81.2%), model 78.8% (offense 83.7%), sleeper 76.8% (offense 81.1%), call 76.1% (offense 80.2%), actual 88.8% (offense 80.8%).
+Selected team efficiency, season to date (points / hindsight-best lineup): e_pts 77.6% (offense 80.3%), model 79.8% (offense 83.2%), sleeper 78.0% (offense 80.8%), call 77.3% (offense 80.0%), actual 88.6% (offense 80.5%).
 
 (b) = backfilled week (12 league-weeks): built after the fact from the pre-game roster snapshot and the predictions frozen before kickoff in `data/model_pts.csv`. Backfilled `call` lineups had no status rule (no historical practice / play_prob), and K / DEF / IDP slots have no frozen projection, so they are empty there. A league-week where a serve at kickoff overwrote the frozen rows (under 80% of his projected offensive players still frozen) is not backfilled.
 
