@@ -1,7 +1,7 @@
 # Average Joes — 2026 Week 16
 
 redraft · 17 roster slots  
-Generated 2026-12-22 23:29 UTC · baselines: 2026 only · lineup as of 2026-12-22T23:30:18Z
+Generated 2026-12-22 23:56 UTC · baselines: 2026 only · lineup as of 2026-12-22T23:57:31Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -87,21 +87,21 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 
 | Player | Pos | Tm | Age | Yrs | Depth | Snap% | Why |
 |---|---|---|---|---|---|---|---|
-| Raheim Sanders | RB | CLE | 24.5 | 1 | 3 (was 2) | 34% | RB3 on depth chart; snap share trending +19%/wk; age 24 |
+| Raheim Sanders | RB | CLE | 24.5 | 1 | 3 (was 3) | 34% | RB3 on depth chart; snap share trending +19%/wk; age 24 |
 | Elic Ayomanor | WR | TEN | 23.6 | 1 | 2 (was 2) | 80% | WR2 on depth chart; snap share trending +18%/wk; team passes #15; age 24 |
 | Xavier Restrepo | WR | TEN | 24.7 | 1 | 3 (was 3) | 68% | WR3 on depth chart; snap share trending +16%/wk; team passes #15; age 25 |
-| Roman Wilson | WR | PIT | 25.5 | 2 | 4 (was 5) | 16% | WR4 on depth chart; up from 5; snap share trending +14%/wk; team passes #8; age 26 |
 | Mike Washington Jr. | RB | LV | 23.5 | 0 | 2 (was 2) | 26% | RB2 on depth chart; snap share trending +11%/wk; age 24 |
 | Devin Culp | TE | MIN | 26.9 | 2 | 3 (was 3) | 11% | TE3 on depth chart; snap share trending +9%/wk; team passes #16; age 27 |
 | Kaytron Allen | RB | MIA | 24.0 | 0 | 3 (was 3) | 38% | RB3 on depth chart; snap share trending +8%/wk; age 24 |
 | Reggie Virgil | WR | ARI | 22.6 | 0 | 2 (was 2) | 70% | WR2 on depth chart; snap share trending +8%/wk; team passes #6; age 23 |
-| CJ Daniels | WR | LA | 25.0 | 0 | 3 (was 4) | 28% | WR3 on depth chart; up from 4; snap share trending +7%/wk; team passes #8; age 25 |
+| CJ Daniels | WR | LA | 25.0 | 0 | 3 (was 3) | 28% | WR3 on depth chart; snap share trending +7%/wk; team passes #8; age 25 |
 | Mitchell Evans | TE | CAR | 23.6 | 1 | 3 (was 3) | 51% | TE3 on depth chart; snap share trending +6%/wk; team passes #4; age 24 |
 | Jonathon Brooks | RB | CAR | 23.4 | 2 | 2 (was 2) | 23% | RB2 on depth chart; snap share trending +6%/wk; age 23 |
 | Michael Mayer | TE | LV | 25.5 | 3 | 2 (was 2) | 78% | TE2 on depth chart; snap share trending +6%/wk; team passes #11; age 26 |
 | Brevyn Spann-Ford | TE | DAL | 27.0 | 2 | 2 (was 2) | 80% | TE2 on depth chart; snap share trending +6%/wk; team passes #5; age 27 |
 | Max Klare | TE | LA | 23.5 | 0 | 3 (was 3) | 48% | TE3 on depth chart; snap share trending +6%/wk; team passes #8; age 24 |
 | Jordyn Tyson | WR | NO | 22.4 | 0 | 2 (was 2) | 67% | WR2 on depth chart; snap share trending +6%/wk; team passes #2; age 22 |
+| Josh Williams | RB | TB | 26.5 | 1 | 3 (was 3) | 29% | RB3 on depth chart; snap share trending +5%/wk; age 26 |
 
 
 ## Ask me

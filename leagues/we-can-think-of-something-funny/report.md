@@ -1,7 +1,7 @@
 # We can think of something funny — 2026 Week 16
 
 dynasty · 31 roster slots  
-Generated 2026-12-22 23:29 UTC · baselines: 2026 only · lineup as of 2026-12-22T23:30:01Z
+Generated 2026-12-22 23:56 UTC · baselines: 2026 only · lineup as of 2026-12-22T23:57:10Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -121,10 +121,9 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Player | Pos | Tm | Age | Yrs | Depth | Snap% | Why |
 |---|---|---|---|---|---|---|---|
 | Xavier Restrepo | WR | TEN | 24.7 | 1 | 3 (was 3) | 68% | WR3 on depth chart; snap share trending +16%/wk; team passes #15; age 25 |
-| Roman Wilson | WR | PIT | 25.5 | 2 | 4 (was 5) | 16% | WR4 on depth chart; up from 5; snap share trending +14%/wk; team passes #8; age 26 |
 | Devin Culp | TE | MIN | 26.9 | 2 | 3 (was 3) | 11% | TE3 on depth chart; snap share trending +9%/wk; team passes #16; age 27 |
 | Kaytron Allen | RB | MIA | 24.0 | 0 | 3 (was 3) | 38% | RB3 on depth chart; snap share trending +8%/wk; age 24 |
-| CJ Daniels | WR | LA | 25.0 | 0 | 3 (was 4) | 28% | WR3 on depth chart; up from 4; snap share trending +7%/wk; team passes #8; age 25 |
+| CJ Daniels | WR | LA | 25.0 | 0 | 3 (was 3) | 28% | WR3 on depth chart; snap share trending +7%/wk; team passes #8; age 25 |
 | Mitchell Evans | TE | CAR | 23.6 | 1 | 3 (was 3) | 51% | TE3 on depth chart; snap share trending +6%/wk; team passes #4; age 24 |
 | Brevyn Spann-Ford | TE | DAL | 27.0 | 2 | 2 (was 2) | 80% | TE2 on depth chart; snap share trending +6%/wk; team passes #5; age 27 |
 | Max Klare | TE | LA | 23.5 | 0 | 3 (was 3) | 48% | TE3 on depth chart; snap share trending +6%/wk; team passes #8; age 24 |
@@ -135,6 +134,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Sam Roush | TE | CHI | 23.3 | 0 | 2 (was 2) | 85% | TE2 on depth chart; team passes #10; age 23 |
 | Savion Williams | WR | GB | 25.1 | 1 | 3 (was 3) | 62% | WR3 on depth chart; team passes #6; age 25 |
 | Trevor Etienne | RB | CAR | 22.5 | 1 | 3 (was 3) | 2% | RB3 on depth chart; age 22 |
+| Will Shipley | RB | PHI | 24.3 | 2 | 2 (was 2) | 41% | RB2 on depth chart; age 24 |
 
 
 ## Ask me

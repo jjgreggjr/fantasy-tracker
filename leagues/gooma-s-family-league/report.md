@@ -1,7 +1,7 @@
 # Gooma's Family League — 2026 Week 16
 
 redraft · 20 roster slots  
-Generated 2026-12-22 23:29 UTC · baselines: 2026 only · lineup as of 2026-12-22T23:30:00Z
+Generated 2026-12-22 23:56 UTC · baselines: 2026 only · lineup as of 2026-12-22T23:57:09Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -112,11 +112,10 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 
 | Player | Pos | Tm | Age | Yrs | Depth | Snap% | Why |
 |---|---|---|---|---|---|---|---|
-| Roman Wilson | WR | PIT | 25.5 | 2 | 4 (was 5) | 16% | WR4 on depth chart; up from 5; snap share trending +14%/wk; team passes #8; age 26 |
 | Devin Culp | TE | MIN | 26.9 | 2 | 3 (was 3) | 11% | TE3 on depth chart; snap share trending +9%/wk; team passes #16; age 27 |
 | Kaytron Allen | RB | MIA | 24.0 | 0 | 3 (was 3) | 38% | RB3 on depth chart; snap share trending +8%/wk; age 24 |
 | Reggie Virgil | WR | ARI | 22.6 | 0 | 2 (was 2) | 70% | WR2 on depth chart; snap share trending +8%/wk; team passes #6; age 23 |
-| CJ Daniels | WR | LA | 25.0 | 0 | 3 (was 4) | 28% | WR3 on depth chart; up from 4; snap share trending +7%/wk; team passes #8; age 25 |
+| CJ Daniels | WR | LA | 25.0 | 0 | 3 (was 3) | 28% | WR3 on depth chart; snap share trending +7%/wk; team passes #8; age 25 |
 | Mitchell Evans | TE | CAR | 23.6 | 1 | 3 (was 3) | 51% | TE3 on depth chart; snap share trending +6%/wk; team passes #4; age 24 |
 | Brevyn Spann-Ford | TE | DAL | 27.0 | 2 | 2 (was 2) | 80% | TE2 on depth chart; snap share trending +6%/wk; team passes #5; age 27 |
 | Max Klare | TE | LA | 23.5 | 0 | 3 (was 3) | 48% | TE3 on depth chart; snap share trending +6%/wk; team passes #8; age 24 |
@@ -127,6 +126,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Kaelon Black | RB | SF | 25.2 | 0 | 2 (was 2) | 23% | RB2 on depth chart; age 25 |
 | Savion Williams | WR | GB | 25.1 | 1 | 3 (was 3) | 62% | WR3 on depth chart; team passes #6; age 25 |
 | Nicholas Singleton | RB | TEN | 23.0 | 0 | 2 (was 2) | 8% | RB2 on depth chart; age 23 |
+| Trevor Etienne | RB | CAR | 22.5 | 1 | 3 (was 3) | 2% | RB3 on depth chart; age 22 |
 
 
 ## Ask me

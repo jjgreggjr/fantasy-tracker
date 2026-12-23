@@ -1,6 +1,6 @@
 # Week 16 digest — 2026
 
-Generated 2026-12-22 23:29 UTC  
+Generated 2026-12-22 23:56 UTC  
 Stats through: **Week 15** · Baselines: **2026 only**
 
 
@@ -11,9 +11,9 @@ Stats through: **Week 15** · Baselines: **2026 only**
 - 2025 baseline weeks: 18 weeks
 - players in dimension: 968
 - Sleeper players cache: 2026-12-22
-- projections: 892 players (Sleeper, 2026-12-22T23:30:08Z)
-- league rosters: 3 leagues, lineups read 2026-12-22T23:30:00Z
-- ESPN rosters: Average Joes (2026-12-22T23:30:18Z)
+- projections: 892 players (Sleeper, 2026-12-22T23:57:19Z)
+- league rosters: 3 leagues, lineups read 2026-12-22T23:57:09Z
+- ESPN rosters: Average Joes (2026-12-22T23:57:31Z)
 - status rows: 1625 players; 0 with practice reports
 - gameday inactives: 0 on the week 16 list (games not yet started)
 
