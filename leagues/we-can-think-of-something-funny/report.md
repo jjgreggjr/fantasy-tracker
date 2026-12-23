@@ -1,7 +1,7 @@
 # We can think of something funny — 2026 Week 16
 
 dynasty · 31 roster slots  
-Generated 2026-12-22 23:56 UTC · baselines: 2026 only · lineup as of 2026-12-22T23:57:10Z
+Generated 2026-12-23 19:53 UTC · baselines: 2026 only · lineup as of 2026-12-23T19:53:16Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -10,20 +10,18 @@ Generated 2026-12-22 23:56 UTC · baselines: 2026 only · lineup as of 2026-12-2
 
 A depth-chart rank can reflect *availability* rather than role. These are the cases where that is happening on your roster.
 
-- Ricky Pearsall: 22% of the volume ahead of him belongs to players unlikely to play (Mike Evans (out); Deebo Samuel (questionable); Keenan Allen (healthy); Demarcus Robinson (healthy); Jordan Watkins (healthy); Brandin Cooks (out); Jacob Cowing (out); De'Zhaun Stribling (ir); Christian Kirk (ir))
-- Quinshon Judkins: OUT (Concussion) — his depth rank of 1 reflects that, not his role
 - Jayden Reed: IR (Neck) — his depth rank of 7 reflects that, not his role
 - Jaylin Noel: IR (Toe) — his depth rank of 8 reflects that, not his role
 - TreVeyon Henderson: IR (Illness) — his depth rank of 4 reflects that, not his role
-- Zach Charbonnet: OUT (Concussion) — his depth rank of 1 reflects that, not his role
 - Ricky Pearsall: IR (Knee - PCL) — his depth rank of 10 reflects that, not his role
-- Carnell Tate: OUT (Ankle) — his depth rank of 1 reflects that, not his role
-- Quinshon Judkins: REPEAT DNP — 0 opportunities in weeks 14,15 and no Full practice this week (play_prob 0.00; E_pts blanked)
+- Quinshon Judkins: REPEAT DNP — 0 opportunities in weeks 14,15 and no Full practice this week (play_prob 0.25)
 - Jayden Reed: REPEAT DNP — 0 opportunities in weeks 14,15 and no Full practice this week (play_prob 0.00; E_pts blanked)
 - Jaylin Noel: REPEAT DNP — 0 opportunities in weeks 14,15 and no Full practice this week (play_prob 0.00; E_pts blanked)
 - TreVeyon Henderson: REPEAT DNP — 0 opportunities in weeks 14,15 and no Full practice this week (play_prob 0.00; E_pts blanked)
 - Ricky Pearsall: REPEAT DNP — 0 opportunities in weeks 14,15 and no Full practice this week (play_prob 0.00; E_pts blanked)
 - Kyle Pitts Sr.: new QB1: Daniel Jones (was Andy Dalton) — re-check his role before trusting E_pts
+- Makai Lemon: new QB1: Tanner McKee (was Joe Milton III) — re-check his role before trusting E_pts
+- DK Metcalf: new QB1: Will Howard (was Mason Rudolph) — re-check his role before trusting E_pts
 
 
 ## Your roster
@@ -32,32 +30,32 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 |---|---|---|---|---|---|---|---|---|---|---|
 | Bo Nix | QB | DEN | BUF | 18.2 | 4.2 |  | 1 | 3 | High |  |
 | Carson Beck | QB | ARI | NO | 14.4 | 2.3 |  | 1 | 12 | Med |  |
-| Matthew Stafford | QB | LA | SEA | 11.3 | 1.3 |  | 1 | 22 | Med |  |
-| Bhayshul Tuten | RB | JAX | DAL | 17.5 | 17.4 | 53% | 1 | 5 | High |  |
-| Tony Pollard | RB | TEN | LV | 17.5 | 21.6 | 76% | 1 | 24 | High |  |
+| Matthew Stafford | QB | LA | SEA | 11.3 | 1.4 |  | 1 | 22 | Med |  |
+| Bhayshul Tuten | RB | JAX | DAL | 17.6 | 17.4 | 53% | 1 | 5 | High |  |
+| Tony Pollard | RB | TEN | LV | 17.4 | 21.5 | 76% | 1 | 24 | High |  |
 | D'Andre Swift | RB | CHI | GB | 13.5 | 15.2 | 43% | 1 | 11 | High |  |
 | Breece Hall | RB | NYJ | NE | 12.0 | 14.9 | 43% | 1 | 14 | High |  |
-| Mike Washington Jr. | RB | LV | TEN | 7.6 | 9.1 | 29% | 2 | 16 | High |  |
+| Zach Charbonnet | RB | SEA | LA | 11.6 | 18.9 | 47% | 1 | 25 | Med | QUESTIONABLE |
+| Mike Washington Jr. | RB | LV | TEN | 7.7 | 9.1 | 29% | 2 | 16 | High |  |
+| Quinshon Judkins | RB | CLE | BAL | 5.2 | 9.5 | 31% | 1 | 28 | Med | REPEAT_DNP |
 | Alvin Kamara | RB | NO | ARI | 3.4 | 4.0 | 10% | 3 | 7 | Med |  |
-| Zach Charbonnet | RB | SEA | LA |  |  | 47% | 1 | 25 | Low | OUT |
-| Quinshon Judkins | RB | CLE | BAL |  |  | 31% | 1 | 28 | Low | OUT |
 | TreVeyon Henderson | RB | NE | NYJ |  |  | 14% | 4 | 23 | Low | IR |
 | Harold Fannin Jr. | TE | CLE | BAL | 16.6 | 6.2 | 21% | 1 | 1 | High |  |
-| Kyle Pitts | TE | ATL | TB | 11.4 | 5.4 | 17% | 1 | 3 | High |  |
+| Kyle Pitts | TE | ATL | TB | 11.0 | 5.2 | 17% | 1 | 3 | High |  |
 | Dalton Kincaid | TE | BUF | DEN | 9.2 | 4.2 | 14% | 1 | 23 | High |  |
 | Michael Mayer | TE | LV | TEN | 8.4 | 3.8 | 13% | 2 | 25 | Med |  |
-| George Pickens | WR | DAL | JAX | 16.1 | 8.3 | 23% | 2 | 4 | High |  |
+| Carnell Tate | WR | TEN | LV | 16.3 | 7.3 | 23% | 1 | 2 | Med | QUESTIONABLE |
+| George Pickens | WR | DAL | JAX | 16.2 | 8.4 | 23% | 2 | 4 | High |  |
 | Chris Olave | WR | NO | ARI | 14.5 | 8.2 | 27% | 1 | 22 | High |  |
 | Rome Odunze | WR | CHI | GB | 12.8 | 7.1 | 22% | 1 | 25 | High |  |
-| Denzel Boston | WR | CLE | BAL | 11.9 | 6.1 | 20% | 2 | 7 | Low |  |
+| Denzel Boston | WR | CLE | BAL | 11.4 | 5.8 | 20% | 2 | 7 | Low |  |
 | DK Metcalf | WR | PIT | CAR | 10.1 | 6.5 | 23% | 1 | 1 | High |  |
-| Makai Lemon | WR | PHI | HOU | 6.7 | 5.1 | 18% | 2 | 31 | High |  |
-| Xavier Worthy | WR | KC | SF | 6.0 | 4.2 | 12% | 3 | 17 | Med |  |
+| Makai Lemon | WR | PHI | HOU | 6.3 | 5.1 | 18% | 2 | 31 | High |  |
+| Xavier Worthy | WR | KC | SF | 6.0 | 4.2 | 12% | 2 | 17 | Med |  |
 | Keon Coleman | WR | BUF | DEN | 5.5 | 3.9 | 13% | 3 | 30 | Med |  |
-| Rashid Shaheed | WR | SEA | LA | 5.4 | 4.4 | 13% | 2 | 20 | Low |  |
+| Rashid Shaheed | WR | SEA | LA | 5.4 | 4.4 | 12% | 2 | 20 | Low |  |
 | Tory Horton | WR | SEA | LA | 2.2 | 1.6 | 5% | 4 | 20 | Low |  |
 | Jaylin Noel | WR | HOU | PHI |  |  |  | 8 | 3 | Low | IR |
-| Carnell Tate | WR | TEN | LV |  |  | 23% | 1 | 2 | Low | OUT |
 | Ricky Pearsall | WR | SF | KC |  |  |  | 10 | 32 | Low | IR |
 | Jayden Reed | WR | GB | CHI |  |  |  | 7 | 5 | Low | IR |
 
@@ -66,24 +64,24 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 
 - **Bo Nix** — 4.2 exp opps (proj 4, recent 4) · QB1 · vs BUF (DvP 3, +10%) · TD regress +0.2 (season 4.1%/opp -> 4.2%) · High confidence
 - **Carson Beck** — 2.3 exp opps (proj 2, recent 1) · QB1 · vs NO (DvP 12, +4%) · TD regress -0.4 (season 5.0%/opp -> 4.7%) · Med confidence
-- **Matthew Stafford** — 1.3 exp opps (proj 1, recent 2) · QB1 · vs SEA (DvP 22, -4%) · Med confidence
+- **Matthew Stafford** — 1.4 exp opps (proj 1, recent 2) · QB1 · vs SEA (DvP 22, -4%) · Med confidence
 - **Bhayshul Tuten** — 17.4 exp opps (proj 17, recent 22) · RB1 · 53% of team carries · vs DAL (DvP 5, +9%) · TD regress -0.3 (season 4.4%/opp -> 4.2%) · High confidence
-- **Tony Pollard** — 21.6 exp opps (proj 22, recent 30) · RB1 · 76% of team carries · vs LV (DvP 24, -5%) · TD regress +0.1 (season 2.9%/opp -> 2.9%) · High confidence
+- **Tony Pollard** — 21.5 exp opps (proj 22, recent 30) · RB1 · 76% of team carries · vs LV (DvP 24, -5%) · TD regress +0.1 (season 2.9%/opp -> 2.9%) · High confidence
 - **D'Andre Swift** — 15.2 exp opps (proj 15, recent 13) · RB1 · 43% of team carries · vs GB (DvP 11, +4%) · TD regress -0.4 (season 5.4%/opp -> 4.9%) · High confidence
 - **Breece Hall** — 14.9 exp opps (proj 15, recent 16) · RB1 · 43% of team carries · vs NE (DvP 14, +2%) · TD regress +0.5 (season 1.2%/opp -> 1.8%) · High confidence
+- **Zach Charbonnet** — 18.9 exp opps (proj 19, recent 21) · RB1 · 47% of team carries · vs LA (DvP 25, -6%) · TD regress +0.3 (season 2.3%/opp -> 2.6%) · Med confidence · QUESTIONABLE
 - **Mike Washington Jr.** — 9.1 exp opps (proj 9, recent 10) · RB2 · 29% of team carries · vs TEN (DvP 16, +1%) · TD regress +0.4 (season 0.8%/opp -> 1.6%) · High confidence
+- **Quinshon Judkins** — 9.5 exp opps (proj 10, recent 15) · RB1 · 31% of team carries · vs BAL (DvP 28, -8%) · TD regress +0.1 (season 2.2%/opp -> 2.4%) · Med confidence · REPEAT_DNP
 - **Alvin Kamara** — 4.0 exp opps (proj 4, recent 3) · RB3 · 10% of team carries · vs ARI (DvP 7, +7%) · TD regress -0.3 (season 6.1%/opp -> 5.0%) · Med confidence
-- **Zach Charbonnet** — RB1 · 47% of team carries · vs LA (DvP 25, -6%) · TD regress +0.3 (season 2.3%/opp -> 2.6%) · Low confidence · OUT
-- **Quinshon Judkins** — RB1 · 31% of team carries · vs BAL (DvP 28, -8%) · TD regress +0.1 (season 2.2%/opp -> 2.4%) · Low confidence · OUT
 - **TreVeyon Henderson** — RB4 · 14% of team carries · vs NYJ (DvP 23, -5%) · TD regress +0.2 (season 1.7%/opp -> 2.5%) · Low confidence · IR
 - **Harold Fannin Jr.** — 6.2 exp opps (proj 6, recent 8) · TE1 · 21% of team targets · vs BAL (DvP 1, +12%) · TD regress +0.1 (season 5.4%/opp -> 5.6%) · High confidence
-- **Kyle Pitts** — 5.4 exp opps (proj 5, recent 7) · TE1 · 17% of team targets · vs TB (DvP 3, +10%) · TD regress -0.2 (season 7.3%/opp -> 6.7%) · High confidence
+- **Kyle Pitts** — 5.2 exp opps (proj 5, recent 7) · TE1 · 17% of team targets · vs TB (DvP 3, +10%) · TD regress -0.2 (season 7.3%/opp -> 6.7%) · High confidence
 - **Dalton Kincaid** — 4.2 exp opps (proj 4, recent 5) · TE1 · 14% of team targets · vs DEN (DvP 23, -5%) · TD regress +0.1 (season 5.1%/opp -> 5.5%) · High confidence
 - **Michael Mayer** — 3.8 exp opps (proj 4, recent 6) · TE2 · 13% of team targets · vs TEN (DvP 25, -6%) · TD regress +0.3 (season 2.9%/opp -> 4.3%) · Med confidence
-- **George Pickens** — 8.3 exp opps (proj 8, recent 8) · WR2 · 23% of team targets · vs JAX (DvP 4, +10%) · High confidence
+- **Carnell Tate** — 7.3 exp opps (proj 7, recent 8) · WR1 · 23% of team targets · vs LV (DvP 2, +11%) · TD regress +0.1 (season 4.5%/opp -> 4.7%) · Med confidence · QUESTIONABLE
+- **George Pickens** — 8.4 exp opps (proj 8, recent 8) · WR2 · 23% of team targets · vs JAX (DvP 4, +10%) · High confidence
 - **Chris Olave** — 8.2 exp opps (proj 8, recent 8) · WR1 · 27% of team targets · vs ARI (DvP 22, -4%) · TD regress +0.3 (season 2.9%/opp -> 3.5%) · High confidence
 - **Rome Odunze** — 7.1 exp opps (proj 7, recent 6) · WR1 · 22% of team targets · vs GB (DvP 25, -6%) · TD regress -0.2 (season 6.0%/opp -> 5.6%) · High confidence
-- **Denzel Boston** — 6.1 exp opps (proj 6, recent 3) · WR2 · 20% of team targets · vs BAL (DvP 7, +7%) · TD regress +0.1 (season 4.3%/opp -> 4.6%) · Low confidence
 
 
 ## Waiver wire — best available
@@ -94,20 +92,20 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Andy Dalton | QB | ATL | TB | 18.4 | 1.7 |  | 2 | 21 | Med |  |
 | Kyle McCord | QB | MIA | LAC | 16.5 | 2.5 |  | 2 | 13 | Med |  |
 | Spencer Rattler | QB | NO | ARI | 16.2 | 3.8 |  | 2 | 27 | High | 🔥 |
-| Tommy DeVito | QB | NE | NYJ | 14.9 | 4.0 |  | 1 | 23 | High |  |
-| Will Howard | QB | PIT | CAR | 13.9 | 2.7 |  | 2 | 5 | Med | 🔥 |
+| Tommy DeVito | QB | NE | NYJ | 14.8 | 4.0 |  | 1 | 23 | High |  |
+| Will Howard | QB | PIT | CAR | 13.9 | 2.7 |  | 1 | 5 | Med | 🔥 |
 | Phil Mafah | RB | NYG | DET | 8.2 | 6.0 |  |  | 3 | Low |  |
 | Michael Carter | RB | TEN | LV | 5.4 | 10.5 |  |  | 24 | Low |  |
 | Austin Ekeler | RB | WAS | MIN | 5.2 | 6.8 | 19% | 2 | 20 | Med |  |
 | Kaytron Allen | RB | MIA | LAC | 5.1 | 5.5 | 17% | 3 | 1 | Low |  |
 | Devin Neal | RB | WAS | MIN | 11.6 | 8.4 |  |  | 20 | Low |  |
 | Dameon Pierce | RB | CHI | GB | 10.4 | 3.0 |  |  | 11 | Low |  |
-| Cade Otton | TE | TB | ATL | 9.3 | 4.7 | 16% | 1 | 16 | High |  |
+| Cade Otton | TE | TB | ATL | 9.3 | 4.7 | 17% | 1 | 16 | High |  |
 | Chig Okonkwo | TE | WAS | MIN | 9.3 | 4.6 | 16% | 1 | 18 | High |  |
+| Jonnu Smith | TE | GB | CHI | 8.9 | 4.0 | 12% | 1 | 26 | Low |  |
 | Albert Okwuegbunam | TE | LV | TEN | 10.4 | 6.0 |  |  | 25 | Low |  |
-| Gunnar Helm | TE | TEN | LV | 10.4 | 4.6 | 14% | 1 | 12 | High | 🔥 |
-| Greg Dulcich | TE | MIA | LAC | 10.2 | 4.3 | 16% | 1 | 8 | High |  |
 | Juwan Johnson | TE | NO | ARI | 10.1 | 4.1 | 14% | 1 | 7 | Med | 🔥 |
+| Greg Dulcich | TE | MIA | LAC | 10.1 | 4.3 | 16% | 1 | 8 | High |  |
 | Kevin Austin Jr. | WR | NO | ARI | 9.2 | 4.6 |  |  | 22 | Low |  |
 | Mack Hollins | WR | NE | NYJ | 8.5 | 4.9 | 16% | 2 | 15 | Med |  |
 | Calvin Ridley | WR | TEN | LV | 8.4 | 4.3 | 13% | 4 | 2 | Low |  |

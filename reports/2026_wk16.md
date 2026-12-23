@@ -1,20 +1,20 @@
 # Week 16 digest — 2026
 
-Generated 2026-12-22 23:56 UTC  
+Generated 2026-12-23 19:53 UTC  
 Stats through: **Week 15** · Baselines: **2026 only**
 
 
 ## Data freshness
 
-- depth chart snapshot: 2026-12-22T17:01:11Z
+- depth chart snapshot: 2026-12-23T17:01:25Z
 - 2026 player weeks: weeks [np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9), np.int64(10), np.int64(11), np.int64(12), np.int64(13), np.int64(14), np.int64(15)]
 - 2025 baseline weeks: 18 weeks
 - players in dimension: 968
-- Sleeper players cache: 2026-12-22
-- projections: 892 players (Sleeper, 2026-12-22T23:57:19Z)
-- league rosters: 3 leagues, lineups read 2026-12-22T23:57:09Z
-- ESPN rosters: Average Joes (2026-12-22T23:57:31Z)
-- status rows: 1625 players; 0 with practice reports
+- Sleeper players cache: 2026-12-23
+- projections: 892 players (Sleeper, 2026-12-23T19:53:26Z)
+- league rosters: 3 leagues, lineups read 2026-12-23T19:53:16Z
+- ESPN rosters: Average Joes (2026-12-23T19:53:39Z)
+- status rows: 1625 players; 109 with practice reports
 - gameday inactives: 0 on the week 16 list (games not yet started)
 
 ### Data integrity
@@ -29,15 +29,15 @@ All 19 checks passed.
 | Player | Pos | Tm | Opp | E_pts | Opps | Share | Depth | DvP | Conf | Note |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Joe Burrow | QB | CIN | IND | 21.6 | 2.5 |  | 1 | 24 | Med | QUESTIONABLE |
-| Geno Smith | QB | NYJ | NE | 14.0 | 2.6 |  | 1 | 30 | High |  |
-| Tony Pollard | RB | TEN | LV | 17.5 | 21.6 | 76% | 1 | 24 | High |  |
+| Geno Smith | QB | NYJ | NE | 14.1 | 2.6 |  | 1 | 30 | High |  |
+| Tony Pollard | RB | TEN | LV | 17.4 | 21.5 | 76% | 1 | 24 | High |  |
 | Breece Hall | RB | NYJ | NE | 12.0 | 14.9 | 43% | 1 | 14 | High |  |
 | Aaron Jones | RB | MIN | WAS | 10.3 | 15.2 | 42% | 2 | 26 | Med | QUESTIONABLE |
 
 
-**Needs a decision:** Joe Burrow (QUESTIONABLE), Drake Maye (OUT), Aaron Jones (QUESTIONABLE), Quinshon Judkins (OUT), TreVeyon Henderson (IR), Kenny Gainwell (IR), T.J. Hockenson (QUESTIONABLE), DeVonta Smith (QUESTIONABLE), Jaylin Noel (IR), Dontayvion Wicks (IR)
+**Needs a decision:** Joe Burrow (QUESTIONABLE), Drake Maye (OUT), Aaron Jones (QUESTIONABLE), Quinshon Judkins (REPEAT_DNP), TreVeyon Henderson (IR), Kenny Gainwell (IR), T.J. Hockenson (QUESTIONABLE), Jaylin Noel (IR), Dontayvion Wicks (IR)
 
-**Trending and still free here:** Will Howard (QB, 13.0), Tanner McKee (QB, 11.3), Audric Estime (RB, 7.7)
+**Trending and still free here:** Will Howard (QB, 13.0), Tanner McKee (QB, 11.2), Daniel Jones (QB, 10.6)
 
 
 Full report: `leagues/gooma-s-family-league/report.md`
@@ -51,14 +51,14 @@ Full report: `leagues/gooma-s-family-league/report.md`
 |---|---|---|---|---|---|---|---|---|---|---|
 | Bo Nix | QB | DEN | BUF | 18.2 | 4.2 |  | 1 | 3 | High |  |
 | Carson Beck | QB | ARI | NO | 14.4 | 2.3 |  | 1 | 12 | Med |  |
-| Matthew Stafford | QB | LA | SEA | 11.3 | 1.3 |  | 1 | 22 | Med |  |
-| Bhayshul Tuten | RB | JAX | DAL | 17.5 | 17.4 | 53% | 1 | 5 | High |  |
-| Tony Pollard | RB | TEN | LV | 17.5 | 21.6 | 76% | 1 | 24 | High |  |
+| Matthew Stafford | QB | LA | SEA | 11.3 | 1.4 |  | 1 | 22 | Med |  |
+| Bhayshul Tuten | RB | JAX | DAL | 17.6 | 17.4 | 53% | 1 | 5 | High |  |
+| Tony Pollard | RB | TEN | LV | 17.4 | 21.5 | 76% | 1 | 24 | High |  |
 
 
-**Needs a decision:** Zach Charbonnet (OUT), Quinshon Judkins (OUT), TreVeyon Henderson (IR), Jaylin Noel (IR), Carnell Tate (OUT), Ricky Pearsall (IR), Jayden Reed (IR)
+**Needs a decision:** Zach Charbonnet (QUESTIONABLE), Quinshon Judkins (REPEAT_DNP), TreVeyon Henderson (IR), Carnell Tate (QUESTIONABLE), Jaylin Noel (IR), Ricky Pearsall (IR), Jayden Reed (IR)
 
-**Trending and still free here:** Spencer Rattler (QB, 16.2), Will Howard (QB, 13.9), Tanner McKee (QB, 11.8)
+**Trending and still free here:** Spencer Rattler (QB, 16.2), Will Howard (QB, 13.9), Tanner McKee (QB, 11.7)
 
 
 Full report: `leagues/we-can-think-of-something-funny/report.md`
@@ -70,14 +70,14 @@ Full report: `leagues/we-can-think-of-something-funny/report.md`
 
 | Player | Pos | Tm | Opp | E_pts | Opps | Share | Depth | DvP | Conf | Note |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Dak Prescott | QB | DAL | JAX | 18.1 | 3.2 |  | 1 | 19 | Med |  |
+| Trevor Lawrence | QB | JAX | DAL | 20.6 | 2.6 |  | 1 | 14 | Low | QUESTIONABLE |
+| Dak Prescott | QB | DAL | JAX | 18.5 | 3.2 |  | 1 | 19 | Med |  |
 | Bo Nix | QB | DEN | BUF | 17.6 | 4.2 |  | 1 | 3 | High |  |
-| Brock Purdy | QB | SF | KC | 16.3 | 4.6 |  | 1 | 28 | High |  |
-| Kenneth Walker III | RB | KC | SF | 15.1 | 22.1 | 67% | 1 | 29 | High |  |
-| D'Andre Swift | RB | CHI | GB | 12.3 | 15.2 | 43% | 1 | 11 | High |  |
+| Brock Purdy | QB | SF | KC | 16.4 | 4.6 |  | 1 | 28 | High |  |
+| Kenneth Walker III | RB | KC | SF | 15.2 | 22.1 | 67% | 1 | 29 | High |  |
 
 
-**Needs a decision:** Jaxson Dart (IR), Trevor Lawrence (OUT), Aaron Jones (QUESTIONABLE), David Montgomery (IR), Deebo Samuel Sr. (QUESTIONABLE), Terry McLaurin (IR), Zach Sieler (IR)
+**Needs a decision:** Trevor Lawrence (QUESTIONABLE), Jaxson Dart (IR), Aaron Jones (QUESTIONABLE), David Montgomery (IR), Deebo Samuel Sr. (QUESTIONABLE), Terry McLaurin (IR), Zach Sieler (IR)
 
 **Trending and still free here:** Matt Gay (K, 9.8), Charlie Smyth (K, 8.0), Spencer Rattler (QB, 15.5)
 
@@ -91,16 +91,16 @@ Full report: `leagues/where-you-at/report.md`
 
 | Player | Pos | Tm | Opp | E_pts | Opps | Share | Depth | DvP | Conf | Note |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Bryce Young | QB | CAR | PIT | 14.3 | 3.0 |  | 1 | 32 | Med |  |
-| Rhamondre Stevenson | RB | NE | NYJ | 14.5 | 19.7 | 58% | 1 | 23 | High |  |
+| Bryce Young | QB | CAR | PIT | 14.3 | 2.9 |  | 1 | 32 | Med |  |
+| Rhamondre Stevenson | RB | NE | NYJ | 14.4 | 19.7 | 58% | 1 | 23 | High |  |
 | Breece Hall | RB | NYJ | NE | 12.0 | 14.9 | 43% | 1 | 14 | High |  |
+| Zach Charbonnet | RB | SEA | LA | 11.6 | 18.9 | 47% | 1 | 25 | Med | QUESTIONABLE |
 | Aaron Jones | RB | MIN | WAS | 10.3 | 15.2 | 42% | 2 | 26 | Med | QUESTIONABLE |
-| Kyle Monangai | RB | CHI | GB | 8.3 | 9.3 | 27% | 2 | 11 | Med |  |
 
 
-**Needs a decision:** Drake Maye (OUT), Aaron Jones (QUESTIONABLE), Zach Charbonnet (OUT), Drake London (OUT)
+**Needs a decision:** Drake Maye (OUT), Zach Charbonnet (QUESTIONABLE), Aaron Jones (QUESTIONABLE), Drake London (QUESTIONABLE)
 
-**Trending and still free here:** Spencer Rattler (QB, 15.5), Will Howard (QB, 13.0), Tanner McKee (QB, 11.3)
+**Trending and still free here:** Spencer Rattler (QB, 15.5), Will Howard (QB, 13.0), Tanner McKee (QB, 11.2)
 
 
 Full report: `leagues/james-gregg-espn/report.md`
