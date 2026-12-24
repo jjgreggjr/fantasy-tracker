@@ -250,3 +250,5 @@ season,week,type,action,sleeper_id,name,rosters
 2026,15,free_agent,drop,829,Andy Dalton,2
 2026,15,free_agent,add,829,Andy Dalton,2
 2026,15,free_agent,drop,5927,Terry McLaurin,2
+2026,16,free_agent,add,9225,Tank Bigsby,1
+2026,16,free_agent,drop,11643,Jaylen Wright,1
