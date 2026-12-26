@@ -249,6 +249,16 @@ season,week,type,action,sleeper_id,name,rosters
 2026,15,free_agent,drop,3160,,4
 2026,15,waiver,add,12472,Raheim Sanders,2
 2026,15,waiver,add,9506,Sean Tucker,2
+2026,16,waiver,add,7672,,5
+2026,16,waiver,drop,7841,,5
+2026,16,waiver,add,13421,Eli Raridon,5
+2026,16,waiver,drop,11647,Kimani Vidal,5
+2026,16,waiver,add,7694,Tommy Tremble,5
+2026,16,waiver,drop,12504,Kaleb Johnson,5
+2026,16,waiver,add,12520,Xavier Restrepo,5
+2026,16,waiver,drop,12491,Corey Kiner,5
+2026,16,waiver,add,13670,Harrison Wallace III,5
+2026,16,waiver,drop,2020,,5
 2026,16,waiver,add,11588,Jawhar Jordan,6
 2026,16,waiver,drop,10219,Chris Rodriguez Jr.,6
 2026,16,waiver,add,11562,Spencer Rattler,6
