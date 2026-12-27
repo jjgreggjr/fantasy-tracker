@@ -1,7 +1,7 @@
 # Average Joes — 2026 Week 16
 
 redraft · 17 roster slots  
-Generated 2026-12-27 18:36 UTC · baselines: 2026 only · lineup as of 2026-12-27T18:37:14Z
+Generated 2026-12-27 21:29 UTC · baselines: 2026 only · lineup as of 2026-12-27T21:29:32Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -77,10 +77,10 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Dameon Pierce | RB | CHI | GB | 10.3 | 3.0 |  |  | 12 | Low |  |
 | Colston Loveland | TE | CHI | GB | 9.6 | 6.1 | 19% | 1 | 25 | High |  |
 | Gunnar Helm | TE | TEN | LV | 9.4 | 5.2 | 17% | 1 | 12 | Med | 🔥 |
-| Juwan Johnson | TE | NO | ARI | 8.9 | 4.0 | 14% | 1 | 5 | Med | 🔥 |
-| Hunter Henry | TE | NE | NYJ | 8.6 | 4.5 | 15% | 1 | 15 | High | 🔥 |
-| Tommy Tremble | TE | CAR | PIT | 8.3 | 5.6 | 18% | 1 | 31 | High | 🔥 |
+| Juwan Johnson | TE | NO | ARI | 8.9 | 4.0 | 14% | 1 | 5 | Med |  |
+| Hunter Henry | TE | NE | NYJ | 8.6 | 4.5 | 15% | 1 | 15 | High |  |
 | Greg Dulcich | TE | MIA | LAC | 8.3 | 4.4 | 16% | 1 | 13 | High |  |
+| Tommy Tremble | TE | CAR | PIT | 8.3 | 5.6 | 18% | 1 | 31 | High | 🔥 |
 | Malachi Fields | WR | NYG | DET | 9.8 | 5.5 | 17% | 2 | 7 | Med | 🔥 |
 | Xavier Restrepo | WR | TEN | LV | 13.1 | 6.0 | 19% | 3 | 2 | Med | 🔥 |
 | Harrison Wallace III | WR | ARI | NO | 12.5 | 7.1 | 23% | 1 | 12 | High |  |

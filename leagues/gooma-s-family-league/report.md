@@ -1,7 +1,7 @@
 # Gooma's Family League — 2026 Week 16
 
 redraft · 20 roster slots  
-Generated 2026-12-27 18:36 UTC · baselines: 2026 only · lineup as of 2026-12-27T18:36:58Z
+Generated 2026-12-27 21:29 UTC · baselines: 2026 only · lineup as of 2026-12-27T21:29:04Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -101,8 +101,8 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Kevin Austin Jr. | WR | NO | ARI | 9.4 | 4.6 |  |  | 19 | Low |  |
 | Zachariah Branch | WR | ATL | TB | 8.7 | 6.3 | 20% | 3 | 21 | Med | 🔥 |
 | Antonio Williams | WR | WAS | MIN | 8.5 | 5.7 | 20% | 2 | 28 | High |  |
-| Reggie Virgil | WR | ARI | NO | 7.6 | 5.5 | 18% | 2 | 12 | Med |  |
 | Laquon Treadwell | WR | IND | CIN | 7.6 | 4.5 | 16% | 1 | 14 | High |  |
+| Reggie Virgil | WR | ARI | NO | 7.6 | 5.5 | 18% | 2 | 12 | Med |  |
 | Calvin Ridley | WR | TEN | LV | 10.9 | 5.6 | 18% | 4 | 2 | Low | 🔥 |
 
 

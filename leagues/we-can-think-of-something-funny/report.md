@@ -1,7 +1,7 @@
 # We can think of something funny — 2026 Week 16
 
 dynasty · 31 roster slots  
-Generated 2026-12-27 18:36 UTC · baselines: 2026 only · lineup as of 2026-12-27T18:36:58Z
+Generated 2026-12-27 21:29 UTC · baselines: 2026 only · lineup as of 2026-12-27T21:29:05Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -108,8 +108,8 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Dameon Pierce | RB | CHI | GB | 10.3 | 3.0 |  |  | 12 | Low |  |
 | Chig Okonkwo | TE | WAS | MIN | 9.3 | 4.6 | 16% | 1 | 17 | High |  |
 | Colby Parkinson | TE | LA | SEA | 8.8 | 4.5 | 17% | 1 | 18 | Med |  |
-| Cade Otton | TE | TB | ATL | 8.7 | 4.6 | 17% | 1 | 23 | High |  |
-| Juwan Johnson | TE | NO | ARI | 10.4 | 4.0 | 14% | 1 | 5 | Med | 🔥 |
+| Mike Gesicki | TE | CIN | IND | 8.7 | 3.4 | 10% | 1 | 10 | High |  |
+| Juwan Johnson | TE | NO | ARI | 10.4 | 4.0 | 14% | 1 | 5 | Med |  |
 | Albert Okwuegbunam | TE | LV | TEN | 10.3 | 6.0 |  |  | 27 | Low |  |
 | Greg Dulcich | TE | MIA | LAC | 10.0 | 4.4 | 16% | 1 | 13 | High |  |
 | Kevin Austin Jr. | WR | NO | ARI | 9.4 | 4.6 |  |  | 19 | Low |  |

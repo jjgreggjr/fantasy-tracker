@@ -1,7 +1,7 @@
 # Where You At? — 2026 Week 16
 
 dynasty · 34 roster slots · IDP  
-Generated 2026-12-27 18:36 UTC · baselines: 2026 only · lineup as of 2026-12-27T18:36:59Z
+Generated 2026-12-27 21:29 UTC · baselines: 2026 only · lineup as of 2026-12-27T21:29:05Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -95,10 +95,10 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Player | Pos | Tm | Opp | E_pts | Opps | Share | Depth | DvP | Conf | Trending |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Brandon Jones | DB | DEN | BUF | 7.3 | 6.3 |  |  |  | High |  |
-| Jalen Ramsey | DB | PIT | CAR | 7.2 | 5.7 |  |  |  | High |  |
 | Dane Belton | DB | NYJ | NE | 7.2 | 7.3 |  |  |  | High |  |
-| Marlen Sewell | DB | CHI | GB | 7.0 | 6.0 |  |  |  | Med |  |
+| Jalen Ramsey | DB | PIT | CAR | 7.2 | 5.7 |  |  |  | High |  |
 | Alontae Taylor | DB | TEN | LV | 7.0 | 4.0 |  |  |  | High |  |
+| Marlen Sewell | DB | CHI | GB | 7.0 | 6.0 |  |  |  | Med |  |
 | Jordan Howden | DB | NO | ARI | 11.3 | 9.7 |  |  |  | Med |  |
 | Austin Booker | DL | CHI | GB | 7.3 | 2.7 |  |  |  | High |  |
 | Zach Allen | DL | DEN | BUF | 7.3 | 3.0 |  |  |  | High |  |
@@ -141,7 +141,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Kevin Austin Jr. | WR | NO | ARI | 7.9 | 4.6 |  |  | 19 | Low |  |
 | Laquon Treadwell | WR | IND | CIN | 6.4 | 4.5 | 16% | 1 | 14 | High |  |
 | Anthony Gould | WR | IND | CIN | 6.0 | 3.6 | 13% | 2 | 14 | Med |  |
-| Reggie Virgil | WR | ARI | NO | 5.9 | 5.5 | 18% | 2 | 12 | Med |  |
+| Jordan Watkins | WR | SF | KC | 5.9 | 4.1 | 11% | 5 | 31 | Low | 🔥 |
 
 
 ## Dynasty watchlist — young, ascending, unrostered here

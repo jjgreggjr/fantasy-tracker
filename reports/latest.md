@@ -1,6 +1,6 @@
 # Week 16 digest — 2026
 
-Generated 2026-12-27 18:36 UTC  
+Generated 2026-12-27 21:29 UTC  
 Stats through: **Week 15** · Baselines: **2026 only**
 
 
@@ -11,9 +11,9 @@ Stats through: **Week 15** · Baselines: **2026 only**
 - 2025 baseline weeks: 18 weeks
 - players in dimension: 969
 - Sleeper players cache: 2026-12-27
-- projections: 894 players (Sleeper, 2026-12-27T18:37:05Z)
-- league rosters: 3 leagues, lineups read 2026-12-27T18:36:58Z
-- ESPN rosters: Average Joes (2026-12-27T18:37:14Z)
+- projections: 894 players (Sleeper, 2026-12-27T21:29:16Z)
+- league rosters: 3 leagues, lineups read 2026-12-27T21:29:04Z
+- ESPN rosters: Average Joes (2026-12-27T21:29:32Z)
 - status rows: 1645 players; 284 with practice reports
 - gameday inactives: 0 on the week 16 list (games not yet started)
 
@@ -37,7 +37,7 @@ Stats through: **Week 15** · Baselines: **2026 only**
 
 **Needs a decision:** Drake Maye (OUT), TreVeyon Henderson (IR), Kenny Gainwell (IR), Jaylin Noel (IR), Dontayvion Wicks (IR)
 
-**Trending and still free here:** Will Howard (QB, 13.4), Audric Estime (RB, 7.9), Khalil Herbert (RB, 6.1)
+**Trending and still free here:** Will Howard (QB, 13.4), Cade Klubnik (QB, 5.4), Audric Estime (RB, 7.9)
 
 
 Full report: `leagues/gooma-s-family-league/report.md`
@@ -100,7 +100,7 @@ Full report: `leagues/where-you-at/report.md`
 
 **Needs a decision:** Drake Maye (OUT), Kyle Monangai (OUT), Zach Charbonnet (OUT), Pat Freiermuth (OUT), Drake London (OUT)
 
-**Trending and still free here:** Spencer Rattler (QB, 16.1), Will Howard (QB, 13.4), Samaje Perine (RB, 16.6)
+**Trending and still free here:** Spencer Rattler (QB, 16.1), Will Howard (QB, 13.4), Cade Klubnik (QB, 5.4)
 
 
 Full report: `leagues/james-gregg-espn/report.md`

@@ -163,3 +163,4 @@ ran_at,season,week,status,fails,warns,detail,note
 2026-12-27T17:32:05Z,2026,16,WARN,0,1,player_weeks.volume: suspiciously few rows in week(s) [16],
 2026-12-27T17:35:22Z,2026,16,WARN,0,1,model.props: credits are low: 98 left (warning below 100; one 15-game slate is 90); the free tier resets monthly,model
 2026-12-27T18:37:21Z,2026,16,WARN,0,1,player_weeks.volume: suspiciously few rows in week(s) [16],
+2026-12-27T21:29:42Z,2026,16,WARN,0,1,player_weeks.volume: suspiciously few rows in week(s) [16],
