@@ -1,7 +1,7 @@
 # Where You At? — 2026 Week 16
 
 dynasty · 34 roster slots · IDP  
-Generated 2026-12-27 17:31 UTC · baselines: 2026 only · lineup as of 2026-12-27T17:31:42Z
+Generated 2026-12-27 18:36 UTC · baselines: 2026 only · lineup as of 2026-12-27T18:36:59Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -148,7 +148,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 
 | Player | Pos | Tm | Age | Yrs | Depth | Snap% | Why |
 |---|---|---|---|---|---|---|---|
-| Josh Williams | RB | TB | 26.5 | 1 | 2 (was 3) | 30% | RB2 on depth chart; up from 3; snap share trending +17%/wk; age 26 |
+| Josh Williams | RB | TB | 26.5 | 1 | 2 (was 2) | 30% | RB2 on depth chart; snap share trending +17%/wk; age 26 |
 | Tahj Brooks | RB | CIN | 24.6 | 1 | 3 (was 3) | 10% | RB3 on depth chart; snap share trending +10%/wk; age 25 |
 | Jordan James | RB | SF | 22.7 | 1 | 3 (was 3) | 5% | RB3 on depth chart; snap share trending +10%/wk; age 23 |
 | Darnell Washington | TE | PIT | 25.4 | 3 | 2 (was 2) | 59% | TE2 on depth chart; snap share trending +10%/wk; team passes #9; age 25 |
@@ -159,10 +159,10 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Jack Endries | TE | CIN | 22.8 | 0 | 3 (was 3) | 32% | TE3 on depth chart; team passes #3; age 23 |
 | Max Klare | TE | LA | 23.5 | 0 | 3 (was 3) | 39% | TE3 on depth chart; team passes #8; age 24 |
 | Kimani Vidal | RB | LAC | 25.3 | 2 | 3 (was 3) | 54% | RB3 on depth chart; age 25 |
-| Kalel Mullings | RB | TEN | 24.2 | 1 | 4 (was 6) | 3% | RB4 on depth chart; up from 6; age 24 |
 | Sione Vaki | RB | DET | 25.4 | 2 | 2 (was 2) | 42% | RB2 on depth chart; age 25 |
 | Reggie Virgil | WR | ARI | 22.6 | 0 | 2 (was 2) | 74% | WR2 on depth chart; team passes #7; age 23 |
 | Bam Knight | RB | ARI | 25.7 | 4 | 3 (was 3) | 35% | RB3 on depth chart; age 26 |
+| DJ Giddens | RB | IND | 23.3 | 1 | 3 (was 3) | 12% | RB3 on depth chart; age 23 |
 
 
 ## Ask me

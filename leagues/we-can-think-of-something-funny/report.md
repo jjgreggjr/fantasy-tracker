@@ -1,7 +1,7 @@
 # We can think of something funny — 2026 Week 16
 
 dynasty · 31 roster slots  
-Generated 2026-12-27 17:31 UTC · baselines: 2026 only · lineup as of 2026-12-27T17:31:42Z
+Generated 2026-12-27 18:36 UTC · baselines: 2026 only · lineup as of 2026-12-27T18:36:58Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -135,10 +135,10 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Jack Endries | TE | CIN | 22.8 | 0 | 3 (was 3) | 32% | TE3 on depth chart; team passes #3; age 23 |
 | Max Klare | TE | LA | 23.5 | 0 | 3 (was 3) | 39% | TE3 on depth chart; team passes #8; age 24 |
 | Kaytron Allen | RB | MIA | 24.0 | 0 | 3 (was 3) | 42% | RB3 on depth chart; age 24 |
-| Kalel Mullings | RB | TEN | 24.2 | 1 | 4 (was 6) | 3% | RB4 on depth chart; up from 6; age 24 |
 | Sione Vaki | RB | DET | 25.4 | 2 | 2 (was 2) | 42% | RB2 on depth chart; age 25 |
 | Bam Knight | RB | ARI | 25.7 | 4 | 3 (was 3) | 35% | RB3 on depth chart; age 26 |
 | DJ Giddens | RB | IND | 23.3 | 1 | 3 (was 3) | 12% | RB3 on depth chart; age 23 |
+| Jack Bech | WR | LV | 24.0 | 1 | 3 (was 3) | 27% | WR3 on depth chart; team passes #11; age 24 |
 
 
 ## Ask me

@@ -1,7 +1,7 @@
 # Gooma's Family League — 2026 Week 16
 
 redraft · 20 roster slots  
-Generated 2026-12-27 17:31 UTC · baselines: 2026 only · lineup as of 2026-12-27T17:31:42Z
+Generated 2026-12-27 18:36 UTC · baselines: 2026 only · lineup as of 2026-12-27T18:36:58Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -12,10 +12,10 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 
 - TreVeyon Henderson: 19% of the volume ahead of him belongs to players unlikely to play (Rhamondre Stevenson (questionable, Limited Participation in Practice); Corey Kiner (healthy); Lan Larison (healthy))
 - Jaylin Noel: IR (Toe) — his depth rank of 8 reflects that, not his role
+- Drake Maye: OUT (Ankle) — his depth rank of 3 reflects that, not his role
 - TreVeyon Henderson: OUT (Illness) — his depth rank of 4 reflects that, not his role
 - Dontayvion Wicks: IR (Ankle) — his depth rank of 6 reflects that, not his role
 - Kenny Gainwell: IR (Shoulder) — his depth rank of 4 reflects that, not his role
-- Drake Maye: INACTIVE on the gameday list (posted ~2026-12-27T16:30:00Z) — he will not dress; E_pts blanked
 - Jaylin Noel: REPEAT DNP — 0 opportunities in weeks 14,15 and no Full practice this week (play_prob 0.00; E_pts blanked)
 - Drake Maye: REPEAT DNP — 0 opportunities in weeks 14,15 and no Full practice this week (play_prob 0.00; E_pts blanked)
 - TreVeyon Henderson: REPEAT DNP — 0 opportunities in weeks 14,15 and no Full practice this week (play_prob 0.00; E_pts blanked)
@@ -31,7 +31,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 |---|---|---|---|---|---|---|---|---|---|---|
 | Joe Burrow | QB | CIN | IND | 22.4 | 2.6 |  | 1 | 21 | High |  |
 | Geno Smith | QB | NYJ | NE | 14.5 | 2.6 |  | 1 | 28 | High |  |
-| Drake Maye | QB | NE | NYJ |  |  |  | 3 | 18 | Low | INACTIVE |
+| Drake Maye | QB | NE | NYJ |  |  |  | 3 | 18 | Low | OUT |
 | Tony Pollard | RB | TEN | LV | 18.7 | 21.5 | 75% | 1 | 15 | High |  |
 | Breece Hall | RB | NYJ | NE | 12.4 | 14.9 | 43% | 1 | 11 | High |  |
 | Aaron Jones | RB | MIN | WAS | 10.3 | 15.2 | 42% | 2 | 27 | High |  |
@@ -56,7 +56,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 
 - **Joe Burrow** — 2.6 exp opps (proj 3, recent 3) · QB1 · vs IND (DvP 21, -3%) · TD regress -0.5 (season 6.2%/opp -> 5.9%) · High confidence
 - **Geno Smith** — 2.6 exp opps (proj 3, recent 2) · QB1 · vs NE (DvP 28, -8%) · TD regress -0.1 (season 4.8%/opp -> 4.7%) · High confidence
-- **Drake Maye** — QB3 · vs NYJ (DvP 18, -1%) · TD regress -0.7 (season 6.5%/opp -> 5.9%) · Low confidence · INACTIVE
+- **Drake Maye** — QB3 · vs NYJ (DvP 18, -1%) · TD regress -0.7 (season 6.5%/opp -> 5.9%) · Low confidence · OUT
 - **Tony Pollard** — 21.5 exp opps (proj 22, recent 26) · RB1 · 75% of team carries · vs LV (DvP 15, +1%) · TD regress +0.1 (season 2.9%/opp -> 2.9%) · High confidence
 - **Breece Hall** — 14.9 exp opps (proj 15, recent 16) · RB1 · 43% of team carries · vs NE (DvP 11, +4%) · TD regress +0.5 (season 1.2%/opp -> 1.8%) · High confidence
 - **Aaron Jones** — 15.2 exp opps (proj 15, recent 14) · RB2 · 42% of team carries · vs WAS (DvP 27, -7%) · TD regress +0.1 (season 2.8%/opp -> 2.9%) · High confidence

@@ -1,6 +1,6 @@
 # Week 16 digest — 2026
 
-Generated 2026-12-27 17:31 UTC  
+Generated 2026-12-27 18:36 UTC  
 Stats through: **Week 15** · Baselines: **2026 only**
 
 
@@ -11,11 +11,11 @@ Stats through: **Week 15** · Baselines: **2026 only**
 - 2025 baseline weeks: 18 weeks
 - players in dimension: 969
 - Sleeper players cache: 2026-12-27
-- projections: 894 players (Sleeper, 2026-12-27T17:31:49Z)
-- league rosters: 3 leagues, lineups read 2026-12-27T17:31:42Z
-- ESPN rosters: Average Joes (2026-12-27T17:31:57Z)
+- projections: 894 players (Sleeper, 2026-12-27T18:37:05Z)
+- league rosters: 3 leagues, lineups read 2026-12-27T18:36:58Z
+- ESPN rosters: Average Joes (2026-12-27T18:37:14Z)
 - status rows: 1645 players; 284 with practice reports
-- gameday inactives: 75 on the week 16 list (games not yet started)
+- gameday inactives: 0 on the week 16 list (games not yet started)
 
 ### Data integrity
 
@@ -35,9 +35,9 @@ Stats through: **Week 15** · Baselines: **2026 only**
 | Aaron Jones | RB | MIN | WAS | 10.3 | 15.2 | 42% | 2 | 27 | High |  |
 
 
-**Needs a decision:** Drake Maye (INACTIVE), TreVeyon Henderson (IR), Kenny Gainwell (IR), Jaylin Noel (IR), Dontayvion Wicks (IR)
+**Needs a decision:** Drake Maye (OUT), TreVeyon Henderson (IR), Kenny Gainwell (IR), Jaylin Noel (IR), Dontayvion Wicks (IR)
 
-**Trending and still free here:** Will Howard (QB, 13.4), Audric Estime (RB, 7.9), Seth McGowan (RB, 6.2)
+**Trending and still free here:** Will Howard (QB, 13.4), Audric Estime (RB, 7.9), Khalil Herbert (RB, 6.1)
 
 
 Full report: `leagues/gooma-s-family-league/report.md`
@@ -98,7 +98,7 @@ Full report: `leagues/where-you-at/report.md`
 | Sam LaPorta | TE | DET | NYG | 11.7 | 6.2 | 18% | 1 | 8 | High |  |
 
 
-**Needs a decision:** Drake Maye (INACTIVE), Kyle Monangai (OUT), Zach Charbonnet (OUT), Pat Freiermuth (INACTIVE), Drake London (INACTIVE)
+**Needs a decision:** Drake Maye (OUT), Kyle Monangai (OUT), Zach Charbonnet (OUT), Pat Freiermuth (OUT), Drake London (OUT)
 
 **Trending and still free here:** Spencer Rattler (QB, 16.1), Will Howard (QB, 13.4), Samaje Perine (RB, 16.6)
 
