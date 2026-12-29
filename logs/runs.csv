@@ -164,3 +164,5 @@ ran_at,season,week,status,fails,warns,detail,note
 2026-12-27T17:35:22Z,2026,16,WARN,0,1,model.props: credits are low: 98 left (warning below 100; one 15-game slate is 90); the free tier resets monthly,model
 2026-12-27T18:37:21Z,2026,16,WARN,0,1,player_weeks.volume: suspiciously few rows in week(s) [16],
 2026-12-27T21:29:42Z,2026,16,WARN,0,1,player_weeks.volume: suspiciously few rows in week(s) [16],
+2026-12-29T23:54:29Z,2026,17,OK,0,0,,
+2026-12-29T23:59:01Z,2026,17,WARN,0,1,"model.serve: ecr: no rows for 2026 week 17 yet (DynastyProcess scrapes FantasyPros Fridays 00:03 UTC, so a Tuesday/Wednesday serve has no scrape for its week yet), so the ecr columns would be empty for every row of this serve: serving the frozen fallback WITHOUT market, ecr (71 inputs, its own frozen tree counts) instead of the 90-input spec",model

@@ -771,3 +771,74 @@ season,week,gsis_id,name,position,team,league,comparator,predicted,actual,error,
 2026,15,00-0041070,Reggie Virgil,WR,ARI,we-can-think-of-something-funny,sleeper,5.02,18.9,-13.879999999999999,volume_up,,3.6666666666666665,9.0,0.6666666666666666,1.0,0.49,0.74,-21.0,,True,0.0
 2026,15,00-0041395,Eli Raridon,TE,NE,we-can-think-of-something-funny,sleeper,5.08,19.0,-13.92,volume_up,,2.3333333333333335,7.0,0.3333333333333333,1.0,0.6166666666666667,0.61,3.0,,True,0.0
 2026,15,00-0041562,Fernando Mendoza,QB,LV,gooma-s-family-league,sleeper,15.55,27.96,-12.41,td_variance,,33.0,28.0,1.3333333333333333,3.0,0.93,1.0,-1.0,,True,0.0
+2026,16,00-0032764,Derrick Henry,RB,BAL,gooma-s-family-league,e_pts,14.7,0.4,14.299999999999999,td_variance,,17.666666666666668,17.0,0.6666666666666666,0.0,0.5533333333333333,0.46,3.0,,True,0.0
+2026,16,00-0033526,Samaje Perine,RB,CIN,gooma-s-family-league,e_pts,9.7,31.6,-21.900000000000002,teammate_out,volume_up,6.333333333333333,24.0,0.3333333333333333,2.0,0.31666666666666665,0.72,18.0,Chase Brown,True,0.0
+2026,16,00-0033555,Mack Hollins,WR,NE,gooma-s-family-league,e_pts,8.9,0.0,8.9,inactive_missed,,7.333333333333333,,0.0,,0.8333333333333334,,-34.0,Mack Hollins,False,0.0
+2026,16,00-0035228,Kyler Murray,QB,MIN,gooma-s-family-league,e_pts,19.4,0.0,19.4,inactive_missed,,34.0,,1.3333333333333333,,1.0,,-7.0,Kyler Murray,False,0.0
+2026,16,00-0037247,George Pickens,WR,DAL,gooma-s-family-league,e_pts,15.8,31.3,-15.5,volume_up,td_variance,8.333333333333334,15.0,0.0,2.0,0.7466666666666667,0.87,-6.0,,True,0.0
+2026,16,00-0037261,Khalil Shakir,WR,BUF,gooma-s-family-league,e_pts,10.1,23.3,-13.200000000000001,unexplained,,7.666666666666667,10.0,1.0,1.0,0.69,0.66,4.0,,True,0.0
+2026,16,00-0037740,Garrett Wilson,WR,NYJ,gooma-s-family-league,e_pts,13.0,25.6,-12.600000000000001,unexplained,,7.0,8.0,0.3333333333333333,1.0,0.82,0.76,34.0,,True,0.0
+2026,16,00-0037744,Trey McBride,TE,ARI,gooma-s-family-league,e_pts,16.4,4.2,12.2,unexplained,,8.0,9.0,0.6666666666666666,0.0,0.9133333333333334,0.81,-25.0,,True,0.0
+2026,16,00-0037834,Brock Purdy,QB,SF,gooma-s-family-league,e_pts,17.8,2.64,15.16,td_variance,,36.666666666666664,35.0,3.0,0.0,0.9733333333333333,1.0,-11.0,,True,0.0
+2026,16,00-0038597,Chase Brown,RB,CIN,gooma-s-family-league,e_pts,13.4,0.0,13.4,inactive_missed,,15.666666666666666,,0.3333333333333333,,0.7233333333333333,,18.0,Chase Brown,False,1.0
+2026,16,00-0038606,Parker Washington,WR,JAX,gooma-s-family-league,e_pts,14.3,1.4,12.9,volume_down,,11.333333333333334,7.0,0.3333333333333333,0.0,0.7433333333333333,0.73,6.0,,True,0.0
+2026,16,00-0038977,Tank Dell,WR,HOU,gooma-s-family-league,e_pts,6.0,0.0,6.0,inactive_missed,,5.0,,0.0,,0.43,,4.0,,False,1.0
+2026,16,00-0039165,Zach Charbonnet,RB,SEA,gooma-s-family-league,e_pts,11.5,0.0,11.5,inactive_missed,,20.666666666666668,,1.0,,0.58,,7.0,Zach Charbonnet,False,1.0
+2026,16,00-0039373,Audric Estime,RB,NO,we-can-think-of-something-funny,e_pts,7.9,23.7,-15.799999999999999,volume_up,td_variance,10.0,18.0,0.6666666666666666,2.0,0.4066666666666667,0.45,25.0,,True,0.0
+2026,16,00-0039405,Jawhar Jordan,RB,HOU,we-can-think-of-something-funny,e_pts,10.1,0.0,10.1,inactive_missed,,9.333333333333334,,0.3333333333333333,,0.3833333333333333,,4.0,,False,0.0
+2026,16,00-0039849,Marvin Harrison Jr.,WR,HOU,we-can-think-of-something-funny,e_pts,6.0,18.6,-12.600000000000001,unexplained,,6.333333333333333,8.0,0.3333333333333333,1.0,0.6033333333333334,0.72,4.0,,True,0.0
+2026,16,00-0040009,Savion Williams,WR,GB,where-you-at,e_pts,5.8,19.5,-13.7,unexplained,,5.333333333333333,8.0,0.0,1.0,0.6166666666666667,0.6,-2.0,,True,0.0
+2026,16,00-0040014,Kyle McCord,QB,MIA,gooma-s-family-league,e_pts,15.5,0.0,15.5,inactive_missed,,38.333333333333336,,1.0,,1.0,,-2.0,Kyle McCord,False,0.0
+2026,16,00-0040129,Emeka Egbuka,WR,TB,gooma-s-family-league,e_pts,9.5,22.9,-13.399999999999999,volume_up,,5.333333333333333,9.0,0.0,1.0,0.8266666666666667,0.78,17.0,,True,0.0
+2026,16,00-0040134,Pat Bryant,WR,DEN,gooma-s-family-league,e_pts,13.1,27.1,-14.000000000000002,volume_up,,7.666666666666667,11.0,1.3333333333333333,1.0,0.6966666666666667,0.73,-4.0,,True,0.0
+2026,16,00-0040242,Jacory Croskey-Merritt,RB,WAS,gooma-s-family-league,e_pts,8.1,21.2,-13.1,volume_up,,15.0,24.0,0.3333333333333333,1.0,0.5066666666666667,0.6,7.0,,True,0.0
+2026,16,00-0040676,Cam Ward,QB,TEN,gooma-s-family-league,e_pts,20.7,8.5,12.2,td_variance,,39.0,38.0,2.3333333333333335,0.0,1.0,1.0,-6.0,,True,0.0
+2026,16,00-0040729,Jack Bech,WR,LV,where-you-at,e_pts,5.1,0.0,5.1,inactive_missed,,4.0,,0.3333333333333333,,0.5366666666666667,,6.0,,False,0.0
+2026,16,00-0041040,Antonio Williams,WR,WAS,we-can-think-of-something-funny,e_pts,8.6,23.3,-14.700000000000001,unexplained,,6.666666666666667,6.0,0.3333333333333333,1.0,0.66,0.79,7.0,,True,0.0
+2026,16,00-0041395,Eli Raridon,TE,NE,we-can-think-of-something-funny,e_pts,6.7,0.0,6.7,inactive_missed,,4.333333333333333,,0.6666666666666666,,0.61,,-34.0,Eli Raridon,False,0.0
+2026,16,00-0041523,Caleb Douglas,WR,MIA,gooma-s-family-league,e_pts,11.7,26.0,-14.3,volume_up,,3.6666666666666665,13.0,0.3333333333333333,0.0,0.6699999999999999,0.83,-2.0,,True,0.0
+2026,16,00-0032764,Derrick Henry,RB,BAL,gooma-s-family-league,model_components,13.739,0.4,13.339,td_variance,,17.666666666666668,17.0,0.6666666666666666,0.0,0.5533333333333333,0.46,3.0,,True,0.0
+2026,16,00-0033526,Samaje Perine,RB,CIN,gooma-s-family-league,model_components,9.656,31.6,-21.944000000000003,teammate_out,volume_up,6.333333333333333,24.0,0.3333333333333333,2.0,0.31666666666666665,0.72,18.0,Chase Brown,True,0.0
+2026,16,00-0033555,Mack Hollins,WR,NE,gooma-s-family-league,model_components,7.858,0.0,7.858,inactive_missed,,7.333333333333333,,0.0,,0.8333333333333334,,-34.0,Mack Hollins,False,0.0
+2026,16,00-0035228,Kyler Murray,QB,MIN,gooma-s-family-league,model_components,6.328,0.0,6.328,inactive_missed,,34.0,,1.3333333333333333,,1.0,,-7.0,Kyler Murray,False,0.0
+2026,16,00-0037247,George Pickens,WR,DAL,gooma-s-family-league,model_components,16.404,31.3,-14.896,volume_up,td_variance,8.333333333333334,15.0,0.0,2.0,0.7466666666666667,0.87,-6.0,,True,0.0
+2026,16,00-0037834,Brock Purdy,QB,SF,gooma-s-family-league,model_components,19.181,2.64,16.541,td_variance,,36.666666666666664,35.0,3.0,0.0,0.9733333333333333,1.0,-11.0,,True,0.0
+2026,16,00-0038597,Chase Brown,RB,CIN,gooma-s-family-league,model_components,14.207,0.0,14.207,inactive_missed,,15.666666666666666,,0.3333333333333333,,0.7233333333333333,,18.0,Chase Brown,False,1.0
+2026,16,00-0038606,Parker Washington,WR,JAX,gooma-s-family-league,model_components,14.893,1.4,13.493,volume_down,,11.333333333333334,7.0,0.3333333333333333,0.0,0.7433333333333333,0.73,6.0,,True,0.0
+2026,16,00-0038977,Tank Dell,WR,HOU,gooma-s-family-league,model_components,6.515,0.0,6.515,inactive_missed,,5.0,,0.0,,0.43,,4.0,,False,1.0
+2026,16,00-0039165,Zach Charbonnet,RB,SEA,gooma-s-family-league,model_components,13.018,0.0,13.018,inactive_missed,,20.666666666666668,,1.0,,0.58,,7.0,Zach Charbonnet,False,1.0
+2026,16,00-0039373,Audric Estime,RB,NO,we-can-think-of-something-funny,model_components,7.164,23.7,-16.536,volume_up,td_variance,10.0,18.0,0.6666666666666666,2.0,0.4066666666666667,0.45,25.0,,True,0.0
+2026,16,00-0039405,Jawhar Jordan,RB,HOU,we-can-think-of-something-funny,model_components,8.432,0.0,8.432,inactive_missed,,9.333333333333334,,0.3333333333333333,,0.3833333333333333,,4.0,,False,0.0
+2026,16,00-0039811,MarShawn Lloyd,RB,GB,gooma-s-family-league,model_components,5.093,0.0,5.093,inactive_missed,,4.333333333333333,,0.0,,0.16,,-2.0,,False,0.0
+2026,16,00-0039918,Caleb Williams,QB,CHI,gooma-s-family-league,model_components,19.731,7.4,12.331000000000001,unexplained,,36.0,33.0,2.3333333333333335,1.0,1.0,1.0,2.0,,True,0.0
+2026,16,00-0040009,Savion Williams,WR,GB,where-you-at,model_components,4.96,19.5,-14.54,unexplained,,5.333333333333333,8.0,0.0,1.0,0.6166666666666667,0.6,-2.0,,True,0.0
+2026,16,00-0040014,Kyle McCord,QB,MIA,gooma-s-family-league,model_components,5.105,0.0,5.105,inactive_missed,,38.333333333333336,,1.0,,1.0,,-2.0,Kyle McCord,False,0.0
+2026,16,00-0040129,Emeka Egbuka,WR,TB,gooma-s-family-league,model_components,10.496,22.9,-12.403999999999998,volume_up,,5.333333333333333,9.0,0.0,1.0,0.8266666666666667,0.78,17.0,,True,0.0
+2026,16,00-0040134,Pat Bryant,WR,DEN,gooma-s-family-league,model_components,10.351,27.1,-16.749000000000002,volume_up,,7.666666666666667,11.0,1.3333333333333333,1.0,0.6966666666666667,0.73,-4.0,,True,0.0
+2026,16,00-0040242,Jacory Croskey-Merritt,RB,WAS,gooma-s-family-league,model_components,8.91,21.2,-12.29,volume_up,,15.0,24.0,0.3333333333333333,1.0,0.5066666666666667,0.6,7.0,,True,0.0
+2026,16,00-0040669,Isaac TeSlaa,WR,DET,we-can-think-of-something-funny,model_components,5.159,0.0,5.159,inactive_missed,,1.3333333333333333,,0.3333333333333333,,0.6366666666666667,,7.0,,False,1.0
+2026,16,00-0041040,Antonio Williams,WR,WAS,we-can-think-of-something-funny,model_components,9.284,23.3,-14.016,unexplained,,6.666666666666667,6.0,0.3333333333333333,1.0,0.66,0.79,7.0,,True,0.0
+2026,16,00-0041395,Eli Raridon,TE,NE,we-can-think-of-something-funny,model_components,7.898,0.0,7.898,inactive_missed,,4.333333333333333,,0.6666666666666666,,0.61,,-34.0,Eli Raridon,False,0.0
+2026,16,00-0041523,Caleb Douglas,WR,MIA,gooma-s-family-league,model_components,10.578,26.0,-15.422,volume_up,,3.6666666666666665,13.0,0.3333333333333333,0.0,0.6699999999999999,0.83,-2.0,,True,0.0
+2026,16,00-0041568,Ty Simpson,QB,LA,we-can-think-of-something-funny,model_components,5.283,0.0,5.283,inactive_missed,,,,,,,,-7.0,Stetson Bennett,False,0.0
+2026,16,00-0032764,Derrick Henry,RB,BAL,gooma-s-family-league,sleeper,14.08,0.4,13.68,td_variance,,17.666666666666668,17.0,0.6666666666666666,0.0,0.5533333333333333,0.46,3.0,,True,0.0
+2026,16,00-0033526,Samaje Perine,RB,CIN,gooma-s-family-league,sleeper,10.9,31.6,-20.700000000000003,teammate_out,volume_up,6.333333333333333,24.0,0.3333333333333333,2.0,0.31666666666666665,0.72,18.0,Chase Brown,True,0.0
+2026,16,00-0033555,Mack Hollins,WR,NE,gooma-s-family-league,sleeper,8.13,0.0,8.13,inactive_missed,,7.333333333333333,,0.0,,0.8333333333333334,,-34.0,Mack Hollins,False,0.0
+2026,16,00-0037247,George Pickens,WR,DAL,gooma-s-family-league,sleeper,14.9,31.3,-16.4,volume_up,td_variance,8.333333333333334,15.0,0.0,2.0,0.7466666666666667,0.87,-6.0,,True,0.0
+2026,16,00-0037261,Khalil Shakir,WR,BUF,gooma-s-family-league,sleeper,11.09,23.3,-12.21,unexplained,,7.666666666666667,10.0,1.0,1.0,0.69,0.66,4.0,,True,0.0
+2026,16,00-0037834,Brock Purdy,QB,SF,gooma-s-family-league,sleeper,20.08,2.64,17.439999999999998,td_variance,,36.666666666666664,35.0,3.0,0.0,0.9733333333333333,1.0,-11.0,,True,0.0
+2026,16,00-0038597,Chase Brown,RB,CIN,gooma-s-family-league,sleeper,14.48,0.0,14.48,inactive_missed,,15.666666666666666,,0.3333333333333333,,0.7233333333333333,,18.0,Chase Brown,False,1.0
+2026,16,00-0038606,Parker Washington,WR,JAX,gooma-s-family-league,sleeper,16.25,1.4,14.85,volume_down,,11.333333333333334,7.0,0.3333333333333333,0.0,0.7433333333333333,0.73,6.0,,True,0.0
+2026,16,00-0038977,Tank Dell,WR,HOU,gooma-s-family-league,sleeper,5.19,0.0,5.19,inactive_missed,,5.0,,0.0,,0.43,,4.0,,False,1.0
+2026,16,00-0039165,Zach Charbonnet,RB,SEA,gooma-s-family-league,sleeper,11.87,0.0,11.87,inactive_missed,,20.666666666666668,,1.0,,0.58,,7.0,Zach Charbonnet,False,1.0
+2026,16,00-0039373,Audric Estime,RB,NO,we-can-think-of-something-funny,sleeper,7.81,23.7,-15.89,volume_up,td_variance,10.0,18.0,0.6666666666666666,2.0,0.4066666666666667,0.45,25.0,,True,0.0
+2026,16,00-0039405,Jawhar Jordan,RB,HOU,we-can-think-of-something-funny,sleeper,9.67,0.0,9.67,inactive_missed,,9.333333333333334,,0.3333333333333333,,0.3833333333333333,,4.0,,False,0.0
+2026,16,00-0039849,Marvin Harrison Jr.,WR,HOU,we-can-think-of-something-funny,sleeper,5.74,18.6,-12.860000000000001,unexplained,,6.333333333333333,8.0,0.3333333333333333,1.0,0.6033333333333334,0.72,4.0,,True,0.0
+2026,16,00-0040009,Savion Williams,WR,GB,where-you-at,sleeper,4.97,19.5,-14.530000000000001,unexplained,,5.333333333333333,8.0,0.0,1.0,0.6166666666666667,0.6,-2.0,,True,0.0
+2026,16,00-0040129,Emeka Egbuka,WR,TB,gooma-s-family-league,sleeper,9.4,22.9,-13.499999999999998,volume_up,,5.333333333333333,9.0,0.0,1.0,0.8266666666666667,0.78,17.0,,True,0.0
+2026,16,00-0040134,Pat Bryant,WR,DEN,gooma-s-family-league,sleeper,14.1,27.1,-13.000000000000002,volume_up,,7.666666666666667,11.0,1.3333333333333333,1.0,0.6966666666666667,0.73,-4.0,,True,0.0
+2026,16,00-0040242,Jacory Croskey-Merritt,RB,WAS,gooma-s-family-league,sleeper,8.71,21.2,-12.489999999999998,volume_up,,15.0,24.0,0.3333333333333333,1.0,0.5066666666666667,0.6,7.0,,True,0.0
+2026,16,00-0040729,Jack Bech,WR,LV,where-you-at,sleeper,5.44,0.0,5.44,inactive_missed,,4.0,,0.3333333333333333,,0.5366666666666667,,6.0,,False,0.0
+2026,16,00-0041040,Antonio Williams,WR,WAS,we-can-think-of-something-funny,sleeper,9.34,23.3,-13.96,unexplained,,6.666666666666667,6.0,0.3333333333333333,1.0,0.66,0.79,7.0,,True,0.0
+2026,16,00-0041395,Eli Raridon,TE,NE,we-can-think-of-something-funny,sleeper,7.06,0.0,7.06,inactive_missed,,4.333333333333333,,0.6666666666666666,,0.61,,-34.0,Eli Raridon,False,0.0
+2026,16,00-0041523,Caleb Douglas,WR,MIA,gooma-s-family-league,sleeper,12.19,26.0,-13.81,volume_up,,3.6666666666666665,13.0,0.3333333333333333,0.0,0.6699999999999999,0.83,-2.0,,True,0.0
