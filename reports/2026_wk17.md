@@ -1,6 +1,6 @@
 # Week 17 digest — 2026
 
-Generated 2026-12-29 23:53 UTC  
+Generated 2026-12-30 00:56 UTC  
 Stats through: **Week 16** · Baselines: **2026 only**
 
 
@@ -10,10 +10,10 @@ Stats through: **Week 16** · Baselines: **2026 only**
 - 2026 player weeks: weeks [np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9), np.int64(10), np.int64(11), np.int64(12), np.int64(13), np.int64(14), np.int64(15), np.int64(16)]
 - 2025 baseline weeks: 18 weeks
 - players in dimension: 970
-- Sleeper players cache: 2026-12-29
-- projections: 896 players (Sleeper, 2026-12-29T23:54:06Z)
-- league rosters: 3 leagues, lineups read 2026-12-29T23:53:58Z
-- ESPN rosters: Average Joes (2026-12-29T23:54:19Z)
+- Sleeper players cache: 2026-12-30
+- projections: 896 players (Sleeper, 2026-12-30T00:57:11Z)
+- league rosters: 3 leagues, lineups read 2026-12-30T00:56:59Z
+- ESPN rosters: Average Joes (2026-12-30T00:57:25Z)
 - status rows: 1644 players; 0 with practice reports
 - gameday inactives: 0 on the week 17 list (games not yet started)
 
@@ -37,7 +37,7 @@ All 19 checks passed.
 
 **Needs a decision:** Drake Maye (OUT), Geno Smith (OUT), TreVeyon Henderson (IR), Kenny Gainwell (IR), Josh Cameron (QUESTIONABLE), Jaylin Noel (IR), Dontayvion Wicks (IR)
 
-**Trending and still free here:** Drew Allar (QB, 17.7), Jameis Winston (QB, 15.7), Cade Klubnik (QB, 8.4)
+**Trending and still free here:** Drew Allar (QB, 17.8), Jameis Winston (QB, 15.7), Cade Klubnik (QB, 8.4)
 
 
 Full report: `leagues/gooma-s-family-league/report.md`
@@ -50,13 +50,13 @@ Full report: `leagues/gooma-s-family-league/report.md`
 | Player | Pos | Tm | Opp | E_pts | Opps | Share | Depth | DvP | Conf | Note |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Carson Beck | QB | ARI | LV | 17.0 | 2.4 |  | 1 | 4 | High |  |
-| Bo Nix | QB | DEN | NE | 14.7 | 4.6 |  | 1 | 22 | High |  |
+| Bo Nix | QB | DEN | NE | 14.7 | 4.7 |  | 1 | 22 | High |  |
 | Matthew Stafford | QB | LA | TB | 14.0 | 1.4 |  | 1 | 26 | High |  |
 | D'Andre Swift | RB | CHI | DET | 15.4 | 19.2 | 52% | 1 | 26 | High |  |
 | Tony Pollard | RB | TEN | PIT | 15.2 | 21.6 | 73% | 1 | 10 | High |  |
 
 
-**Needs a decision:** Zach Charbonnet (OUT), Mike Washington Jr. (OUT), TreVeyon Henderson (IR), Dalton Kincaid (QUESTIONABLE), Michael Mayer (OUT), Denzel Boston (QUESTIONABLE), Xavier Worthy (QUESTIONABLE), Jaylin Noel (IR), Carnell Tate (OUT), Ricky Pearsall (IR), Jayden Reed (IR)
+**Needs a decision:** Zach Charbonnet (OUT), Mike Washington Jr. (OUT), TreVeyon Henderson (IR), Dalton Kincaid (QUESTIONABLE), Michael Mayer (IR), Denzel Boston (QUESTIONABLE), Xavier Worthy (QUESTIONABLE), Jaylin Noel (IR), Carnell Tate (OUT), Ricky Pearsall (IR), Jayden Reed (IR)
 
 **Trending and still free here:** Jameis Winston (QB, 16.5), Spencer Rattler (QB, 15.5), Kyle McCord (QB, 13.5)
 
@@ -72,14 +72,14 @@ Full report: `leagues/we-can-think-of-something-funny/report.md`
 |---|---|---|---|---|---|---|---|---|---|---|
 | Brock Purdy | QB | SF | PHI | 22.2 | 4.5 |  | 1 | 6 | High |  |
 | Dak Prescott | QB | DAL | NYG | 22.1 | 2.7 |  | 1 | 10 | Med |  |
-| Trevor Lawrence | QB | JAX | WAS | 18.4 | 3.4 |  | 1 | 8 | Med |  |
-| Bo Nix | QB | DEN | NE | 14.0 | 4.6 |  | 1 | 22 | High |  |
+| Trevor Lawrence | QB | JAX | WAS | 18.5 | 3.3 |  | 1 | 8 | Med |  |
+| Bo Nix | QB | DEN | NE | 14.0 | 4.7 |  | 1 | 22 | High |  |
 | Kenneth Walker III | RB | KC | LAC | 21.4 | 22.8 | 69% | 1 | 4 | High |  |
 
 
 **Needs a decision:** Jaxson Dart (IR), David Montgomery (IR), Dalton Kincaid (QUESTIONABLE), Terry McLaurin (IR), Deebo Samuel Sr. (OUT), Zach Sieler (IR)
 
-**Trending and still free here:** Matt Gay (K, 9.6), Justin Tucker (K, 8.0), Drew Allar (QB, 17.7)
+**Trending and still free here:** Matt Gay (K, 9.6), Justin Tucker (K, 8.0), Drew Allar (QB, 17.8)
 
 
 Full report: `leagues/where-you-at/report.md`
@@ -92,7 +92,7 @@ Full report: `leagues/where-you-at/report.md`
 | Player | Pos | Tm | Opp | E_pts | Opps | Share | Depth | DvP | Conf | Note |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Bryce Young | QB | CAR | SEA | 12.7 | 2.7 |  | 1 | 27 | High |  |
-| Rhamondre Stevenson | RB | NE | DEN | 14.3 | 20.2 | 58% | 1 | 21 | High |  |
+| Rhamondre Stevenson | RB | NE | DEN | 14.4 | 20.3 | 58% | 1 | 21 | High |  |
 | Aaron Jones | RB | MIN | NYJ | 10.1 | 14.8 | 42% | 1 | 27 | High |  |
 | Breece Hall | RB | NYJ | MIN | 9.8 | 14.2 | 42% | 1 | 17 | High |  |
 | Sam LaPorta | TE | DET | CHI | 9.1 | 6.1 | 18% | 1 | 31 | High |  |
@@ -100,7 +100,7 @@ Full report: `leagues/where-you-at/report.md`
 
 **Needs a decision:** Drake Maye (OUT), Kyle Monangai (OUT), Zach Charbonnet (OUT), Pat Freiermuth (OUT), Drake London (OUT)
 
-**Trending and still free here:** Drew Allar (QB, 17.7), Shedeur Sanders (QB, 17.3), Jameis Winston (QB, 15.7)
+**Trending and still free here:** Drew Allar (QB, 17.8), Shedeur Sanders (QB, 17.3), Jameis Winston (QB, 15.7)
 
 
 Full report: `leagues/james-gregg-espn/report.md`

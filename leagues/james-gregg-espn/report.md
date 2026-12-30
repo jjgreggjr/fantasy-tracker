@@ -1,7 +1,7 @@
 # Average Joes — 2026 Week 17
 
 redraft · 17 roster slots  
-Generated 2026-12-29 23:53 UTC · baselines: 2026 only · lineup as of 2026-12-29T23:54:19Z
+Generated 2026-12-30 00:56 UTC · baselines: 2026 only · lineup as of 2026-12-30T00:57:25Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -28,7 +28,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 |---|---|---|---|---|---|---|---|---|---|---|
 | Bryce Young | QB | CAR | SEA | 12.7 | 2.7 |  | 1 | 27 | High |  |
 | Drake Maye | QB | NE | DEN |  |  |  | 1 | 7 | Low | OUT |
-| Rhamondre Stevenson | RB | NE | DEN | 14.3 | 20.2 | 58% | 1 | 21 | High |  |
+| Rhamondre Stevenson | RB | NE | DEN | 14.4 | 20.3 | 58% | 1 | 21 | High |  |
 | Aaron Jones | RB | MIN | NYJ | 10.1 | 14.8 | 42% | 1 | 27 | High |  |
 | Breece Hall | RB | NYJ | MIN | 9.8 | 14.2 | 42% | 1 | 17 | High |  |
 | Kyle Monangai | RB | CHI | DET |  |  |  | 2 | 26 | Low | OUT |
@@ -45,7 +45,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 
 - **Bryce Young** — 2.7 exp opps (proj 3, recent 3) · QB1 · vs SEA (DvP 27, -7%) · TD regress -0.4 (season 5.9%/opp -> 5.6%) · High confidence
 - **Drake Maye** — QB1 · vs DEN (DvP 7, +7%) · TD regress -0.8 (season 6.5%/opp -> 5.8%) · Low confidence · OUT
-- **Rhamondre Stevenson** — 20.2 exp opps (proj 20, recent 19) · RB1 · 58% of team carries · vs DEN (DvP 21, -3%) · High confidence
+- **Rhamondre Stevenson** — 20.3 exp opps (proj 20, recent 19) · RB1 · 58% of team carries · vs DEN (DvP 21, -3%) · High confidence
 - **Aaron Jones** — 14.8 exp opps (proj 15, recent 14) · RB1 · 42% of team carries · vs NYJ (DvP 27, -7%) · TD regress +0.1 (season 2.6%/opp -> 2.8%) · High confidence
 - **Breece Hall** — 14.2 exp opps (proj 14, recent 19) · RB1 · 42% of team carries · vs MIN (DvP 17, +0%) · TD regress +0.4 (season 1.1%/opp -> 1.6%) · High confidence
 - **Kyle Monangai** — RB2 · vs DET (DvP 26, -7%) · TD regress -0.5 (season 4.8%/opp -> 4.3%) · Low confidence · OUT
@@ -62,7 +62,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 
 | Player | Pos | Tm | Opp | E_pts | Opps | Share | Depth | DvP | Conf | Trending |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Drew Allar | QB | PIT | TEN | 17.7 | 3.8 |  | 1 | 11 | Low | 🔥 |
+| Drew Allar | QB | PIT | TEN | 17.8 | 3.8 |  | 1 | 11 | Low | 🔥 |
 | Shedeur Sanders | QB | CLE | IND | 17.3 | 4.4 |  | 1 | 20 | High | 🔥 |
 | Jacoby Brissett | QB | BAL | CIN | 16.6 | 2.6 |  | 1 | 3 | High |  |
 | Andy Dalton | QB | ATL | NO | 16.4 | 1.0 |  | 2 | 23 | Med |  |
@@ -80,10 +80,10 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Hunter Henry | TE | NE | DEN | 8.2 | 4.4 | 15% | 1 | 9 | High |  |
 | Mike Gesicki | TE | CIN | BAL | 8.1 | 3.3 | 10% | 1 | 4 | High |  |
 | Colston Loveland | TE | CHI | DET | 12.5 | 6.4 | 20% | 1 | 6 | High |  |
-| Jordyn Tyson | WR | NO | ATL | 9.9 | 5.7 | 16% | 2 | 12 | Med | 🔥 |
+| Kevin Austin Jr. | WR | NO | ATL | 9.9 | 4.6 |  |  | 12 | Low |  |
 | Harrison Wallace III | WR | ARI | LV | 13.4 | 7.1 | 23% | 1 | 5 | High |  |
 | Konata Mumpfield | WR | LA | TB | 12.3 | 7.6 | 27% | 1 | 22 | High | 🔥 |
-| Antonio Williams | WR | WAS | JAX | 11.5 | 6.0 | 20% | 2 | 6 | High | 🔥 |
+| Antonio Williams | WR | WAS | JAX | 11.6 | 6.1 | 20% | 2 | 6 | High | 🔥 |
 | Ja'Kobi Lane | WR | BAL | CIN | 10.7 | 6.4 | 21% | 2 | 14 | High | 🔥 |
 | Caleb Douglas | WR | MIA | BUF | 10.7 | 6.7 | 25% | 1 | 1 | High | 🔥 |
 
@@ -93,7 +93,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Player | Pos | Tm | Age | Yrs | Depth | Snap% | Why |
 |---|---|---|---|---|---|---|---|
 | Will Shipley | RB | PHI | 24.3 | 2 | 2 (was 2) | 37% | RB2 on depth chart; snap share trending +30%/wk; age 24 |
-| Roman Wilson | WR | PIT | 25.5 | 2 | 3 (was 4) | 27% | WR3 on depth chart; up from 4; snap share trending +18%/wk; team passes #10; age 26 |
+| Roman Wilson | WR | PIT | 25.5 | 2 | 3 (was 3) | 27% | WR3 on depth chart; snap share trending +18%/wk; team passes #10; age 26 |
 | Oscar Delp | TE | NO | 23.4 | 0 | 3 (was 3) | 33% | TE3 on depth chart; snap share trending +18%/wk; team passes #2; age 23 |
 | Seth McGowan | RB | IND | 25.2 | 0 | 2 (was 2) | 24% | RB2 on depth chart; snap share trending +16%/wk; age 25 |
 | Reggie Virgil | WR | ARI | 22.6 | 0 | 2 (was 2) | 82% | WR2 on depth chart; snap share trending +15%/wk; team passes #7; age 23 |
@@ -103,7 +103,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | CJ Daniels | WR | LA | 25.0 | 0 | 3 (was 3) | 38% | WR3 on depth chart; snap share trending +9%/wk; team passes #8; age 25 |
 | Isaac TeSlaa | WR | DET | 24.9 | 1 | 3 (was 3) | 60% | WR3 on depth chart; snap share trending +9%/wk; team passes #15; age 25 |
 | Darnell Washington | TE | PIT | 25.4 | 3 | 2 (was 2) | 63% | TE2 on depth chart; snap share trending +8%/wk; team passes #10; age 25 |
-| Keaton Mitchell | RB | LAC | 24.9 | 3 | 2 (was 2) | 14% | RB2 on depth chart; snap share trending +6%/wk; age 25 |
+| Keaton Mitchell | RB | LAC | 25.0 | 3 | 2 (was 2) | 14% | RB2 on depth chart; snap share trending +6%/wk; age 25 |
 | Michael Mayer | TE | LV | 25.5 | 3 | 2 (was 2) | 78% | TE2 on depth chart; snap share trending +6%/wk; team passes #11; age 26 |
 | Xavier Restrepo | WR | TEN | 24.7 | 1 | 3 (was 3) | 75% | WR3 on depth chart; team passes #14; age 25 |
 | Josh Williams | RB | TB | 26.6 | 1 | 2 (was 2) | 29% | RB2 on depth chart; age 27 |
