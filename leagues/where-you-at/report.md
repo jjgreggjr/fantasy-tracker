@@ -1,7 +1,7 @@
 # Where You At? — 2026 Week 17
 
 dynasty · 34 roster slots · IDP  
-Generated 2026-12-30 00:56 UTC · baselines: 2026 only · lineup as of 2026-12-30T00:57:00Z
+Generated 2026-12-30 20:39 UTC · baselines: 2026 only · lineup as of 2026-12-30T20:39:16Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -14,7 +14,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 - David Montgomery: 17% of the volume ahead of him belongs to players unlikely to play (Woody Marks (questionable); Emari Demercado (healthy); British Brooks (ir))
 - Emanuel Wilson: 49% of the volume ahead of him belongs to players unlikely to play (Zach Charbonnet (out))
 - Deebo Samuel: 21% of the volume ahead of him belongs to players unlikely to play (Mike Evans (out))
-- Terry McLaurin: 15% of the volume ahead of him belongs to players unlikely to play (Stefon Diggs (questionable); Antonio Williams (healthy); Treylon Burks (out); Van Jefferson (healthy); Jaden Bradley (healthy); Luke McCaffrey (ir); Dyami Brown (ir))
+- Terry McLaurin: 23% of the volume ahead of him belongs to players unlikely to play (Stefon Diggs (questionable, Did Not Participate In Practice); Antonio Williams (healthy); Treylon Burks (out, Did Not Participate In Practice); Van Jefferson (healthy); Jaden Bradley (healthy); Luke McCaffrey (ir); Dyami Brown (ir))
 - David Montgomery: IR (Foot) — his depth rank of 4 reflects that, not his role
 - Jaxson Dart: IR (Knee - Meniscus) — his depth rank of 3 reflects that, not his role
 - Deebo Samuel: OUT (Shoulder) — his depth rank of 2 reflects that, not his role
@@ -97,10 +97,10 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 |---|---|---|---|---|---|---|---|---|---|---|
 | Jordan Howden | DB | NO | ATL | 9.7 | 7.7 |  |  |  | Med |  |
 | Jalen Ramsey | DB | PIT | TEN | 7.2 | 5.7 |  |  |  | High |  |
-| Cole Bishop | DB | BUF | MIA | 6.9 | 6.0 |  |  |  | High |  |
 | Jevon Holland | DB | NYG | DAL | 6.9 | 6.3 |  |  |  | High |  |
+| Cole Bishop | DB | BUF | MIA | 6.9 | 6.0 |  |  |  | High |  |
 | Brandon Jones | DB | DEN | NE | 6.7 | 6.0 |  |  |  | High |  |
-| Dane Belton | DB | NYJ | MIN | 6.5 | 7.0 |  |  |  | High |  |
+| Chandler Rivers | DB | BAL | CIN | 6.5 | 3.0 |  |  |  | Med |  |
 | Isaiah Foskey | DL | CIN | BAL | 8.5 | 3.0 |  |  |  | Med |  |
 | Austin Booker | DL | CHI | DET | 7.5 | 2.7 |  |  |  | High |  |
 | Byron Murphy II | DL | SEA | CAR | 7.0 | 4.0 |  |  |  | High |  |
@@ -110,8 +110,8 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Matt Gay | K | LV | ARI | 9.6 | 5.3 |  |  |  | High | 🔥 |
 | Justin Tucker | K | KC | LAC | 8.0 | 4.7 |  |  |  | High | 🔥 |
 | Eddy Pineiro | K | SF | PHI | 7.6 | 5.3 |  |  |  | High |  |
-| Cairo Santos | K | CHI | DET | 7.4 | 4.7 |  |  |  | High |  |
 | Trey Smack | K | GB | HOU | 7.4 | 4.7 |  |  |  | High |  |
+| Cairo Santos | K | CHI | DET | 7.4 | 4.7 |  |  |  | High |  |
 | Charlie Smyth | K | NO | ATL | 7.3 | 6.0 |  |  |  | High |  |
 | Drue Tranquill | LB | KC | LAC | 9.0 | 8.3 |  |  |  | High |  |
 | Barrett Carter | LB | CIN | BAL | 8.8 | 7.0 |  |  |  | High |  |
@@ -133,10 +133,10 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Audric Estime | RB | NO | ATL | 10.2 | 12.2 | 39% | 2 | 7 | Med | 🔥 |
 | Brevyn Spann-Ford | TE | DAL | NYG | 6.9 | 4.9 | 14% | 1 | 13 | High |  |
 | Albert Okwuegbunam | TE | LV | ARI | 6.7 | 6.0 |  |  | 3 | Low |  |
-| Jonnu Smith | TE | GB | HOU | 6.6 | 4.1 | 13% | 1 | 21 | High |  |
+| Jonnu Smith | TE | GB | HOU | 6.6 | 4.1 | 13% | 1 | 21 | High | 🔥 |
 | David Njoku | TE | LAC | KC | 5.4 | 3.8 | 13% | 1 | 5 | High |  |
 | Matthew Hibner | TE | BAL | CIN | 4.2 | 3.0 |  | 2 | 1 | Med |  |
-| Drew Sample | TE | CIN | BAL | 4.0 | 2.2 | 6% | 2 | 4 | High |  |
+| Sam Roush | TE | CHI | DET | 4.0 | 2.3 | 7% | 2 | 6 | High |  |
 | Tre Tucker | WR | LV | ARI | 8.5 | 5.2 | 18% | 1 | 16 | High |  |
 | Kevin Austin Jr. | WR | NO | ATL | 8.3 | 4.6 |  |  | 12 | Low |  |
 | Reggie Virgil | WR | ARI | LV | 7.1 | 5.5 | 18% | 2 | 5 | Med |  |

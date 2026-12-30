@@ -1,7 +1,7 @@
 # Gooma's Family League — 2026 Week 17
 
 redraft · 20 roster slots  
-Generated 2026-12-30 00:56 UTC · baselines: 2026 only · lineup as of 2026-12-30T00:56:59Z
+Generated 2026-12-30 20:39 UTC · baselines: 2026 only · lineup as of 2026-12-30T20:39:16Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -90,19 +90,19 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Dameon Pierce | RB | CHI | DET | 9.2 | 3.0 |  |  | 26 | Low |  |
 | Phil Mafah | RB | NYG | DAL | 8.5 | 7.0 |  |  | 1 | Low |  |
 | Jawhar Jordan | RB | HOU | GB | 7.0 | 10.5 |  |  | 11 | Low |  |
-| Seth McGowan | RB | IND | CLE | 5.9 | 6.6 | 18% | 2 | 12 | Med |  |
+| Tyler Goodson | RB | DAL | NYG | 5.9 | 6.6 | 20% | 2 | 5 | Med |  |
 | Audric Estime | RB | NO | ATL | 11.2 | 12.2 | 39% | 2 | 7 | Med | 🔥 |
 | Devin Neal | RB | WAS | JAX | 10.5 | 8.4 |  |  | 32 | Low |  |
 | Albert Okwuegbunam | TE | LV | ARI | 9.5 | 6.0 |  |  | 3 | Low |  |
 | Brevyn Spann-Ford | TE | DAL | NYG | 8.7 | 4.9 | 14% | 1 | 13 | High |  |
-| Jonnu Smith | TE | GB | HOU | 8.0 | 4.1 | 13% | 1 | 21 | High |  |
+| Jonnu Smith | TE | GB | HOU | 8.0 | 4.1 | 13% | 1 | 21 | High | 🔥 |
 | Dallas Goedert | TE | PHI | SF | 7.8 | 4.1 | 15% | 1 | 2 | High |  |
 | Colby Parkinson | TE | LA | TB | 7.4 | 4.0 | 14% | 1 | 11 | Low |  |
 | David Njoku | TE | LAC | KC | 6.8 | 3.8 | 13% | 1 | 5 | High |  |
 | Kevin Austin Jr. | WR | NO | ATL | 9.9 | 4.6 |  |  | 12 | Low |  |
 | Reggie Virgil | WR | ARI | LV | 8.9 | 5.5 | 18% | 2 | 5 | Med |  |
-| Rashid Shaheed | WR | SEA | CAR | 6.9 | 4.6 | 13% | 2 | 2 | Med |  |
 | Jack Bech | WR | LV | ARI | 6.9 | 3.5 | 12% | 3 | 16 | Low |  |
+| Rashid Shaheed | WR | SEA | CAR | 6.9 | 4.6 | 13% | 2 | 2 | Med |  |
 | Laquon Treadwell | WR | IND | CLE | 6.7 | 4.6 | 17% | 1 | 13 | High |  |
 | Antonio Williams | WR | WAS | JAX | 11.6 | 6.1 | 20% | 2 | 6 | High | 🔥 |
 
@@ -120,12 +120,12 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Isaac TeSlaa | WR | DET | 24.9 | 1 | 3 (was 3) | 60% | WR3 on depth chart; snap share trending +9%/wk; team passes #15; age 25 |
 | Darnell Washington | TE | PIT | 25.4 | 3 | 2 (was 2) | 63% | TE2 on depth chart; snap share trending +8%/wk; team passes #10; age 25 |
 | Keaton Mitchell | RB | LAC | 25.0 | 3 | 2 (was 2) | 14% | RB2 on depth chart; snap share trending +6%/wk; age 25 |
-| Michael Mayer | TE | LV | 25.5 | 3 | 2 (was 2) | 78% | TE2 on depth chart; snap share trending +6%/wk; team passes #11; age 26 |
 | Mark Redman | TE | GB | 24.9 | 1 | 2 (was 2) | 39% | TE2 on depth chart; team passes #6; age 25 |
 | Audric Estime | RB | NO | 23.3 | 2 | 2 (was 2) | 39% | RB2 on depth chart; age 23 |
 | Jack Endries | TE | CIN | 22.8 | 0 | 3 (was 3) | 32% | TE3 on depth chart; team passes #3; age 23 |
 | Max Klare | TE | LA | 23.5 | 0 | 3 (was 3) | 39% | TE3 on depth chart; team passes #8; age 24 |
 | Lew Nichols III | RB | PIT | 25.4 | 3 | 3 (was 3) | 1% | RB3 on depth chart; age 25 |
+| Kimani Vidal | RB | LAC | 25.3 | 2 | 3 (was 3) | 54% | RB3 on depth chart; age 25 |
 
 
 ## Ask me

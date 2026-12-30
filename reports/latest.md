@@ -1,20 +1,20 @@
 # Week 17 digest — 2026
 
-Generated 2026-12-30 00:56 UTC  
+Generated 2026-12-30 20:39 UTC  
 Stats through: **Week 16** · Baselines: **2026 only**
 
 
 ## Data freshness
 
-- depth chart snapshot: 2026-12-29T17:01:22Z
+- depth chart snapshot: 2026-12-30T17:01:10Z
 - 2026 player weeks: weeks [np.int64(1), np.int64(2), np.int64(3), np.int64(4), np.int64(5), np.int64(6), np.int64(7), np.int64(8), np.int64(9), np.int64(10), np.int64(11), np.int64(12), np.int64(13), np.int64(14), np.int64(15), np.int64(16)]
 - 2025 baseline weeks: 18 weeks
 - players in dimension: 970
 - Sleeper players cache: 2026-12-30
-- projections: 896 players (Sleeper, 2026-12-30T00:57:11Z)
-- league rosters: 3 leagues, lineups read 2026-12-30T00:56:59Z
-- ESPN rosters: Average Joes (2026-12-30T00:57:25Z)
-- status rows: 1644 players; 0 with practice reports
+- projections: 897 players (Sleeper, 2026-12-30T20:39:26Z)
+- league rosters: 3 leagues, lineups read 2026-12-30T20:39:16Z
+- ESPN rosters: Average Joes (2026-12-30T20:39:38Z)
+- status rows: 1643 players; 54 with practice reports
 - gameday inactives: 0 on the week 17 list (games not yet started)
 
 ### Data integrity

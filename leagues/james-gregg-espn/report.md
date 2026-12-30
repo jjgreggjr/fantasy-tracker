@@ -1,7 +1,7 @@
 # Average Joes — 2026 Week 17
 
 redraft · 17 roster slots  
-Generated 2026-12-30 00:56 UTC · baselines: 2026 only · lineup as of 2026-12-30T00:57:25Z
+Generated 2026-12-30 20:39 UTC · baselines: 2026 only · lineup as of 2026-12-30T20:39:38Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -76,16 +76,16 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Devin Neal | RB | WAS | JAX | 10.5 | 8.4 |  |  | 32 | Low |  |
 | Albert Okwuegbunam | TE | LV | ARI | 9.5 | 6.0 |  |  | 3 | Low |  |
 | Brevyn Spann-Ford | TE | DAL | NYG | 8.7 | 4.9 | 14% | 1 | 13 | High |  |
-| Mark Andrews | TE | BAL | CIN | 8.7 | 4.6 | 14% | 1 | 1 | High | 🔥 |
+| Mark Andrews | TE | BAL | CIN | 8.7 | 4.6 | 14% | 1 | 1 | High |  |
 | Hunter Henry | TE | NE | DEN | 8.2 | 4.4 | 15% | 1 | 9 | High |  |
 | Mike Gesicki | TE | CIN | BAL | 8.1 | 3.3 | 10% | 1 | 4 | High |  |
 | Colston Loveland | TE | CHI | DET | 12.5 | 6.4 | 20% | 1 | 6 | High |  |
+| Jordyn Tyson | WR | NO | ATL | 9.9 | 5.7 | 16% | 2 | 12 | Med | 🔥 |
 | Kevin Austin Jr. | WR | NO | ATL | 9.9 | 4.6 |  |  | 12 | Low |  |
 | Harrison Wallace III | WR | ARI | LV | 13.4 | 7.1 | 23% | 1 | 5 | High |  |
 | Konata Mumpfield | WR | LA | TB | 12.3 | 7.6 | 27% | 1 | 22 | High | 🔥 |
 | Antonio Williams | WR | WAS | JAX | 11.6 | 6.1 | 20% | 2 | 6 | High | 🔥 |
 | Ja'Kobi Lane | WR | BAL | CIN | 10.7 | 6.4 | 21% | 2 | 14 | High | 🔥 |
-| Caleb Douglas | WR | MIA | BUF | 10.7 | 6.7 | 25% | 1 | 1 | High | 🔥 |
 
 
 ## Dynasty watchlist — young, ascending, unrostered here
@@ -104,9 +104,9 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Isaac TeSlaa | WR | DET | 24.9 | 1 | 3 (was 3) | 60% | WR3 on depth chart; snap share trending +9%/wk; team passes #15; age 25 |
 | Darnell Washington | TE | PIT | 25.4 | 3 | 2 (was 2) | 63% | TE2 on depth chart; snap share trending +8%/wk; team passes #10; age 25 |
 | Keaton Mitchell | RB | LAC | 25.0 | 3 | 2 (was 2) | 14% | RB2 on depth chart; snap share trending +6%/wk; age 25 |
-| Michael Mayer | TE | LV | 25.5 | 3 | 2 (was 2) | 78% | TE2 on depth chart; snap share trending +6%/wk; team passes #11; age 26 |
 | Xavier Restrepo | WR | TEN | 24.7 | 1 | 3 (was 3) | 75% | WR3 on depth chart; team passes #14; age 25 |
 | Josh Williams | RB | TB | 26.6 | 1 | 2 (was 2) | 29% | RB2 on depth chart; age 27 |
+| Mark Redman | TE | GB | 24.9 | 1 | 2 (was 2) | 39% | TE2 on depth chart; team passes #6; age 25 |
 
 
 ## Ask me

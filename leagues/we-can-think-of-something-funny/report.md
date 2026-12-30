@@ -1,7 +1,7 @@
 # We can think of something funny — 2026 Week 17
 
 dynasty · 31 roster slots  
-Generated 2026-12-30 00:56 UTC · baselines: 2026 only · lineup as of 2026-12-30T00:56:59Z
+Generated 2026-12-30 20:39 UTC · baselines: 2026 only · lineup as of 2026-12-30T20:39:16Z
 
 `E_pts` is expected points **in this league's scoring**: projected stat line blended with recent production, then adjusted ±12% for the matchup. **DvP rank 1 = softest matchup.** It is a ranking of opportunity, not a point projection.
 
@@ -10,11 +10,12 @@ Generated 2026-12-30 00:56 UTC · baselines: 2026 only · lineup as of 2026-12-3
 
 A depth-chart rank can reflect *availability* rather than role. These are the cases where that is happening on your roster.
 
+- Michael Mayer: depth charts disagree (ESPN 4 vs Sleeper 2) — his listed rank may reflect availability, not role
 - Ricky Pearsall: 34% of the volume ahead of him belongs to players unlikely to play (Mike Evans (out); Deebo Samuel (out); Keenan Allen (healthy); Demarcus Robinson (healthy); Jordan Watkins (healthy); Brandin Cooks (healthy); Jacob Cowing (healthy); De'Zhaun Stribling (ir); Christian Kirk (ir))
 - Jayden Reed: IR (Neck) — his depth rank of 7 reflects that, not his role
 - Jaylin Noel: IR (Toe) — his depth rank of 8 reflects that, not his role
 - Mike Washington Jr.: OUT (Concussion) — his depth rank of 2 reflects that, not his role
-- Michael Mayer: IR (Knee) — his depth rank of 2 reflects that, not his role
+- Michael Mayer: IR (Knee) — his depth rank of 4 reflects that, not his role
 - TreVeyon Henderson: IR (Illness) — his depth rank of 4 reflects that, not his role
 - Zach Charbonnet: OUT (Concussion) — his depth rank of 1 reflects that, not his role
 - Ricky Pearsall: IR (Knee - PCL) — his depth rank of 10 reflects that, not his role
@@ -46,7 +47,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Harold Fannin Jr. | TE | CLE | IND | 14.7 | 5.7 | 20% | 1 | 9 | High |  |
 | Kyle Pitts | TE | ATL | NO | 10.4 | 5.3 | 18% | 1 | 20 | High |  |
 | Dalton Kincaid | TE | BUF | MIA | 8.9 | 3.8 | 14% | 1 | 30 | Med | QUESTIONABLE |
-| Michael Mayer | TE | LV | ARI |  |  |  | 2 | 3 | Low | IR |
+| Michael Mayer | TE | LV | ARI |  |  |  | 4 | 3 | Low | IR |
 | Chris Olave | WR | NO | ATL | 16.3 | 9.0 | 26% | 1 | 12 | High |  |
 | George Pickens | WR | DAL | NYG | 16.3 | 8.7 | 25% | 2 | 11 | Med |  |
 | Rome Odunze | WR | CHI | DET | 15.0 | 6.8 | 21% | 1 | 10 | Med |  |
@@ -80,7 +81,7 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 - **Harold Fannin Jr.** — 5.7 exp opps (proj 6, recent 7) · TE1 · 20% of team targets · vs IND (DvP 9, +6%) · TD regress +0.1 (season 5.0%/opp -> 5.2%) · High confidence
 - **Kyle Pitts** — 5.3 exp opps (proj 5, recent 7) · TE1 · 18% of team targets · vs NO (DvP 20, -2%) · TD regress -0.1 (season 6.8%/opp -> 6.3%) · High confidence
 - **Dalton Kincaid** — 3.8 exp opps (proj 4, recent 6) · TE1 · 14% of team targets · vs MIA (DvP 30, -10%) · Med confidence · QUESTIONABLE
-- **Michael Mayer** — TE2 · vs ARI (DvP 3, +10%) · TD regress +0.4 (season 2.9%/opp -> 4.2%) · Low confidence · IR
+- **Michael Mayer** — TE4 · vs ARI (DvP 3, +10%) · TD regress +0.4 (season 2.9%/opp -> 4.2%) · Low confidence · IR
 - **Chris Olave** — 9.0 exp opps (proj 9, recent 7) · WR1 · 26% of team targets · vs ATL (DvP 12, +4%) · TD regress +0.2 (season 3.5%/opp -> 3.9%) · High confidence
 - **George Pickens** — 8.7 exp opps (proj 9, recent 13) · WR2 · 25% of team targets · vs NYG (DvP 11, +4%) · TD regress -0.2 (season 6.1%/opp -> 5.7%) · Med confidence
 - **Rome Odunze** — 6.8 exp opps (proj 7, recent 5) · WR1 · 21% of team targets · vs DET (DvP 10, +5%) · TD regress -0.4 (season 7.1%/opp -> 6.2%) · Med confidence
@@ -100,21 +101,21 @@ A depth-chart rank can reflect *availability* rather than role. These are the ca
 | Dameon Pierce | RB | CHI | DET | 9.2 | 3.0 |  |  | 26 | Low |  |
 | Phil Mafah | RB | NYG | DAL | 8.5 | 7.0 |  |  | 1 | Low |  |
 | Emari Demercado | RB | HOU | GB | 8.2 | 9.7 | 30% | 2 | 11 | Med |  |
+| Jawhar Jordan | RB | HOU | GB | 7.0 | 10.5 |  |  | 11 | Low |  |
 | Tyler Goodson | RB | DAL | NYG | 5.9 | 6.6 | 20% | 2 | 5 | Med |  |
-| AJ Dillon | RB | PHI | SF | 5.8 | 9.2 | 33% | 3 | 28 | Low |  |
 | Devin Neal | RB | WAS | JAX | 10.5 | 8.4 |  |  | 32 | Low |  |
 | Chig Okonkwo | TE | WAS | JAX | 9.8 | 4.6 | 16% | 1 | 16 | High |  |
 | Mike Gesicki | TE | CIN | BAL | 9.4 | 3.3 | 10% | 1 | 4 | High |  |
-| Jonnu Smith | TE | GB | HOU | 9.4 | 4.1 | 13% | 1 | 21 | High |  |
+| Jonnu Smith | TE | GB | HOU | 9.4 | 4.1 | 13% | 1 | 21 | High | 🔥 |
 | Albert Okwuegbunam | TE | LV | ARI | 12.3 | 6.0 |  |  | 3 | Low |  |
 | Brevyn Spann-Ford | TE | DAL | NYG | 10.5 | 4.9 | 14% | 1 | 13 | High |  |
-| Mark Andrews | TE | BAL | CIN | 10.5 | 4.6 | 14% | 1 | 1 | High | 🔥 |
+| Mark Andrews | TE | BAL | CIN | 10.5 | 4.6 | 14% | 1 | 1 | High |  |
 | Kevin Austin Jr. | WR | NO | ATL | 9.9 | 4.6 |  |  | 12 | Low |  |
-| Jahan Dotson | WR | ATL | NO | 7.3 | 4.1 | 14% | 2 | 15 | Med |  |
 | Xavier Restrepo | WR | TEN | PIT | 7.1 | 4.2 | 14% | 3 | 17 | Low |  |
-| Jack Bech | WR | LV | ARI | 6.9 | 3.5 | 12% | 3 | 16 | Low |  |
 | Mack Hollins | WR | NE | DEN | 6.9 | 4.7 | 16% | 2 | 27 | Med |  |
+| Jack Bech | WR | LV | ARI | 6.9 | 3.5 | 12% | 3 | 16 | Low |  |
 | Laquon Treadwell | WR | IND | CLE | 6.7 | 4.6 | 17% | 1 | 13 | High |  |
+| DeMario Douglas | WR | NE | DEN | 6.7 | 4.6 | 15% | 3 | 27 | Med |  |
 
 
 ## Dynasty watchlist — young, ascending, unrostered here
