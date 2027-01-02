@@ -250,6 +250,10 @@ season,week,type,action,sleeper_id,name,rosters
 2026,15,free_agent,drop,829,Andy Dalton,2
 2026,15,free_agent,add,829,Andy Dalton,2
 2026,15,free_agent,drop,5927,Terry McLaurin,2
+2026,16,free_agent,drop,2216,Mike Evans,12
+2026,16,free_agent,drop,8135,Treylon Burks,12
+2026,16,waiver,add,11579,Audric Estime,1
+2026,16,waiver,drop,13311,Chris Bell,1
 2026,16,free_agent,add,7002,Juwan Johnson,12
 2026,16,free_agent,drop,9482,Michael Mayer,12
 2026,16,free_agent,add,8119,Jahan Dotson,12
@@ -258,3 +262,5 @@ season,week,type,action,sleeper_id,name,rosters
 2026,16,free_agent,drop,13968,,11
 2026,16,free_agent,add,9225,Tank Bigsby,1
 2026,16,free_agent,drop,11643,Jaylen Wright,1
+2026,17,free_agent,add,13414,Kaelon Black,1
+2026,17,free_agent,drop,10219,Chris Rodriguez Jr.,1

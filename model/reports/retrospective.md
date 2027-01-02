@@ -55,8 +55,8 @@ Share of played rows (PPR, `data/player_weeks.csv` against `data/model_pts.csv`)
 | QB | 454 | 80.2% | 11.5% | 8.4% |
 | RB | 966 | 81.9% | 10.2% | 7.9% |
 | WR | 1645 | 78.9% | 12.7% | 8.4% |
-| TE | 952 | 81.1% | 11.7% | 7.2% |
-| ALL | 4017 | 80.3% | 11.7% | 8.0% |
+| TE | 953 | 81.1% | 11.6% | 7.2% |
+| ALL | 4018 | 80.3% | 11.7% | 8.0% |
 
 Targets: 80% inside, 10% above, 10% below. A tail over 10% is short (stretch it), one under 10% is slack (shrink only on a say-so).
 

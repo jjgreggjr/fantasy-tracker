@@ -527,8 +527,8 @@ season,week,gsis_id,name,position,team,league,comparator,predicted,actual,error,
 2026,12,00-0040126,Colston Loveland,TE,CHI,gooma-s-family-league,e_pts,11.7,-0.5,12.2,left_early,volume_down,6.0,1.0,0.3333333333333333,0.0,0.91,0.09,4.0,,True,0.0
 2026,12,00-0040563,Efton Chism III,WR,NE,where-you-at,e_pts,5.3,0.0,5.3,inactive_missed,,3.6666666666666665,,0.3333333333333333,,0.51,,25.0,,False,0.0
 2026,12,00-0040870,Ja'Kobi Lane,WR,BAL,gooma-s-family-league,e_pts,7.3,0.0,7.3,inactive_missed,,4.0,,0.0,,0.62,,-3.0,,False,0.0
-2026,12,00-0041037,Denzel Boston,WR,CLE,gooma-s-family-league,e_pts,9.7,0.0,9.7,inactive_missed,,6.666666666666667,,0.0,,0.87,,-3.0,Denzel Boston,False,1.0
-2026,12,00-0041042,Malachi Fields,WR,NYG,we-can-think-of-something-funny,e_pts,7.0,26.0,-19.0,volume_up,,4.666666666666667,8.0,0.0,1.0,0.8666666666666667,0.88,4.0,,True,0.0
+2026,12,00-0041037,Denzel Boston,WR,CLE,gooma-s-family-league,e_pts,9.7,0.0,9.7,inactive_missed,,7.0,,0.0,,0.87,,-3.0,Denzel Boston,False,1.0
+2026,12,00-0041042,Malachi Fields,WR,NYG,we-can-think-of-something-funny,e_pts,7.0,26.0,-19.0,volume_up,,5.0,8.0,0.0,1.0,0.8666666666666667,0.88,4.0,,True,0.0
 2026,12,00-0041056,Cade Klubnik,QB,NYJ,we-can-think-of-something-funny,e_pts,9.3,0.0,9.3,inactive_missed,,23.0,,0.0,,0.52,,11.0,Cade Klubnik,False,0.0
 2026,12,00-0023459,Aaron Rodgers,QB,PIT,where-you-at,model_components,13.349,0.0,13.349,inactive_missed,,35.0,,1.0,,0.9233333333333333,,22.0,,False,0.0
 2026,12,00-0026498,Matthew Stafford,QB,LA,gooma-s-family-league,model_components,15.653,3.6,12.053,unexplained,,32.333333333333336,24.0,1.6666666666666667,0.0,1.0,1.0,13.0,,True,0.0
@@ -555,8 +555,8 @@ season,week,gsis_id,name,position,team,league,comparator,predicted,actual,error,
 2026,12,00-0039919,Rome Odunze,WR,CHI,gooma-s-family-league,model_components,13.136,26.7,-13.564,volume_up,td_variance,5.666666666666667,9.0,0.3333333333333333,2.0,0.8866666666666667,0.99,4.0,,True,0.0
 2026,12,00-0040126,Colston Loveland,TE,CHI,gooma-s-family-league,model_components,12.17,-0.5,12.67,left_early,volume_down,6.0,1.0,0.3333333333333333,0.0,0.91,0.09,4.0,,True,0.0
 2026,12,00-0040870,Ja'Kobi Lane,WR,BAL,gooma-s-family-league,model_components,6.079,0.0,6.079,inactive_missed,,4.0,,0.0,,0.62,,-3.0,,False,0.0
-2026,12,00-0041037,Denzel Boston,WR,CLE,gooma-s-family-league,model_components,5.174,0.0,5.174,inactive_missed,,6.666666666666667,,0.0,,0.87,,-3.0,Denzel Boston,False,1.0
-2026,12,00-0041042,Malachi Fields,WR,NYG,we-can-think-of-something-funny,model_components,6.973,26.0,-19.027,volume_up,,4.666666666666667,8.0,0.0,1.0,0.8666666666666667,0.88,4.0,,True,0.0
+2026,12,00-0041037,Denzel Boston,WR,CLE,gooma-s-family-league,model_components,5.174,0.0,5.174,inactive_missed,,7.0,,0.0,,0.87,,-3.0,Denzel Boston,False,1.0
+2026,12,00-0041042,Malachi Fields,WR,NYG,we-can-think-of-something-funny,model_components,6.973,26.0,-19.027,volume_up,,5.0,8.0,0.0,1.0,0.8666666666666667,0.88,4.0,,True,0.0
 2026,12,00-0023459,Aaron Rodgers,QB,PIT,where-you-at,sleeper,13.72,0.0,13.72,inactive_missed,,35.0,,1.0,,0.9233333333333333,,22.0,,False,0.0
 2026,12,00-0034844,Saquon Barkley,RB,PHI,gooma-s-family-league,sleeper,15.44,0.7,14.74,left_early,volume_down,15.0,5.0,1.0,0.0,0.5166666666666667,0.17,1.0,,True,0.0
 2026,12,00-0034857,Josh Allen,QB,BUF,gooma-s-family-league,sleeper,19.63,3.54,16.09,td_variance,,36.0,28.0,1.6666666666666667,0.0,0.9666666666666667,1.0,3.0,,True,0.0
@@ -579,7 +579,7 @@ season,week,gsis_id,name,position,team,league,comparator,predicted,actual,error,
 2026,12,00-0040126,Colston Loveland,TE,CHI,gooma-s-family-league,sleeper,12.34,-0.5,12.84,left_early,volume_down,6.0,1.0,0.3333333333333333,0.0,0.91,0.09,4.0,,True,0.0
 2026,12,00-0040563,Efton Chism III,WR,NE,where-you-at,sleeper,5.18,0.0,5.18,inactive_missed,,3.6666666666666665,,0.3333333333333333,,0.51,,25.0,,False,0.0
 2026,12,00-0040870,Ja'Kobi Lane,WR,BAL,gooma-s-family-league,sleeper,6.52,0.0,6.52,inactive_missed,,4.0,,0.0,,0.62,,-3.0,,False,0.0
-2026,12,00-0041042,Malachi Fields,WR,NYG,we-can-think-of-something-funny,sleeper,6.26,26.0,-19.740000000000002,volume_up,,4.666666666666667,8.0,0.0,1.0,0.8666666666666667,0.88,4.0,,True,0.0
+2026,12,00-0041042,Malachi Fields,WR,NYG,we-can-think-of-something-funny,sleeper,6.26,26.0,-19.740000000000002,volume_up,,5.0,8.0,0.0,1.0,0.8666666666666667,0.88,4.0,,True,0.0
 2026,13,00-0030279,Keenan Allen,WR,SF,gooma-s-family-league,e_pts,9.9,22.9,-12.999999999999998,unexplained,,4.666666666666667,7.0,0.0,1.0,0.5266666666666667,0.63,10.0,Deebo Samuel Sr.,True,0.0
 2026,13,00-0034348,Courtland Sutton,WR,DEN,gooma-s-family-league,e_pts,6.3,0.0,6.3,inactive_missed,,6.333333333333333,,0.3333333333333333,,0.7399999999999999,,31.0,Courtland Sutton,False,0.0
 2026,13,00-0034844,Saquon Barkley,RB,PHI,gooma-s-family-league,e_pts,11.3,23.8,-12.5,td_variance,,12.0,14.0,0.6666666666666666,2.0,0.4666666666666666,0.38,-1.0,,True,0.0

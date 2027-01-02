@@ -367,5 +367,7 @@ season,week,type,action,sleeper_id,name,rosters
 2026,16,waiver,drop,NO,,6
 2026,16,waiver,add,12482,Savion Williams,8
 2026,16,waiver,drop,9501,DeMario Douglas,8
+2026,17,free_agent,add,11562,Spencer Rattler,4
+2026,17,free_agent,drop,11729,Sione Vaki,4
 2026,17,free_agent,add,8119,Jahan Dotson,4
 2026,17,free_agent,drop,11588,Jawhar Jordan,4
